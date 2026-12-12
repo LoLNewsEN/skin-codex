@@ -1,0 +1,32 @@
+name: Translation error or missing translation
+description: Report a wrong or untranslated line.
+title: "[Translation] "
+labels: ["translation"]
+body:
+  - type: dropdown
+    id: language
+    attributes:
+      label: Language
+      options: [English, Türkçe, Deutsch, Español (España), Español (México), Français, Italiano, Português (Brasil), Polski, Русский, 日本語, 中文]
+    validations:
+      required: true
+  - type: input
+    id: where
+    attributes:
+      label: Where is it?
+      description: Page, plus the name or ID of the skin, champion, item, etc.
+    validations:
+      required: true
+  - type: textarea
+    id: current
+    attributes:
+      label: Current text
+      description: Copy the line as it appears on the site.
+    validations:
+      required: true
+  - type: textarea
+    id: suggestion
+    attributes:
+      label: Suggested translation
+    validations:
+      required: true

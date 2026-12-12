@@ -1,0 +1,29 @@
+name: Wrong or missing data
+description: Report incorrect information, a missing item or a broken image.
+title: "[Data] "
+labels: ["data"]
+body:
+  - type: dropdown
+    id: category
+    attributes:
+      label: Category
+      options: [Champions, Skins, Chromas, Skinlines, Universes, Icons, Wards, Emotes, Banners, Other]
+    validations:
+      required: true
+  - type: input
+    id: item
+    attributes:
+      label: Item name, ID or link
+    validations:
+      required: true
+  - type: textarea
+    id: problem
+    attributes:
+      label: What is wrong or missing?
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: What should it be?
+      description: Add a source or screenshot if you have one.

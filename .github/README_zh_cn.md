@@ -1,0 +1,43 @@
+<div align="center">
+
+<img src="../img/icon/favicon-192.png" width="96" alt="Skin Codex">
+
+# Skin Codex
+
+**《英雄联盟》皮肤与装饰内容，尽在一处**
+
+[![Website](https://img.shields.io/badge/Website-Open-c9ab70?style=for-the-badge&labelColor=0a1018)](https://LoLNewsEN.github.io/codex-demo/)
+[![Discord](https://img.shields.io/badge/Discord-Join-5865F2?style=for-the-badge&logo=discord&logoColor=white&labelColor=0a1018)](https://discord.gg/ZEGB2y54bU)
+[![Issues](https://img.shields.io/badge/Issues-Report-5fd0c0?style=for-the-badge&logo=github&labelColor=0a1018)](../../../issues/new/choose)
+
+[English](README.md) · [Türkçe](README_tr.md) · [Deutsch](README_de_de.md) · [Español (España)](README_es_es.md) · [Español (México)](README_es_mx.md) · [Français](README_fr_fr.md) · [Italiano](README_it_it.md) · [Português (Brasil)](README_pt_br.md) · [Polski](README_pl_pl.md) · [Русский](README_ru_ru.md) · [日本語](README_ja_jp.md) · **简体中文**
+
+</div>
+
+---
+
+一个粉丝项目，可在一处搜索和筛选《英雄联盟》的皮肤及其他装饰内容。
+
+**打开网站:** https://LoLNewsEN.github.io/codex-demo/
+
+## 网站内容
+
+- **新内容：** 最近一次更新添加的内容
+- **英雄和皮肤：** 按稀有度、皮肤系列、宇宙和绝版状态筛选
+- **皮肤系列和宇宙：** 介绍及所含皮肤
+- **皮肤详情：** 原画、动态原画（如有）和幻色
+- **装饰内容：** 旗帜、图标、守卫和表情
+- **支持 12 种语言**
+- 适配电脑和手机
+
+## 问题反馈与建议
+
+如果发现翻译有误或缺失、数据不正确或其他问题，可以[创建议题](../../../issues/new/choose)。如需更快回复，请加入 [Discord 服务器](https://discord.gg/ZEGB2y54bU)。
+
+## 数据来源
+
+信息来自《英雄联盟》的游戏文件，可能已过时或存在错误。图片从 [CommunityDragon](https://raw.communitydragon.org/) 加载，部分图片在本站也有副本，以便更快加载。
+
+## 法律信息
+
+Skin Codex 是依据 Riot Games 的“[Legal Jibber Jabber](https://www.riotgames.com/en/legal)”政策、使用 Riot Games 素材制作的粉丝项目。本站与 Riot Games 无关联，也未获其认可；所有游戏内容均归 Riot Games 所有。

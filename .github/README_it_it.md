@@ -1,0 +1,43 @@
+<div align="center">
+
+<img src="../img/icon/favicon-192.png" width="96" alt="Skin Codex">
+
+# Skin Codex
+
+**Skin ed elementi estetici di League of Legends in un unico posto**
+
+[![Website](https://img.shields.io/badge/Website-Open-c9ab70?style=for-the-badge&labelColor=0a1018)](https://LoLNewsEN.github.io/codex-demo/)
+[![Discord](https://img.shields.io/badge/Discord-Join-5865F2?style=for-the-badge&logo=discord&logoColor=white&labelColor=0a1018)](https://discord.gg/ZEGB2y54bU)
+[![Issues](https://img.shields.io/badge/Issues-Report-5fd0c0?style=for-the-badge&logo=github&labelColor=0a1018)](../../../issues/new/choose)
+
+[English](README.md) · [Türkçe](README_tr.md) · [Deutsch](README_de_de.md) · [Español (España)](README_es_es.md) · [Español (México)](README_es_mx.md) · [Français](README_fr_fr.md) · **Italiano** · [Português (Brasil)](README_pt_br.md) · [Polski](README_pl_pl.md) · [Русский](README_ru_ru.md) · [日本語](README_ja_jp.md) · [简体中文](README_zh_cn.md)
+
+</div>
+
+---
+
+Un progetto di fan per cercare e filtrare in un unico posto le skin e gli altri elementi estetici di League of Legends.
+
+**Apri il sito:** https://LoLNewsEN.github.io/codex-demo/
+
+## Cosa c'è?
+
+- **Novità:** contenuti aggiunti con l'ultimo aggiornamento
+- **Campioni e skin:** filtra per rarità, linea di skin, universo e stato legacy
+- **Linee di skin e universi:** descrizioni e skin incluse
+- **Dettagli delle skin:** illustrazioni, illustrazioni animate (se disponibili) e chroma
+- **Elementi estetici:** stendardi, icone, sentinelle ed emote
+- **12 lingue**
+- Compatibile con desktop e dispositivi mobili
+
+## Segnalazioni e suggerimenti
+
+Se trovi una traduzione errata o mancante, dati sbagliati o qualsiasi altro problema, puoi [creare una segnalazione](../../../issues/new/choose). Per una risposta più rapida, entra nel [server Discord](https://discord.gg/ZEGB2y54bU).
+
+## Fonti dei dati
+
+Le informazioni provengono dai file di gioco di League of Legends e potrebbero essere obsolete o contenere errori. Le immagini vengono caricate da [CommunityDragon](https://raw.communitydragon.org/); di alcune c'è anche una copia sul sito per caricarle più velocemente.
+
+## Note legali
+
+Skin Codex è un progetto di fan realizzato con risorse di Riot Games in base alla policy «[Legal Jibber Jabber](https://www.riotgames.com/en/legal)» di Riot Games. Non è affiliato a Riot Games né da essa approvato; tutti i contenuti del gioco appartengono a Riot Games.
