@@ -6,7 +6,7 @@
 
 **Skin ed elementi estetici di League of Legends in un unico posto**
 
-[![Website](https://img.shields.io/badge/Website-Open-c9ab70?style=for-the-badge&labelColor=0a1018)](https://LoLNewsEN.github.io/codex-demo/)
+[![Website](https://img.shields.io/badge/Website-Open-c9ab70?style=for-the-badge&labelColor=0a1018)](https://lolnewsen.github.io/skin-codex)
 [![Discord](https://img.shields.io/badge/Discord-Join-5865F2?style=for-the-badge&logo=discord&logoColor=white&labelColor=0a1018)](https://discord.gg/ZEGB2y54bU)
 [![Issues](https://img.shields.io/badge/Issues-Report-5fd0c0?style=for-the-badge&logo=github&labelColor=0a1018)](../../../issues/new/choose)
 
@@ -18,7 +18,7 @@
 
 Un progetto di fan per cercare e filtrare in un unico posto le skin e gli altri elementi estetici di League of Legends.
 
-**Apri il sito:** https://LoLNewsEN.github.io/codex-demo/
+**Apri il sito:** https://lolnewsen.github.io/skin-codex
 
 ## Cosa c'è?
 

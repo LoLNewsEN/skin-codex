@@ -6,7 +6,7 @@
 
 **Skins et cosmétiques de League of Legends au même endroit**
 
-[![Website](https://img.shields.io/badge/Website-Open-c9ab70?style=for-the-badge&labelColor=0a1018)](https://LoLNewsEN.github.io/codex-demo/)
+[![Website](https://img.shields.io/badge/Website-Open-c9ab70?style=for-the-badge&labelColor=0a1018)](https://lolnewsen.github.io/skin-codex)
 [![Discord](https://img.shields.io/badge/Discord-Join-5865F2?style=for-the-badge&logo=discord&logoColor=white&labelColor=0a1018)](https://discord.gg/ZEGB2y54bU)
 [![Issues](https://img.shields.io/badge/Issues-Report-5fd0c0?style=for-the-badge&logo=github&labelColor=0a1018)](../../../issues/new/choose)
 
@@ -18,7 +18,7 @@
 
 Un projet de fan pour rechercher et filtrer au même endroit les skins et autres cosmétiques de League of Legends.
 
-**Ouvrir le site:** https://LoLNewsEN.github.io/codex-demo/
+**Ouvrir le site:** https://lolnewsen.github.io/skin-codex
 
 ## Au programme
 

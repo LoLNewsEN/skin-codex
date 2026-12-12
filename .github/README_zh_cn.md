@@ -6,7 +6,7 @@
 
 **《英雄联盟》皮肤与装饰内容，尽在一处**
 
-[![Website](https://img.shields.io/badge/Website-Open-c9ab70?style=for-the-badge&labelColor=0a1018)](https://LoLNewsEN.github.io/codex-demo/)
+[![Website](https://img.shields.io/badge/Website-Open-c9ab70?style=for-the-badge&labelColor=0a1018)](https://lolnewsen.github.io/skin-codex)
 [![Discord](https://img.shields.io/badge/Discord-Join-5865F2?style=for-the-badge&logo=discord&logoColor=white&labelColor=0a1018)](https://discord.gg/ZEGB2y54bU)
 [![Issues](https://img.shields.io/badge/Issues-Report-5fd0c0?style=for-the-badge&logo=github&labelColor=0a1018)](../../../issues/new/choose)
 
@@ -18,7 +18,7 @@
 
 一个粉丝项目，可在一处搜索和筛选《英雄联盟》的皮肤及其他装饰内容。
 
-**打开网站:** https://LoLNewsEN.github.io/codex-demo/
+**打开网站:** https://lolnewsen.github.io/skin-codex
 
 ## 网站内容
 

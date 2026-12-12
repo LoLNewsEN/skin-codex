@@ -6,7 +6,7 @@
 
 **League of Legendsのスキンとコスメティックを一か所で**
 
-[![Website](https://img.shields.io/badge/Website-Open-c9ab70?style=for-the-badge&labelColor=0a1018)](https://LoLNewsEN.github.io/codex-demo/)
+[![Website](https://img.shields.io/badge/Website-Open-c9ab70?style=for-the-badge&labelColor=0a1018)](https://lolnewsen.github.io/skin-codex)
 [![Discord](https://img.shields.io/badge/Discord-Join-5865F2?style=for-the-badge&logo=discord&logoColor=white&labelColor=0a1018)](https://discord.gg/ZEGB2y54bU)
 [![Issues](https://img.shields.io/badge/Issues-Report-5fd0c0?style=for-the-badge&logo=github&labelColor=0a1018)](../../../issues/new/choose)
 
@@ -18,7 +18,7 @@
 
 League of Legendsのスキンやその他のコスメティックを、一か所で検索・絞り込みできるファンプロジェクトです。
 
-**サイトを開く:** https://LoLNewsEN.github.io/codex-demo/
+**サイトを開く:** https://lolnewsen.github.io/skin-codex
 
 ## 主な機能
 
