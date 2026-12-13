@@ -6,9 +6,9 @@
 
 **Образы и косметика League of Legends в одном месте**
 
-[![Website](https://img.shields.io/badge/Website-Open-c9ab70?style=for-the-badge&labelColor=0a1018)](https://lolnewsen.github.io/skin-codex)
-[![Discord](https://img.shields.io/badge/Discord-Join-5865F2?style=for-the-badge&logo=discord&logoColor=white&labelColor=0a1018)](https://discord.gg/ZEGB2y54bU)
-[![Issues](https://img.shields.io/badge/Issues-Report-5fd0c0?style=for-the-badge&logo=github&labelColor=0a1018)](../../../issues/new/choose)
+[![Сайт](https://img.shields.io/badge/%D0%A1%D0%B0%D0%B9%D1%82-%D0%9E%D1%82%D0%BA%D1%80%D1%8B%D1%82%D1%8C-c9ab70?style=for-the-badge&labelColor=0a1018)](https://lolnewsen.github.io/skin-codex)
+[![Discord](https://img.shields.io/badge/Discord-%D0%92%D0%BE%D0%B9%D1%82%D0%B8-5865F2?style=for-the-badge&logo=discord&logoColor=white&labelColor=0a1018)](https://discord.gg/ZEGB2y54bU)
+[![Проблемы](https://img.shields.io/badge/%D0%9F%D1%80%D0%BE%D0%B1%D0%BB%D0%B5%D0%BC%D1%8B-%D0%A1%D0%BE%D0%BE%D0%B1%D1%89%D0%B8%D1%82%D1%8C-5fd0c0?style=for-the-badge&logo=github&labelColor=0a1018)](../../../issues/new/choose)
 
 [English](README.md) · [Türkçe](README_tr.md) · [Deutsch](README_de_de.md) · [Español (España)](README_es_es.md) · [Español (México)](README_es_mx.md) · [Français](README_fr_fr.md) · [Italiano](README_it_it.md) · [Português (Brasil)](README_pt_br.md) · [Polski](README_pl_pl.md) · **Русский** · [日本語](README_ja_jp.md) · [简体中文](README_zh_cn.md)
 
@@ -26,7 +26,7 @@
 - **Чемпионы и образы:** фильтры по редкости, линейке, вселенной и статусу «архивный»
 - **Линейки образов и вселенные:** описания и входящие в них образы
 - **Подробности образа:** арты, анимированные арты (если есть) и цветовые схемы
-- **Косметика:** знамена, иконки, тотемы и эмоции
+- **Косметика:** знамена, иконки, тотемы, эмоции и добивания Нексуса
 - **12 языков**
 - Работает на компьютерах и телефонах
 

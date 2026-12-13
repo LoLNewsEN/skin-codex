@@ -6,9 +6,9 @@
 
 **Skin ed elementi estetici di League of Legends in un unico posto**
 
-[![Website](https://img.shields.io/badge/Website-Open-c9ab70?style=for-the-badge&labelColor=0a1018)](https://lolnewsen.github.io/skin-codex)
-[![Discord](https://img.shields.io/badge/Discord-Join-5865F2?style=for-the-badge&logo=discord&logoColor=white&labelColor=0a1018)](https://discord.gg/ZEGB2y54bU)
-[![Issues](https://img.shields.io/badge/Issues-Report-5fd0c0?style=for-the-badge&logo=github&labelColor=0a1018)](../../../issues/new/choose)
+[![Sito](https://img.shields.io/badge/Sito-Apri-c9ab70?style=for-the-badge&labelColor=0a1018)](https://lolnewsen.github.io/skin-codex)
+[![Discord](https://img.shields.io/badge/Discord-Unisciti-5865F2?style=for-the-badge&logo=discord&logoColor=white&labelColor=0a1018)](https://discord.gg/ZEGB2y54bU)
+[![Segnalazioni](https://img.shields.io/badge/Segnalazioni-Segnala-5fd0c0?style=for-the-badge&logo=github&labelColor=0a1018)](../../../issues/new/choose)
 
 [English](README.md) · [Türkçe](README_tr.md) · [Deutsch](README_de_de.md) · [Español (España)](README_es_es.md) · [Español (México)](README_es_mx.md) · [Français](README_fr_fr.md) · **Italiano** · [Português (Brasil)](README_pt_br.md) · [Polski](README_pl_pl.md) · [Русский](README_ru_ru.md) · [日本語](README_ja_jp.md) · [简体中文](README_zh_cn.md)
 
@@ -26,7 +26,7 @@ Un progetto di fan per cercare e filtrare in un unico posto le skin e gli altri 
 - **Campioni e skin:** filtra per rarità, linea di skin, universo e stato legacy
 - **Linee di skin e universi:** descrizioni e skin incluse
 - **Dettagli delle skin:** illustrazioni, illustrazioni animate (se disponibili) e chroma
-- **Elementi estetici:** stendardi, icone, sentinelle ed emote
+- **Elementi estetici:** stendardi, icone, sentinelle, emote e finisher del Nexus
 - **12 lingue**
 - Compatibile con desktop e dispositivi mobili
 

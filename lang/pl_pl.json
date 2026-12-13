@@ -15,6 +15,7 @@
   "nav_icons": "Ikony",
   "nav_wards": "Totemy",
   "nav_emotes": "Emotki",
+  "nav_finishers": "Wykończenia Nexusa",
   "nav_credits": "Autorzy",
 
   "_03": "===== WYSZUKIWANIE =====",
@@ -26,6 +27,7 @@
   "icons_search_ph": "Szukaj ikon",
   "wards_search_ph": "Szukaj totemów",
   "emotes_search_ph": "Szukaj emotek",
+  "finishers_search_ph": "Szukaj wykończeń",
 
   "_04": "===== FILTRY I SORTOWANIE =====",
   "f_rarity": "Rzadkość: wszystkie",
@@ -48,6 +50,7 @@
   "sort_default": "Sortowanie: domyślne",
   "sort_count_desc": "Liczba skórek: malejąco",
   "sort_count_asc": "Liczba skórek: rosnąco",
+  "clear_filters": "Wyczyść filtry",
 
   "_05": "===== LICZNIKI I ETYKIETY =====",
   "count": "Skórki: {n}",
@@ -57,6 +60,7 @@
   "icon_count": "Ikony: {n}",
   "ward_count": "Totemy: {n}",
   "emote_count": "Emotki: {n}",
+  "finisher_count": "Wykończenia: {n}",
   "champion": "Bohater",
   "line_label": "Linia skórek: {name}",
   "uni_label": "Uniwersum: {name}",
@@ -73,6 +77,7 @@
   "sec_emotes": "Emotki",
   "emote_champs": "Bohaterowie",
   "no_image": "Brak obrazu",
+  "no_video": "Film nie został jeszcze dodany.",
   "no_translation": "Ten wiersz nie został jeszcze przetłumaczony. Jeśli chcesz to zgłosić, utwórz zgłoszenie na stronie GitHub i podaj tłumaczenie, a zostanie poprawione.",
 
   "_06": "===== WPROWADZENIA STRON =====",
@@ -82,6 +87,7 @@
   "icons_intro": "Przeglądaj wszystkie ikony przywoływacza. Filtruj według roku, rzadkości, statusu legacy lub drużyny e-sportowej.",
   "wards_intro": "Przeglądaj wszystkie skórki totemów. Filtruj według wydarzenia, rzadkości lub statusu legacy.",
   "emotes_intro": "Przeglądaj wszystkie emotki. Filtruj według kategorii, wydarzenia lub bohatera.",
+  "finishers_intro": "Kliknij wykończenie Nexusa, aby obejrzeć film.",
 
   "_07": "===== NOWOŚCI =====",
   "new_patch": "Ostatnia aktualizacja: {p}",
@@ -93,6 +99,7 @@
   "new_icons": "Nowe ikony",
   "new_wards": "Nowe totemy",
   "new_emotes": "Nowe emotki",
+  "new_finishers": "Nowe wykończenia Nexusa",
   "new_banners": "Nowe sztandary",
 
   "_08": "===== SZCZEGÓŁY SKÓRKI =====",
@@ -119,6 +126,7 @@
   "empty_unis": "Nie znaleziono uniwersów.",
   "empty_icons": "Żadna ikona nie pasuje do tych filtrów.",
   "empty_wards": "Żaden totem nie pasuje do tych filtrów.",
+  "empty_finishers": "Nie znaleziono wykończeń.",
   "empty_emotes": "Żadna emotka nie pasuje do tych filtrów.",
 
   "_10": "===== RZADKOŚĆ =====",
@@ -133,9 +141,9 @@
 
   "_11": "===== STRONA Z INFORMACJAMI O AUTORZE =====",
   "cr_purpose_t": "Cel strony",
-  "cr_purpose": "Skin Codex to projekt fanowski, który zbiera w jednym miejscu skórki, linie skórek, uniwersa, ikony, totemy, emotki i sztandary z League of Legends, aby można je było wyszukiwać i filtrować. Powstał na własny użytek; później go ulepszyłem i udostępniłem wszystkim. Został stworzony z pomocą sztucznej inteligencji, jest darmowy i niekomercyjny.",
+  "cr_purpose": "Skin Codex to projekt fanowski, który zbiera w jednym miejscu skórki, linie skórek, uniwersa, ikony, totemy, emotki, sztandary i wykończenia Nexusa z League of Legends, aby można je było wyszukiwać i filtrować. Powstał na własny użytek; później go ulepszyłem i udostępniłem wszystkim. Został stworzony z pomocą sztucznej inteligencji, jest darmowy i niekomercyjny.",
   "cr_data_t": "Źródła danych",
-  "cr_data": "Informacje o bohaterach, skórkach, liniach skórek, uniwersach, ikonach, totemach, emotkach i sztandarach pochodzą bezpośrednio z plików gry League of Legends. Dane mogą być nieaktualne lub zawierać błędy.",
+  "cr_data": "Informacje o bohaterach, skórkach, liniach skórek, uniwersach, ikonach, totemach, emotkach, sztandarach i wykończeniach Nexusa pochodzą bezpośrednio z plików gry League of Legends. Dane mogą być nieaktualne lub zawierać błędy.",
   "cr_assets": "Wszystkie obrazy należą do Riot Games. Są pobierane z CommunityDragon, a część jest też przechowywana na tej stronie jako lokalne kopie, aby ładowały się szybciej:",
   "cr_report_t": "Opinie i kontakt",
   "cr_report": "Jeśli znajdziesz błędne lub brakujące tłumaczenie, nieprawidłowe dane albo inny problem, możesz to zgłosić, tworząc zgłoszenie na stronie GitHub. W przypadku błędów tłumaczenia pomaga podanie danego wiersza i proponowanego tłumaczenia. Możesz też napisać szybciej przez serwer Discord:",
@@ -169,5 +177,14 @@
 
   "_14": "===== ODROCZONE ŁADOWANIE DANYCH (ikony, totemy, emotki) =====",
   "data_load": "Wczytywanie…",
-  "data_err": "Nie udało się wczytać danych."
+  "data_err": "Nie udało się wczytać danych.",
+
+  "_15": "===== ODTWARZACZ WIDEO =====",
+  "vp_play": "Odtwórz",
+  "vp_pause": "Wstrzymaj",
+  "vp_replay": "Odtwórz ponownie",
+  "vp_seek": "Pozycja",
+  "vp_fs": "Pełny ekran",
+  "vp_fs_exit": "Zamknij pełny ekran",
+  "vp_download": "Pobierz"
 }

@@ -15,6 +15,7 @@
   "nav_icons": "Iconos",
   "nav_wards": "Centinelas",
   "nav_emotes": "Emotes",
+  "nav_finishers": "Remates de nexo",
   "nav_credits": "Créditos",
 
   "_03": "===== BÚSQUEDA =====",
@@ -26,6 +27,7 @@
   "icons_search_ph": "Buscar iconos",
   "wards_search_ph": "Buscar centinelas",
   "emotes_search_ph": "Buscar emotes",
+  "finishers_search_ph": "Buscar remates",
 
   "_04": "===== FILTROS Y ORDEN =====",
   "f_rarity": "Rareza: todas",
@@ -48,6 +50,7 @@
   "sort_default": "Orden: predeterminado",
   "sort_count_desc": "Aspectos: de más a menos",
   "sort_count_asc": "Aspectos: de menos a más",
+  "clear_filters": "Borrar filtros",
 
   "_05": "===== CONTADORES Y ETIQUETAS =====",
   "count": "{n} aspectos",
@@ -57,6 +60,7 @@
   "icon_count": "{n} iconos",
   "ward_count": "{n} centinelas",
   "emote_count": "{n} emotes",
+  "finisher_count": "{n} remates",
   "champion": "Campeón",
   "line_label": "Línea de aspectos: {name}",
   "uni_label": "Universo: {name}",
@@ -73,6 +77,7 @@
   "sec_emotes": "Emotes",
   "emote_champs": "Campeones",
   "no_image": "Sin imagen",
+  "no_video": "Todavía no se ha agregado el video.",
   "no_translation": "Esta línea aún no tiene traducción. Si quieres notificarlo, crea un reporte en la página de GitHub e indica la traducción, y se corregirá.",
 
   "_06": "===== INTRODUCCIONES DE PÁGINA =====",
@@ -82,6 +87,7 @@
   "icons_intro": "Explora todos los iconos de invocador. Filtra por año, rareza, legado o equipo de eSports.",
   "wards_intro": "Explora todos los aspectos de centinela. Filtra por evento, rareza o legado.",
   "emotes_intro": "Explora todos los emotes. Filtra por categoría, evento o campeón.",
+  "finishers_intro": "Haz clic en un remate de nexo para ver su video.",
 
   "_07": "===== NOVEDADES =====",
   "new_patch": "Última actualización: {p}",
@@ -93,6 +99,7 @@
   "new_icons": "Iconos nuevos",
   "new_wards": "Centinelas nuevos",
   "new_emotes": "Emotes nuevos",
+  "new_finishers": "Remates de nexo nuevos",
   "new_banners": "Banderas nuevas",
 
   "_08": "===== DETALLES DEL ASPECTO =====",
@@ -119,6 +126,7 @@
   "empty_unis": "No se encontraron universos.",
   "empty_icons": "Ningún icono coincide con estos filtros.",
   "empty_wards": "Ningún centinela coincide con estos filtros.",
+  "empty_finishers": "No se encontraron remates.",
   "empty_emotes": "Ningún emote coincide con estos filtros.",
 
   "_10": "===== RAREZA =====",
@@ -133,9 +141,9 @@
 
   "_11": "===== PÁGINA DE CRÉDITOS =====",
   "cr_purpose_t": "Objetivo del sitio",
-  "cr_purpose": "Skin Codex es un proyecto de fans que reúne en un solo lugar los aspectos, líneas de aspectos, universos, iconos, centinelas, emotes y banderas de League of Legends para que puedas buscarlos y filtrarlos. Empezó como una herramienta para mi uso personal; más tarde la mejoré y la abrí a todos. Se hizo con la ayuda de inteligencia artificial y es gratuita y sin fines de lucro.",
+  "cr_purpose": "Skin Codex es un proyecto de fans que reúne en un solo lugar los aspectos, líneas de aspectos, universos, iconos, centinelas, emotes, banderas y remates de nexo de League of Legends para que puedas buscarlos y filtrarlos. Empezó como una herramienta para mi uso personal; más tarde la mejoré y la abrí a todos. Se hizo con la ayuda de inteligencia artificial y es gratuita y sin fines de lucro.",
   "cr_data_t": "Fuentes de datos",
-  "cr_data": "La información de campeones, aspectos, líneas de aspectos, universos, iconos, centinelas, emotes y banderas proviene directamente de los archivos del juego de League of Legends. Los datos pueden estar desactualizados o contener errores.",
+  "cr_data": "La información de campeones, aspectos, líneas de aspectos, universos, iconos, centinelas, emotes, banderas y remates de nexo proviene directamente de los archivos del juego de League of Legends. Los datos pueden estar desactualizados o contener errores.",
   "cr_assets": "Todas las imágenes pertenecen a Riot Games. Se obtienen de CommunityDragon y algunas también se guardan como copias locales en este sitio para que carguen más rápido:",
   "cr_report_t": "Comentarios y contacto",
   "cr_report": "Si encuentras una traducción incorrecta o faltante, datos erróneos o cualquier otro problema, puedes avisarnos creando un reporte en la página de GitHub. En los errores de traducción, indicar la línea afectada y tu propuesta de traducción ayuda a corregirlo más rápido. O, para una respuesta más rápida, puedes escribirnos por el servidor de Discord:",
@@ -169,5 +177,14 @@
 
   "_14": "===== CARGA DIFERIDA DE DATOS (iconos, centinelas, emotes) =====",
   "data_load": "Cargando…",
-  "data_err": "No se pudieron cargar los datos."
+  "data_err": "No se pudieron cargar los datos.",
+
+  "_15": "===== REPRODUCTOR DE VIDEO =====",
+  "vp_play": "Reproducir",
+  "vp_pause": "Pausar",
+  "vp_replay": "Repetir",
+  "vp_seek": "Posición",
+  "vp_fs": "Pantalla completa",
+  "vp_fs_exit": "Salir de pantalla completa",
+  "vp_download": "Descargar"
 }

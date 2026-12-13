@@ -15,6 +15,7 @@
   "nav_icons": "Simgeler",
   "nav_wards": "Totemler",
   "nav_emotes": "İfadeler",
+  "nav_finishers": "Nexus Bitiriciler",
   "nav_credits": "Hakkında",
 
   "_03": "===== ARAMA =====",
@@ -26,6 +27,7 @@
   "icons_search_ph": "Simge ara",
   "wards_search_ph": "Totem ara",
   "emotes_search_ph": "İfade ara",
+  "finishers_search_ph": "Bitirici ara",
 
   "_04": "===== FİLTRE VE SIRALAMA =====",
   "f_rarity": "Nadirlik: hepsi",
@@ -48,6 +50,7 @@
   "sort_default": "Sıralama: varsayılan",
   "sort_count_desc": "Kostüm sayısı: çoktan aza",
   "sort_count_asc": "Kostüm sayısı: azdan çoğa",
+  "clear_filters": "Filtreleri temizle",
 
   "_05": "===== SAYILAR VE ETİKETLER =====",
   "count": "{n} kostüm",
@@ -57,6 +60,7 @@
   "icon_count": "{n} simge",
   "ward_count": "{n} totem",
   "emote_count": "{n} ifade",
+  "finisher_count": "{n} bitirici",
   "champion": "Şampiyon",
   "line_label": "Kostüm serisi: {name}",
   "uni_label": "Evren: {name}",
@@ -73,6 +77,7 @@
   "sec_emotes": "İfadeler",
   "emote_champs": "Şampiyonlar",
   "no_image": "Görsel yok",
+  "no_video": "Video henüz eklenmedi.",
   "no_translation": "Bu satırın çevirisi henüz yok. Bildirmek isterseniz GitHub sayfasından bir sorun kaydı oluşturup çeviriyi paylaşırsanız hata düzeltilir.",
 
   "_06": "===== SAYFA AÇIKLAMALARI =====",
@@ -82,6 +87,7 @@
   "icons_intro": "Tüm sihirdar simgelerine göz at. Yıla, nadirliğe, hatıra durumuna veya e-spor takımına göre filtrele.",
   "wards_intro": "Tüm totem kostümlerine göz at. Etkinliğe, nadirliğe veya hatıra durumuna göre filtrele.",
   "emotes_intro": "Tüm ifadelere göz at. Kategoriye, etkinliğe veya şampiyona göre filtrele.",
+  "finishers_intro": "Videosunu izlemek için bir Nexus Bitirici seç.",
 
   "_07": "===== YENİLİKLER =====",
   "new_patch": "Son güncelleme: {p}",
@@ -93,6 +99,7 @@
   "new_icons": "Yeni simgeler",
   "new_wards": "Yeni totemler",
   "new_emotes": "Yeni ifadeler",
+  "new_finishers": "Yeni Nexus Bitiriciler",
   "new_banners": "Yeni sancaklar",
 
   "_08": "===== KOSTÜM DETAYI =====",
@@ -119,6 +126,7 @@
   "empty_unis": "Evren bulunamadı.",
   "empty_icons": "Bu filtrelerle eşleşen simge yok.",
   "empty_wards": "Bu filtrelerle eşleşen totem yok.",
+  "empty_finishers": "Bitirici bulunamadı.",
   "empty_emotes": "Bu filtrelerle eşleşen ifade yok.",
 
   "_10": "===== NADİRLİK =====",
@@ -133,9 +141,9 @@
 
   "_11": "===== HAKKINDA SAYFASI =====",
   "cr_purpose_t": "Sitenin Amacı",
-  "cr_purpose": "Skin Codex; League of Legends kostümlerini, kostüm serilerini, evrenleri, simgeleri, totemleri, ifadeleri ve sancakları tek yerde arayıp filtreleyebileceğiniz bir hayran projesidir. Başlangıçta kendi kişisel kullanımım için yapmıştım, sonradan geliştirip herkese açtım. Yapay zeka yardımıyla hazırlandı; ücretsizdir ve ticari amaç taşımaz.",
+  "cr_purpose": "Skin Codex; League of Legends kostümlerini, kostüm serilerini, evrenleri, simgeleri, totemleri, ifadeleri, sancakları ve Nexus Bitiricileri tek yerde arayıp filtreleyebileceğiniz bir hayran projesidir. Başlangıçta kendi kişisel kullanımım için yapmıştım, sonradan geliştirip herkese açtım. Yapay zeka yardımıyla hazırlandı; ücretsizdir ve ticari amaç taşımaz.",
   "cr_data_t": "Veri Kaynakları",
-  "cr_data": "Şampiyon, kostüm, kostüm serisi, evren, simge, totem, ifade ve sancak bilgileri doğrudan League of Legends'ın oyun içi dosyalarından gelmektedir. Veriler güncel olmayabilir veya hatalar içerebilir.",
+  "cr_data": "Şampiyon, kostüm, kostüm serisi, evren, simge, totem, ifade, sancak ve Nexus Bitirici bilgileri doğrudan League of Legends'ın oyun içi dosyalarından gelmektedir. Veriler güncel olmayabilir veya hatalar içerebilir.",
   "cr_assets": "Tüm görseller Riot Games'e aittir. Görseller CommunityDragon üzerinden çekilir; bir kısmı daha hızlı yüklensin diye bu sitede yerel kopya olarak da tutulur:",
   "cr_report_t": "Geri Bildirim ve İletişim",
   "cr_report": "Hatalı veya eksik bir çeviri, yanlış veri ya da başka bir sorun bulursanız GitHub sayfasında bir sorun kaydı oluşturarak bildirebilirsiniz. Çeviri hatalarında ilgili satırı ve önerdiğiniz çeviriyi yazmanız düzeltmeyi hızlandırır. Ya da Discord sunucusu üzerinden daha hızlı etkileşimde bulunabilirsiniz:",
@@ -169,5 +177,14 @@
 
   "_14": "===== GECİKMELİ VERİ YÜKLEME (simgeler, totemler, ifadeler) =====",
   "data_load": "Yükleniyor…",
-  "data_err": "Veri yüklenemedi."
+  "data_err": "Veri yüklenemedi.",
+
+  "_15": "===== VİDEO OYNATICI =====",
+  "vp_play": "Oynat",
+  "vp_pause": "Duraklat",
+  "vp_replay": "Tekrar oynat",
+  "vp_seek": "Konum",
+  "vp_fs": "Tam ekran",
+  "vp_fs_exit": "Tam ekrandan çık",
+  "vp_download": "İndir"
 }

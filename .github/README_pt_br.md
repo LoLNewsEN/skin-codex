@@ -6,9 +6,9 @@
 
 **Skins e cosméticos de League of Legends em um só lugar**
 
-[![Website](https://img.shields.io/badge/Website-Open-c9ab70?style=for-the-badge&labelColor=0a1018)](https://lolnewsen.github.io/skin-codex)
-[![Discord](https://img.shields.io/badge/Discord-Join-5865F2?style=for-the-badge&logo=discord&logoColor=white&labelColor=0a1018)](https://discord.gg/ZEGB2y54bU)
-[![Issues](https://img.shields.io/badge/Issues-Report-5fd0c0?style=for-the-badge&logo=github&labelColor=0a1018)](../../../issues/new/choose)
+[![Site](https://img.shields.io/badge/Site-Abrir-c9ab70?style=for-the-badge&labelColor=0a1018)](https://lolnewsen.github.io/skin-codex)
+[![Discord](https://img.shields.io/badge/Discord-Entrar-5865F2?style=for-the-badge&logo=discord&logoColor=white&labelColor=0a1018)](https://discord.gg/ZEGB2y54bU)
+[![Problemas](https://img.shields.io/badge/Problemas-Relatar-5fd0c0?style=for-the-badge&logo=github&labelColor=0a1018)](../../../issues/new/choose)
 
 [English](README.md) · [Türkçe](README_tr.md) · [Deutsch](README_de_de.md) · [Español (España)](README_es_es.md) · [Español (México)](README_es_mx.md) · [Français](README_fr_fr.md) · [Italiano](README_it_it.md) · **Português (Brasil)** · [Polski](README_pl_pl.md) · [Русский](README_ru_ru.md) · [日本語](README_ja_jp.md) · [简体中文](README_zh_cn.md)
 
@@ -26,7 +26,7 @@ Um projeto de fã para buscar e filtrar em um só lugar as skins e outros itens 
 - **Campeões e skins:** filtre por raridade, linha de skins, universo e status de legado
 - **Linhas de skins e universos:** descrições e as skins que incluem
 - **Detalhes das skins:** artes, artes animadas (quando houver) e cromas
-- **Cosméticos:** estandartes, ícones, sentinelas e emotes
+- **Cosméticos:** estandartes, ícones, sentinelas, emotes e finalizações do Nexus
 - **12 idiomas**
 - Funciona no computador e no celular
 
@@ -40,4 +40,4 @@ As informações vêm dos arquivos do jogo de League of Legends e podem estar de
 
 ## Informações legais
 
-O Skin Codex é um projeto de fã feito com recursos da Riot Games sob a política «[Legal Jibber Jabber](https://www.riotgames.com/en/legal)» da Riot Games. Ele não é afiliado nem endossado pela Riot Games; todo o conteúdo do jogo pertence à Riot Games.
+O Skin Codex é um projeto de fã feito com recursos da Riot Games sob a política “[Legal Jibber Jabber](https://www.riotgames.com/en/legal)” da Riot Games. Ele não é afiliado nem endossado pela Riot Games; todo o conteúdo do jogo pertence à Riot Games.

@@ -15,6 +15,7 @@
   "nav_icons": "Icons",
   "nav_wards": "Wards",
   "nav_emotes": "Emotes",
+  "nav_finishers": "Nexus Finishers",
   "nav_credits": "Credits",
 
   "_03": "===== SEARCH =====",
@@ -26,6 +27,7 @@
   "icons_search_ph": "Search icons",
   "wards_search_ph": "Search wards",
   "emotes_search_ph": "Search emotes",
+  "finishers_search_ph": "Search finishers",
 
   "_04": "===== FILTERS AND SORTING =====",
   "f_rarity": "Rarity: all",
@@ -48,6 +50,7 @@
   "sort_default": "Sort: default",
   "sort_count_desc": "Skin count: high to low",
   "sort_count_asc": "Skin count: low to high",
+  "clear_filters": "Clear filters",
 
   "_05": "===== COUNTS AND LABELS =====",
   "count": "{n} skins",
@@ -57,6 +60,7 @@
   "icon_count": "{n} icons",
   "ward_count": "{n} wards",
   "emote_count": "{n} emotes",
+  "finisher_count": "{n} finishers",
   "champion": "Champion",
   "line_label": "Skinline: {name}",
   "uni_label": "Universe: {name}",
@@ -73,6 +77,7 @@
   "sec_emotes": "Emotes",
   "emote_champs": "Champions",
   "no_image": "No image",
+  "no_video": "Video has not been added yet.",
   "no_translation": "This line has not been translated yet. If you'd like to report it, open an issue on the GitHub page and submit the translation, and it will be fixed.",
 
   "_06": "===== PAGE INTROS =====",
@@ -82,6 +87,7 @@
   "icons_intro": "Browse every summoner icon. Filter by year, rarity, legacy status or esports team.",
   "wards_intro": "Browse every ward skin. Filter by event, rarity or legacy status.",
   "emotes_intro": "Browse every emote. Filter by category, event or champion.",
+  "finishers_intro": "Click a Nexus Finisher to watch its video.",
 
   "_07": "===== WHAT'S NEW =====",
   "new_patch": "Latest update: {p}",
@@ -93,6 +99,7 @@
   "new_icons": "New icons",
   "new_wards": "New wards",
   "new_emotes": "New emotes",
+  "new_finishers": "New Nexus Finishers",
   "new_banners": "New banners",
 
   "_08": "===== SKIN DETAILS =====",
@@ -119,6 +126,7 @@
   "empty_unis": "No universes found.",
   "empty_icons": "No icons match these filters.",
   "empty_wards": "No wards match these filters.",
+  "empty_finishers": "No finishers found.",
   "empty_emotes": "No emotes match these filters.",
 
   "_10": "===== RARITY =====",
@@ -133,9 +141,9 @@
 
   "_11": "===== CREDITS PAGE =====",
   "cr_purpose_t": "Purpose of the site",
-  "cr_purpose": "Skin Codex is a fan project that brings League of Legends skins, skinlines, universes, icons, wards, emotes and banners together in one place where you can search and filter them. It started as a tool for my own use, and I later improved it and opened it to everyone. It was made with the help of artificial intelligence and is free and non-commercial.",
+  "cr_purpose": "Skin Codex is a fan project that brings League of Legends skins, skinlines, universes, icons, wards, emotes, banners and Nexus Finishers together in one place where you can search and filter them. It started as a tool for my own use, and I later improved it and opened it to everyone. It was made with the help of artificial intelligence and is free and non-commercial.",
   "cr_data_t": "Data sources",
-  "cr_data": "Information about champions, skins, skinlines, universes, icons, wards, emotes and banners comes directly from the in-game files of League of Legends. The data may be outdated or contain errors.",
+  "cr_data": "Information about champions, skins, skinlines, universes, icons, wards, emotes, banners and Nexus Finishers comes directly from the in-game files of League of Legends. The data may be outdated or contain errors.",
   "cr_assets": "All images belong to Riot Games. They are fetched from CommunityDragon, and some are also kept on this site as local copies so they load faster:",
   "cr_report_t": "Feedback and contact",
   "cr_report": "If you find a wrong or missing translation, incorrect data or any other problem, you can report it by creating an issue on the GitHub page. For translation errors, mentioning the affected line and your suggested translation helps it get fixed faster. Or, for a faster response, you can reach out through the Discord server:",
@@ -169,5 +177,14 @@
 
   "_14": "===== LAZY DATA LOADING (icons, wards, emotes) =====",
   "data_load": "Loading…",
-  "data_err": "Data could not be loaded."
+  "data_err": "Data could not be loaded.",
+
+  "_15": "===== VIDEO PLAYER =====",
+  "vp_play": "Play",
+  "vp_pause": "Pause",
+  "vp_replay": "Replay",
+  "vp_seek": "Seek",
+  "vp_fs": "Full screen",
+  "vp_fs_exit": "Exit full screen",
+  "vp_download": "Download"
 }

@@ -6,9 +6,9 @@
 
 **League of Legendsのスキンとコスメティックを一か所で**
 
-[![Website](https://img.shields.io/badge/Website-Open-c9ab70?style=for-the-badge&labelColor=0a1018)](https://lolnewsen.github.io/skin-codex)
-[![Discord](https://img.shields.io/badge/Discord-Join-5865F2?style=for-the-badge&logo=discord&logoColor=white&labelColor=0a1018)](https://discord.gg/ZEGB2y54bU)
-[![Issues](https://img.shields.io/badge/Issues-Report-5fd0c0?style=for-the-badge&logo=github&labelColor=0a1018)](../../../issues/new/choose)
+[![ウェブサイト](https://img.shields.io/badge/%E3%82%A6%E3%82%A7%E3%83%96%E3%82%B5%E3%82%A4%E3%83%88-%E9%96%8B%E3%81%8F-c9ab70?style=for-the-badge&labelColor=0a1018)](https://lolnewsen.github.io/skin-codex)
+[![Discord](https://img.shields.io/badge/Discord-%E5%8F%82%E5%8A%A0-5865F2?style=for-the-badge&logo=discord&logoColor=white&labelColor=0a1018)](https://discord.gg/ZEGB2y54bU)
+[![課題](https://img.shields.io/badge/%E8%AA%B2%E9%A1%8C-%E5%A0%B1%E5%91%8A-5fd0c0?style=for-the-badge&logo=github&labelColor=0a1018)](../../../issues/new/choose)
 
 [English](README.md) · [Türkçe](README_tr.md) · [Deutsch](README_de_de.md) · [Español (España)](README_es_es.md) · [Español (México)](README_es_mx.md) · [Français](README_fr_fr.md) · [Italiano](README_it_it.md) · [Português (Brasil)](README_pt_br.md) · [Polski](README_pl_pl.md) · [Русский](README_ru_ru.md) · **日本語** · [简体中文](README_zh_cn.md)
 
@@ -18,7 +18,7 @@
 
 League of Legendsのスキンやその他のコスメティックを、一か所で検索・絞り込みできるファンプロジェクトです。
 
-**サイトを開く:** https://lolnewsen.github.io/skin-codex
+**サイトを開く：** https://lolnewsen.github.io/skin-codex
 
 ## 主な機能
 
@@ -26,7 +26,7 @@ League of Legendsのスキンやその他のコスメティックを、一か所
 - **チャンピオンとスキン：** レアリティ、スキンライン、ユニバース、レガシー状態で絞り込み
 - **スキンラインとユニバース：** 説明と含まれるスキン
 - **スキンの詳細：** スプラッシュアート、アニメーション版（対応スキンのみ）、クロマ
-- **コスメティック：** バナー、アイコン、ワード、エモート
+- **コスメティック：** バナー、アイコン、ワード、エモート、ネクサスフィニッシャー
 - **12言語に対応**
 - パソコンとスマートフォンに対応
 

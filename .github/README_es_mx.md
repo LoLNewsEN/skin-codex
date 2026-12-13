@@ -6,9 +6,9 @@
 
 **Aspectos y cosméticos de League of Legends en un solo lugar**
 
-[![Website](https://img.shields.io/badge/Website-Open-c9ab70?style=for-the-badge&labelColor=0a1018)](https://lolnewsen.github.io/skin-codex)
-[![Discord](https://img.shields.io/badge/Discord-Join-5865F2?style=for-the-badge&logo=discord&logoColor=white&labelColor=0a1018)](https://discord.gg/ZEGB2y54bU)
-[![Issues](https://img.shields.io/badge/Issues-Report-5fd0c0?style=for-the-badge&logo=github&labelColor=0a1018)](../../../issues/new/choose)
+[![Sitio web](https://img.shields.io/badge/Sitio_web-Abrir-c9ab70?style=for-the-badge&labelColor=0a1018)](https://lolnewsen.github.io/skin-codex)
+[![Discord](https://img.shields.io/badge/Discord-Unirse-5865F2?style=for-the-badge&logo=discord&logoColor=white&labelColor=0a1018)](https://discord.gg/ZEGB2y54bU)
+[![Reportes](https://img.shields.io/badge/Reportes-Enviar-5fd0c0?style=for-the-badge&logo=github&labelColor=0a1018)](../../../issues/new/choose)
 
 [English](README.md) · [Türkçe](README_tr.md) · [Deutsch](README_de_de.md) · [Español (España)](README_es_es.md) · **Español (México)** · [Français](README_fr_fr.md) · [Italiano](README_it_it.md) · [Português (Brasil)](README_pt_br.md) · [Polski](README_pl_pl.md) · [Русский](README_ru_ru.md) · [日本語](README_ja_jp.md) · [简体中文](README_zh_cn.md)
 
@@ -26,7 +26,7 @@ Un proyecto de fans para buscar y filtrar en un solo lugar los aspectos y otros 
 - **Campeones y aspectos:** filtra por rareza, línea de aspectos, universo y legado
 - **Líneas de aspectos y universos:** sus descripciones y los aspectos que incluyen
 - **Detalles del aspecto:** ilustraciones, ilustraciones animadas (cuando las hay) y cromas
-- **Cosméticos:** banderas, iconos, centinelas y emotes
+- **Cosméticos:** banderas, iconos, centinelas, emotes y remates de nexo
 - **12 idiomas**
 - Funciona en computadora y celular
 

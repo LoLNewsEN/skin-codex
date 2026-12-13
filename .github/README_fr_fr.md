@@ -6,9 +6,9 @@
 
 **Skins et cosmétiques de League of Legends au même endroit**
 
-[![Website](https://img.shields.io/badge/Website-Open-c9ab70?style=for-the-badge&labelColor=0a1018)](https://lolnewsen.github.io/skin-codex)
-[![Discord](https://img.shields.io/badge/Discord-Join-5865F2?style=for-the-badge&logo=discord&logoColor=white&labelColor=0a1018)](https://discord.gg/ZEGB2y54bU)
-[![Issues](https://img.shields.io/badge/Issues-Report-5fd0c0?style=for-the-badge&logo=github&labelColor=0a1018)](../../../issues/new/choose)
+[![Site](https://img.shields.io/badge/Site-Ouvrir-c9ab70?style=for-the-badge&labelColor=0a1018)](https://lolnewsen.github.io/skin-codex)
+[![Discord](https://img.shields.io/badge/Discord-Rejoindre-5865F2?style=for-the-badge&logo=discord&logoColor=white&labelColor=0a1018)](https://discord.gg/ZEGB2y54bU)
+[![Problèmes](https://img.shields.io/badge/Probl%C3%A8mes-Signaler-5fd0c0?style=for-the-badge&logo=github&labelColor=0a1018)](../../../issues/new/choose)
 
 [English](README.md) · [Türkçe](README_tr.md) · [Deutsch](README_de_de.md) · [Español (España)](README_es_es.md) · [Español (México)](README_es_mx.md) · **Français** · [Italiano](README_it_it.md) · [Português (Brasil)](README_pt_br.md) · [Polski](README_pl_pl.md) · [Русский](README_ru_ru.md) · [日本語](README_ja_jp.md) · [简体中文](README_zh_cn.md)
 
@@ -18,7 +18,7 @@
 
 Un projet de fan pour rechercher et filtrer au même endroit les skins et autres cosmétiques de League of Legends.
 
-**Ouvrir le site:** https://lolnewsen.github.io/skin-codex
+**Ouvrir le site :** https://lolnewsen.github.io/skin-codex
 
 ## Au programme
 
@@ -26,7 +26,7 @@ Un projet de fan pour rechercher et filtrer au même endroit les skins et autres
 - **Champions et skins :** filtres par rareté, gamme de skins, univers et statut legacy
 - **Gammes de skins et univers :** leurs descriptions et les skins qu'ils contiennent
 - **Détails des skins :** illustrations, illustrations animées (si disponibles) et chromas
-- **Cosmétiques :** bannières, icônes, balises et emotes
+- **Cosmétiques :** bannières, icônes, balises, emotes et finishers de Nexus
 - **12 langues**
 - Adapté aux ordinateurs et aux mobiles
 

@@ -15,6 +15,7 @@
   "nav_icons": "Ícones",
   "nav_wards": "Sentinelas",
   "nav_emotes": "Emotes",
+  "nav_finishers": "Finalizações do Nexus",
   "nav_credits": "Créditos",
 
   "_03": "===== BUSCA =====",
@@ -26,6 +27,7 @@
   "icons_search_ph": "Buscar ícones",
   "wards_search_ph": "Buscar sentinelas",
   "emotes_search_ph": "Buscar emotes",
+  "finishers_search_ph": "Buscar finalizações",
 
   "_04": "===== FILTROS E ORDENAÇÃO =====",
   "f_rarity": "Raridade: todas",
@@ -48,6 +50,7 @@
   "sort_default": "Ordem: padrão",
   "sort_count_desc": "Quantidade de skins: maior para menor",
   "sort_count_asc": "Quantidade de skins: menor para maior",
+  "clear_filters": "Limpar filtros",
 
   "_05": "===== CONTAGENS E RÓTULOS =====",
   "count": "{n} skins",
@@ -57,6 +60,7 @@
   "icon_count": "{n} ícones",
   "ward_count": "{n} sentinelas",
   "emote_count": "{n} emotes",
+  "finisher_count": "{n} finalizações",
   "champion": "Campeão",
   "line_label": "Linha de skins: {name}",
   "uni_label": "Universo: {name}",
@@ -73,6 +77,7 @@
   "sec_emotes": "Emotes",
   "emote_champs": "Campeões",
   "no_image": "Sem imagem",
+  "no_video": "O vídeo ainda não foi adicionado.",
   "no_translation": "Esta linha ainda não foi traduzida. Se quiser avisar, crie um relato de problema na página do GitHub com a tradução e ela será corrigida.",
 
   "_06": "===== INTRODUÇÕES DAS PÁGINAS =====",
@@ -82,6 +87,7 @@
   "icons_intro": "Explore todos os ícones de invocador. Filtre por ano, raridade, status de legado ou equipe de eSports.",
   "wards_intro": "Explore todas as skins de sentinela. Filtre por evento, raridade ou status de legado.",
   "emotes_intro": "Explore todos os emotes. Filtre por categoria, evento ou campeão.",
+  "finishers_intro": "Clique em uma finalização do Nexus para assistir ao vídeo.",
 
   "_07": "===== NOVIDADES =====",
   "new_patch": "Última atualização: {p}",
@@ -93,6 +99,7 @@
   "new_icons": "Novos ícones",
   "new_wards": "Novas sentinelas",
   "new_emotes": "Novos emotes",
+  "new_finishers": "Novas finalizações do Nexus",
   "new_banners": "Novos estandartes",
 
   "_08": "===== DETALHES DA SKIN =====",
@@ -119,6 +126,7 @@
   "empty_unis": "Nenhum universo encontrado.",
   "empty_icons": "Nenhum ícone corresponde a estes filtros.",
   "empty_wards": "Nenhuma sentinela corresponde a estes filtros.",
+  "empty_finishers": "Nenhuma finalização encontrada.",
   "empty_emotes": "Nenhum emote corresponde a estes filtros.",
 
   "_10": "===== RARIDADE =====",
@@ -133,9 +141,9 @@
 
   "_11": "===== PÁGINA DE CRÉDITOS =====",
   "cr_purpose_t": "Objetivo do site",
-  "cr_purpose": "O Skin Codex é um projeto de fã que reúne em um só lugar as skins, linhas de skins, universos, ícones, sentinelas, emotes e estandartes de League of Legends, para você buscar e filtrar. Ele começou como uma ferramenta para uso pessoal; depois eu o aprimorei e o abri para todos. Foi feito com a ajuda de inteligência artificial e é gratuito e sem fins comerciais.",
+  "cr_purpose": "O Skin Codex é um projeto de fã que reúne em um só lugar as skins, linhas de skins, universos, ícones, sentinelas, emotes, estandartes e finalizações do Nexus de League of Legends, para você buscar e filtrar. Ele começou como uma ferramenta para uso pessoal; depois eu o aprimorei e o abri para todos. Foi feito com a ajuda de inteligência artificial e é gratuito e sem fins comerciais.",
   "cr_data_t": "Fontes de dados",
-  "cr_data": "As informações de campeões, skins, linhas de skins, universos, ícones, sentinelas, emotes e estandartes vêm diretamente dos arquivos do jogo de League of Legends. Os dados podem estar desatualizados ou conter erros.",
+  "cr_data": "As informações de campeões, skins, linhas de skins, universos, ícones, sentinelas, emotes, estandartes e finalizações do Nexus vêm diretamente dos arquivos do jogo de League of Legends. Os dados podem estar desatualizados ou conter erros.",
   "cr_assets": "Todas as imagens pertencem à Riot Games. Elas são obtidas do CommunityDragon e algumas também ficam armazenadas como cópias locais neste site para carregarem mais rápido:",
   "cr_report_t": "Feedback e contato",
   "cr_report": "Se encontrar uma tradução errada ou ausente, dados incorretos ou qualquer outro problema, você pode avisar criando um relato de problema na página do GitHub. Em erros de tradução, informar a linha afetada e a tradução que você sugere ajuda a corrigir mais rápido. Ou, para uma resposta mais rápida, você pode entrar em contato pelo servidor do Discord:",
@@ -169,5 +177,14 @@
 
   "_14": "===== CARREGAMENTO ADIADO DOS DADOS (ícones, sentinelas, emotes) =====",
   "data_load": "Carregando…",
-  "data_err": "Não foi possível carregar os dados."
+  "data_err": "Não foi possível carregar os dados.",
+
+  "_15": "===== REPRODUTOR DE VÍDEO =====",
+  "vp_play": "Reproduzir",
+  "vp_pause": "Pausar",
+  "vp_replay": "Repetir",
+  "vp_seek": "Posição",
+  "vp_fs": "Tela cheia",
+  "vp_fs_exit": "Sair da tela cheia",
+  "vp_download": "Baixar"
 }

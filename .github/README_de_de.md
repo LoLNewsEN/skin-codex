@@ -6,9 +6,9 @@
 
 **Skins und Kosmetik aus League of Legends an einem Ort**
 
-[![Website](https://img.shields.io/badge/Website-Open-c9ab70?style=for-the-badge&labelColor=0a1018)](https://lolnewsen.github.io/skin-codex)
-[![Discord](https://img.shields.io/badge/Discord-Join-5865F2?style=for-the-badge&logo=discord&logoColor=white&labelColor=0a1018)](https://discord.gg/ZEGB2y54bU)
-[![Issues](https://img.shields.io/badge/Issues-Report-5fd0c0?style=for-the-badge&logo=github&labelColor=0a1018)](../../../issues/new/choose)
+[![Website](https://img.shields.io/badge/Website-%C3%96ffnen-c9ab70?style=for-the-badge&labelColor=0a1018)](https://lolnewsen.github.io/skin-codex)
+[![Discord](https://img.shields.io/badge/Discord-Beitreten-5865F2?style=for-the-badge&logo=discord&logoColor=white&labelColor=0a1018)](https://discord.gg/ZEGB2y54bU)
+[![Probleme](https://img.shields.io/badge/Probleme-Melden-5fd0c0?style=for-the-badge&logo=github&labelColor=0a1018)](../../../issues/new/choose)
 
 [English](README.md) · [Türkçe](README_tr.md) · **Deutsch** · [Español (España)](README_es_es.md) · [Español (México)](README_es_mx.md) · [Français](README_fr_fr.md) · [Italiano](README_it_it.md) · [Português (Brasil)](README_pt_br.md) · [Polski](README_pl_pl.md) · [Русский](README_ru_ru.md) · [日本語](README_ja_jp.md) · [简体中文](README_zh_cn.md)
 
@@ -26,7 +26,7 @@ Ein Fanprojekt, mit dem du Skins und andere kosmetische Inhalte aus League of Le
 - **Champions und Skins:** Filter nach Seltenheit, Skinlinie, Universum und Legacy-Status
 - **Skinlinien und Universen:** Beschreibungen und zugehörige Skins
 - **Skin-Details:** Splash-Arts, animierte Splash-Arts (falls vorhanden) und Chromas
-- **Kosmetik:** Banner, Symbole, Wächter und Emotes
+- **Kosmetik:** Banner, Symbole, Wächter, Emotes und Nexus-Finisher
 - **12 Sprachen**
 - Für Desktop und Mobilgeräte geeignet
 

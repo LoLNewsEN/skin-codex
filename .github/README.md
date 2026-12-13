@@ -26,7 +26,7 @@ A fan project where you can search and filter League of Legends skins and other 
 - **Champions and skins:** filter by rarity, skinline, universe and legacy status
 - **Skinlines and universes:** their descriptions and the skins they include
 - **Skin details:** splash art, animated splash art (where available) and chromas
-- **Cosmetics:** banners, icons, wards and emotes
+- **Cosmetics:** banners, icons, wards, emotes and Nexus Finishers
 - **12 languages**
 - Works on desktop and mobile
 
