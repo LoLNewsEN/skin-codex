@@ -1,0 +1,3 @@
+[CommunityDragon](https://raw.communitydragon.org/) for all image assets
+JumaraloHexCore for the Español (México) / es-MX translation
+Sanya Infinite for the Russian / ru-RU translation

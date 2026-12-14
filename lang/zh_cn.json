@@ -151,6 +151,9 @@
   "cr_legal_t": "法律信息",
   "cr_legal": "Skin Codex 是依据 Riot Games 的“Legal Jibber Jabber”政策、使用 Riot Games 素材制作的粉丝项目。本站与 Riot Games 无关联，也未获其认可；所有游戏内容均归 Riot Games 所有。",
   "cr_rm": "如果 Riot Games 或权利人要求移除任何内容，该内容将被移除。",
+  "cr_thanks": "鸣谢",
+  "cr_changelog": "更新日志",
+  "cr_load_err": "无法加载文件，请稍后重试。",
 
   "_12": "===== 页脚 =====",
   "footer": "Skin Codex 是依据 Riot Games 的“Legal Jibber Jabber”政策、使用 Riot Games 素材制作的粉丝项目。Riot Games 不对本项目表示认可或提供赞助。本网站与 Riot Games 无关联；所有游戏内容均归 Riot Games 所有。",

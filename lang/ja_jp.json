@@ -151,6 +151,9 @@
   "cr_legal_t": "法的情報",
   "cr_legal": "Skin Codexは、Riot Gamesの「Legal Jibber Jabber」ポリシーに基づき、Riot Gamesのアセットを使用して作られたファンプロジェクトです。Riot Gamesとは提携しておらず、承認も受けていません。ゲーム内コンテンツはすべてRiot Gamesに帰属します。",
   "cr_rm": "Riot Gamesまたは権利者がコンテンツの削除を求めた場合、そのコンテンツは削除されます。",
+  "cr_thanks": "謝辞",
+  "cr_changelog": "更新履歴",
+  "cr_load_err": "ファイルを読み込めませんでした。しばらくしてからもう一度お試しください。",
 
   "_12": "===== フッター =====",
   "footer": "Skin Codexは、Riot Gamesの「Legal Jibber Jabber」ポリシーに基づき、Riot Gamesのアセットを使用して作られたファンプロジェクトです。Riot Gamesは本プロジェクトを承認・後援していません。本サイトはRiot Gamesとは提携しておらず、ゲーム内コンテンツはすべてRiot Gamesに帰属します。",

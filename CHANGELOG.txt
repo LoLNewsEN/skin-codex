@@ -1,3 +1,22 @@
+• 14 Aralık 2026 Pazar
+
+(Site)
+
+Eklendi
+- Günlük ve Teşekkürler eklendi.
+- Renk penceresinin altına "Renkler" listesi eklendi. O kostüme ait diğer renkler listeleniyor ve tek dokunuşla geçiş yapılabiliyor.
+
+Değiştirildi
+- Çok renge sahip kostümlerde renk listesi yatay kaydırma yerine alt alta ızgara şeklinde bölünüyor; tüm renklere kaydırmadan anında erişiliyor. 25 renkli kostümler bile az yer kaplayacak şekilde listede yalnızca küçük görseller gösteriliyor, renk adı başlıkta ve dokunulunca/üzerine gelince görünüyor.
+- Renk penceresi küçük ekranlarda kaydırılabilir hale getirildi. Telefonda liste varken renk görseli küçültülerek liste ile birlikte ekrana sığması sağlandı.
+- Simge, totem, ifade ve kostüm pencerelerinde sağ üstteki göz butonu yerine indirme butonu ile değiştirildi.
+
+Düzeltildi
+- Telefonda listeden başka bir renk seçince pencerenin en üste sıçraması giderildi; seçilen renk görünür kalıyor.
+
+
+************
+
 • 13 Aralık 2026 Pazar
 
 (Site)
