@@ -2,6 +2,9 @@
 
 (Site)
 
+Eklendi
+- Diğer diller için teşekkür yazısı.
+
 Düzeltildi
 - Silinmiş veya yerel klasörde bulunmayan görsellerde indirme butonunun çalışmaması giderildi. Görseller artık önce yerel klasörde aranıyor, bulunursa oradan indiriliyor, bulunamazsa CDragon'dan indiriliyor.
 

@@ -1,5 +1,8 @@
 • December 15, 2026
 
+Added
+- Thanks for other languages.
+
 Fixed
 - Fixed the download button failing for images that were deleted or missing from the local folder. Images are now looked up in the local folder first and downloaded from there if found, otherwise CDragon is used as a fallback.
 
