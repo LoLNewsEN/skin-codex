@@ -20,7 +20,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;700&family=Manrope:wght@400;500;700&family=Saira:wght@500;600;700&display=swap" rel="stylesheet">
 <style>
-:root{--nw:124px;--ic:30px;--bg:#0a1018;--ink:#ece6d8;--mute:#98a2ad;--gold:#c9ab70;--line:rgba(201,171,112,.22);--glass:rgba(12,18,27,.62)}
+:root{--nw:118px;--ic:30px;--bg:#0a1018;--ink:#ece6d8;--mute:#98a2ad;--gold:#c9ab70;--line:rgba(201,171,112,.22);--glass:rgba(12,18,27,.62)}
 *{box-sizing:border-box}html{scroll-padding-top:90px;overflow-y:scroll}
 body{margin:0;background:var(--bg);color:var(--ink);font:400 15px/1.6 Manrope,system-ui,sans-serif;padding-left:var(--nw);display:flex;flex-direction:column}
 #bg{position:fixed;inset:0 0 auto 0;height:90vh;z-index:0;pointer-events:none;overflow:hidden;contain:strict}
@@ -122,15 +122,15 @@ footer{position:relative;z-index:1;flex:none;margin-top:auto;text-align:center;c
 .rm{display:inline-block;position:relative;width:22px;height:22px;margin-right:6px;vertical-align:-6px}
 .rm img{position:absolute;inset:0;width:100%;height:100%;object-fit:contain}
 #lg{position:absolute;top:16px;right:20px;z-index:10;flex:none;background-color:rgba(10,16,24,.88);padding-left:20px}
-#nav{position:fixed;inset:0 auto 0 0;width:var(--nw);z-index:25;display:grid;grid-template-rows:1fr auto 1fr;justify-items:center;padding:22px 0;background:rgba(8,13,20,.94);border-right:1px solid var(--line)}
-#nav .g{display:flex;flex-direction:column;gap:6px}
+#nav{position:fixed;inset:0 auto 0 0;width:var(--nw);z-index:25;display:grid;grid-template-rows:1fr auto 1fr;justify-items:center;padding:18px 0;background:rgba(8,13,20,.94);border-right:1px solid var(--line)}
+#nav .g{display:flex;flex-direction:column;gap:5px}
 #nav .g.t{align-self:start}#nav .g.m{align-self:center}#nav .g.b{align-self:end}
-#nav button{all:unset;box-sizing:border-box;display:block;cursor:pointer;width:104px;padding:11px 0 9px;border-radius:18px;text-align:center;color:var(--mute);font-size:14px;font-weight:500;line-height:1.2}
-#nav button i{display:flex;align-items:center;justify-content:center;height:var(--ic);font:normal 30px/1 "Cormorant Garamond",serif;margin-bottom:5px;opacity:.6;transition:opacity .2s}
+#nav button{all:unset;box-sizing:border-box;display:block;cursor:pointer;width:104px;padding:10px 0 8px;border-radius:17px;text-align:center;color:var(--mute);font-size:13px;font-weight:500;line-height:1.2}
+#nav button i{display:flex;align-items:center;justify-content:center;height:var(--ic);font:normal 30px/1 "Cormorant Garamond",serif;margin-bottom:4px;opacity:.6;transition:opacity .2s}
 #nav button i img{width:var(--ic);height:var(--ic);object-fit:contain;display:block}
 #nav button:hover i,#nav button.on i{opacity:1}
 #nav button i.nwi{opacity:1}
-#nav .nwb{white-space:nowrap;font:800 12px/1 Manrope,sans-serif;letter-spacing:.12em;color:var(--gold);border:1.5px solid var(--gold);border-radius:8px;padding:5px 7px 5px 9px;box-shadow:0 0 14px rgba(201,171,112,.25)}
+#nav .nwb{white-space:nowrap;font:800 11.5px/1 Manrope,sans-serif;letter-spacing:.12em;color:var(--gold);border:1.5px solid var(--gold);border-radius:8px;padding:5px 7px 5px 9px;box-shadow:0 0 14px rgba(201,171,112,.25)}
 #nav button:hover{color:var(--ink)}
 #nav button.on{color:var(--gold);background:rgba(201,171,112,.12)}
 #nav button:focus-visible{outline:2px solid var(--gold)}
@@ -166,8 +166,8 @@ footer{position:relative;z-index:1;flex:none;margin-top:auto;text-align:center;c
 #crc ul{margin:0;padding-left:20px}
 @media(min-width:900px){body.cr main{padding-top:32px;padding-bottom:16px}body.cr footer{padding-bottom:14px}}
 body.cr #bg,body.bnr #bg{display:none}
-@media(min-width:701px){#nav .g.b button{width:84px;padding:7px 0 6px;font-size:12px;border-radius:14px}#nav .g.b button i{height:22px;margin-bottom:3px}#nav .g.b button i img{width:22px;height:22px}}
-@media(min-width:701px) and (max-height:820px){:root{--nw:112px;--ic:26px}#nav button{width:94px;padding:8px 0 7px;font-size:13px}#nav .g{gap:4px}#nav .nwb{font-size:11px;padding:4px 6px 4px 8px}#nav .g.b button{width:78px;font-size:11px}}
+@media(min-width:701px){#nav .g.b button{width:72px;padding:5px 0 4px;font-size:11px;border-radius:12px}#nav .g.b button i{height:18px;margin-bottom:2px}#nav .g.b button i img{width:18px;height:18px}}
+@media(min-width:701px) and (max-height:820px){:root{--nw:110px;--ic:27px}#nav button{width:98px;padding:7px 0 6px;font-size:12.5px}#nav .g{gap:3px}#nav .nwb{font-size:10.5px;padding:4px 6px 4px 7px}#nav .g.b button{width:68px;font-size:10.5px}}
 @media(max-width:700px){
 :root{--ic:24px}
 body{padding-left:0;padding-bottom:124px}#dr{inset:0 0 124px 0}#lg{top:10px;right:10px}#ht{left:16px;top:12px}#v-home,#v-new{padding-top:24px}
@@ -175,8 +175,8 @@ body{padding-left:0;padding-bottom:124px}#dr{inset:0 0 124px 0}#lg{top:10px;righ
 #nav .g{flex-direction:row;gap:0}#nav .g.t{display:none}
 #nav button{width:50px;padding:8px 0;font-size:11px}#nav button i{margin-bottom:2px}#nav .nwb{font-size:10px;padding:3px 6px 3px 7px;border-width:1px}
 /* telefon */
-#nav{display:grid;grid-template-columns:repeat(12,minmax(0,1fr));grid-template-rows:repeat(2,1fr);grid-auto-flow:row;align-items:stretch;padding:4px 2px}#nav .g.m,#nav .g.b{display:contents}
-#nav .g button{grid-column:span 2}#nav .g button[data-v="icons"]{grid-column:2/span 2}
+#nav{display:grid;grid-template-columns:repeat(12,minmax(0,1fr));grid-template-rows:repeat(2,1fr);grid-auto-flow:row;align-items:stretch;padding:4px 2px;background:#080d14}#nav .g.m,#nav .g.b{display:contents}
+#nav .g button{grid-column:span 2}
 #nav button{display:flex;flex-direction:column;align-items:center;justify-content:flex-start;width:100%;height:58px;min-width:0;margin:1px 0;padding:6px 0 0;font-size:8.5px;line-height:1.15;letter-spacing:-.2px;text-align:center;overflow:hidden}
 #nav .g button[data-v] i{height:26px;margin-bottom:4px}#nav .g button[data-v] i img{width:24px;height:24px}#nav button span{width:100%;overflow-wrap:anywhere}
 #lg{max-width:calc(100vw - 170px);padding-left:12px;font-size:12px;text-overflow:ellipsis}#ht{font-size:24px;top:18px}
@@ -487,7 +487,7 @@ select option{white-space:normal;overflow-wrap:anywhere;padding:10px 12px;font-s
 @media(max-width:700px){.card .ds{font-size:10.5px;line-height:1.3}
 .bar.fb{display:grid;grid-template-columns:1fr 1fr;width:100%;max-width:100%;margin-left:0;transform:none;grid-auto-flow:row dense}
 .bar.fb input{grid-column:1/-1}.bar.fb select{width:100%;field-sizing:fixed}.bar.fb select.wd{grid-column:1/-1}}
-@media(min-width:701px) and (max-height:760px){#nav button{padding:5px 0 4px;font-size:12px}#nav button i{height:20px;font-size:20px;margin-bottom:2px}#nav button i img{width:20px;height:20px}#nav .g{gap:2px}}
+@media(min-width:701px) and (max-height:760px){#nav button{padding:5px 0 4px;font-size:12px}#nav button i{height:23px;font-size:23px;margin-bottom:2px}#nav button i img{width:23px;height:23px}#nav .g{gap:2px}}
 #nav,#nav *{-webkit-user-select:none;user-select:none;-webkit-touch-callout:none}
 .row>.lsw{align-self:center}
 @media(max-width:560px){.row>.lsw{align-self:flex-start}}
@@ -502,6 +502,8 @@ select option{white-space:normal;overflow-wrap:anywhere;padding:10px 12px;font-s
 @media(max-width:700px){#cm .cls{--cs:46px;gap:6px}#cm .cls[data-t="1"]{--cs:64px;gap:8px}#cm .cls[data-t="2"]{--cs:52px}
 #cm .cmo,#cm .cmo .ci{width:auto}#cm .cmo .ci{height:auto}
 #cm.hl .cim{max-width:170px}#cm.hl .cb{gap:14px;padding:16px}#cm .cl{padding:12px 14px}#cm.hl .chd{padding-bottom:8px;margin-bottom:8px}}
+#sgrid .im{position:relative}#sgrid .sl{position:absolute;top:8px;right:8px;padding:4px 8px;border-radius:8px;background:var(--gold);color:#111;font:800 13px/1 Manrope,sans-serif}#sgrid .m{display:flex;flex-direction:column;gap:6px}#sgrid .m>b{font-size:16px}#sgrid small{display:flex;justify-content:space-between;align-items:center;font-size:15px}#sgrid .sd{color:var(--gold);font-weight:800}#sgrid small s{opacity:.6}
+@media(max-width:700px){#sgrid .m>b{font-size:13px;line-height:1.25}#sgrid small{font-size:13px}#sgrid .sl{font-size:11px;padding:3px 7px;top:6px;right:6px}#sgrid .m{gap:4px}}
 </style>
 </head>
 <body>
@@ -511,6 +513,7 @@ select option{white-space:normal;overflow-wrap:anywhere;padding:10px 12px;font-s
 <div class="g t"></div>
 <div class="g m">
 <button data-v="new" data-h="new"><i class="nwi"><b class="nwb" data-i="badge_new">NEW</b></i><span data-i="nav_new"></span></button>
+<button data-v="sales" data-h="sales"><i><img src="img/icon/sales.png" alt="" onerror="this.replaceWith(document.createTextNode('%'))"></i><span data-i="nav_sales"></span></button>
 <button data-v="home" data-h=""><i><img src="img/icon/main.png" alt="" onerror="this.parentNode.remove()"></i><span data-i="nav_home"></span></button>
 <button data-v="skins" data-h="skins"><i><img src="img/icon/skin.png" alt="" onerror="this.parentNode.remove()"></i><span data-i="nav_skins"></span></button>
 <button data-v="lines" data-h="skinlines"><i><img src="img/icon/skinline.png" alt="" onerror="this.parentNode.remove()"></i><span data-i="nav_lines"></span></button>
@@ -568,6 +571,12 @@ select option{white-space:normal;overflow-wrap:anywhere;padding:10px 12px;font-s
 <div class="bar" id="ubar"><input id="uq" type="search" data-ph="unis_search_ph" data-al="search_aria"><select id="us"></select></div>
 <div class="tag" id="utag"></div>
 <div id="ugrid"></div>
+</section>
+<section class="view" id="v-sales">
+<h1 data-i="nav_sales"></h1>
+<p class="sub" data-i="sales_intro"></p>
+<div class="tag" id="stag"></div>
+<div id="sgrid"></div>
 </section>
 <section class="view" id="v-banners">
 <h1 data-i="nav_banners"></h1>
@@ -630,13 +639,14 @@ select option{white-space:normal;overflow-wrap:anywhere;padding:10px 12px;font-s
 <aside id="sd"><button id="sdt" type="button" aria-expanded="false" aria-controls="sdl"><svg width="14" height="14" viewBox="0 0 14 14" aria-hidden="true"><path d="M2.5 4.5l4.5 5 4.5-5" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg><span></span></button><div class="sl" id="sdl"></div></aside></div>
 <div id="zv" aria-hidden="true"><div class="zt"><button type="button" data-zm="a"></button><button type="button" data-zm="s"></button></div><video class="zva" muted loop playsinline disablepictureinpicture></video><img alt=""></div>
 <div id="cm" role="dialog" aria-modal="true"><div class="cb"></div><div class="cl"></div></div>
-<script src="data/data.js?v=653519497"></script>
-<script src="data/local.js?v=653519497"></script>
-<script src="data/chromas.js?v=653519497"></script>
-<script src="data/banners.js?v=653519497"></script>
-<script src="data/anim.js?v=653519497" onerror="this.remove()"></script>
+<script src="data/data.js?v=4209173502"></script>
+<script src="data/local.js?v=4209173502"></script>
+<script src="data/chromas.js?v=4209173502"></script>
+<script src="data/banners.js?v=4209173502"></script>
+<script src="data/anim.js?v=4209173502" onerror="this.remove()"></script>
+<script src="data/sales.js?v=4209173502" onerror="this.remove()"></script>
 <!-- gecikmeli veri; ?v= damgasını build_data.py ekler -->
-<template id="lz"><script src="data/icons.js?v=653519497"></script><script src="data/wards.js?v=653519497"></script><script src="data/emotes.js?v=653519497"></script><script src="data/finishers.js?v=653519497"></script></template>
+<template id="lz"><script src="data/icons.js?v=4209173502"></script><script src="data/wards.js?v=4209173502"></script><script src="data/emotes.js?v=4209173502"></script><script src="data/finishers.js?v=4209173502"></script></template>
 <script>
 const D=DATA,$=s=>document.querySelector(s),esc=s=>String(s).replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
 /* arama normalizasyonu */
@@ -760,7 +770,7 @@ document.querySelectorAll('[data-ph]').forEach(e=>{e.placeholder=t(e.dataset.ph)
 luKey=null;fillLU();
 [['#hs',hs],['#ls',ls],['#us',us]].forEach(([id,v])=>{$(id).innerHTML=['','count_desc','count_asc'].map(k=>`<option value="${k}"${k===v?' selected':''}>${esc(t(k?'sort_'+k:'sort_default'))}</option>`).join('');$(id).setAttribute('aria-label',t('sort_aria'))});
 $('#lg').setAttribute('aria-label',t('language'));$('#nav').setAttribute('aria-label',t('nav_aria'));
-fitNew();fitUI();renderHome();renderSkins();renderLines();renderUnis();renderBanners();renderIcons(1);renderWards(1);renderEmotes(1);renderFin();renderNew();route(1)}
+fitNew();fitUI();renderHome();renderSkins();renderLines();renderUnis();renderBanners();renderIcons(1);renderWards(1);renderEmotes(1);renderFin();renderNew();renderSales();route(1)}
 function fitNew(){const b=$('.nwb');if(!b)return;b.style.fontSize='';let fs=parseFloat(getComputedStyle(b).fontSize);const max=b.closest('button').clientWidth-18;
 while(b.offsetWidth>max&&fs>7){fs-=.5;b.style.fontSize=fs+'px'}}
 addEventListener('resize',fitNew);
@@ -875,6 +885,27 @@ $('#bq').addEventListener('input',e=>{bq=e.target.value;renderBanners();toTop('#
 const bnOpen=e=>{const c=e.target.closest('.card');const b=c&&BN.find(x=>x.k===c.dataset.b);if(!b)return;
 zvRst();const i=$('#zv img'),lo=locPath('b',b.k);i.onerror=()=>{if(lo&&i.getAttribute('src')===lo)i.src=CD+b.p;else zvOff()};
 i.alt=bnName(b);i.src=lo||CD+b.p;$('#zv').classList.add('on')};$('#bgrid').addEventListener('click',bnOpen);$('#nb').addEventListener('click',bnOpen);
+/* haftalık indirimler */
+const SL=((window.SALES||{}).items||[]).map(([id,ty,n,p,sp,pc,end])=>({id,ty,n,p,sp,pc,end}))
+const gSL=new VG($('#sgrid'),{minW:250,ar:.5,pad:96})
+let slT=0
+const slClock=ms=>{const s=Math.floor(ms/1e3),d=Math.floor(s/86400),p=n=>String(n).padStart(2,'0'),c=p(Math.floor(s%86400/3600))+':'+p(Math.floor(s%3600/60))+':'+p(s%60)
+return d?new Intl.NumberFormat(LOC,{style:'unit',unit:'day',unitDisplay:'narrow'}).format(d)+' '+c:c}
+const slTick=()=>{const ms=Math.max(0,...SL.map(x=>x.end))-Date.now()
+$('#stag').textContent=ms>0?t('sale_ends',{d:slClock(ms)}):''}
+const slHTML=x=>{
+const ch=x.ty==='CHAMPION',s=ch?repSkin(String(x.id)):byId.get(x.id),a=ch?`data-ch="${x.id}"`:`data-id="${x.id}"`,nm=ch?cn(String(x.id)):s?sn(s):x.n
+return `<button class="card" ${a}><div class="im">${s?`<img decoding="async" ${ims(s,1)} alt="">`:''}<b class="sl">${esc(t('sale_discount_pct',{pct:x.pc}))}</b></div><div class="m"><b>${esc(nm||x.n)}</b><small><span class="sd">${x.sp} RP</span><s title="${esc(t('sale_price_original'))}">${x.p}</s></small></div></button>`
+}
+function renderSales(){
+gSL.set(SL,slHTML,t('empty_sales'))
+slTick()
+clearInterval(slT)
+slT=setInterval(()=>{if(base==='sales')slTick()},1000)
+}
+$('#sgrid').addEventListener('click',e=>{const c=e.target.closest('.card')
+if(!c)return
+go(c.dataset.ch?'champion/'+c.dataset.ch:c.dataset.id)})
 /* olaylar */
 const upEl=()=>$('#dr').classList.contains('open')?$('#pn'):document.scrollingElement;
 const upChk=()=>$('#up').classList.toggle('on',upEl().scrollTop>500);
@@ -1236,8 +1267,8 @@ $('#sdt').addEventListener('click',()=>sdSet(!sdOpen));
 $('#sdl').addEventListener('click',e=>{const b=e.target.closest('.sr');if(!b)return;go(b.dataset.id);if(matchMedia('(max-width:700px)').matches)sdSet(false)});
 sdSet(false);
 /* hash yönlendirme */
-const VH={'':'home',new:'new',skins:'skins',skinlines:'lines',universes:'unis',banners:'banners',icons:'icons',wards:'wards',emotes:'emotes',finishers:'finishers',credits:'credits'};
-const BH=()=>({home:hc?'champion/'+hc:'',new:'new',skins:'skins',lines:'skinlines',unis:'universes',banners:'banners',icons:'icons',wards:'wards',emotes:'emotes',finishers:'finishers',credits:'credits'});
+const VH={'':'home',new:'new',sales:'sales',skins:'skins',skinlines:'lines',universes:'unis',banners:'banners',icons:'icons',wards:'wards',emotes:'emotes',finishers:'finishers',credits:'credits'};
+const BH=()=>({home:hc?'champion/'+hc:'',new:'new',sales:'sales',skins:'skins',lines:'skinlines',unis:'universes',banners:'banners',icons:'icons',wards:'wards',emotes:'emotes',finishers:'finishers',credits:'credits'});
 let base='home';
 const cur=()=>decodeURIComponent(location.hash.slice(1));
 const go=h=>{if(cur()===h)route();else location.hash=h};
@@ -1254,7 +1285,8 @@ else if((m=h.match(/^champion\/(\d+)$/))&&champSkins.has(+m[1])){base='home';shu
 else{base='home';shut()}
 const rst=base==='new'&&nbDirty&&Object.hasOwn(VH,h);
 if(base!==pb||rst){if(base==='new')newBg();else bgClear()}
-if(base!==pb){SM.clear();if(base==='lines')renderLines();if(base==='unis')renderUnis();if(base==='new')renderNew();if(base==='icons')renderIcons(1);if(base==='wards')renderWards(1);if(base==='emotes')renderEmotes(1);if(base==='finishers')renderFin()}
+if(base!==pb){SM.clear();if(base==='lines')renderLines();if(base==='unis')renderUnis();if(base==='new')renderNew();if(base==='icons')renderIcons(1);if(base==='wards')renderWards(1);if(base==='emotes')renderEmotes(1);if(base==='finishers')renderFin()
+if(base==='sales')renderSales()}
 document.querySelectorAll('.view').forEach(v=>v.classList.toggle('on',v.id==='v-'+base));document.body.classList.toggle('cr',base==='credits');document.body.classList.toggle('nw',base==='new');document.body.classList.toggle('bnr',['banners','icons','wards','emotes','finishers'].includes(base));
 document.querySelectorAll('#nav button').forEach(b=>b.classList.toggle('on',b.dataset.v===base));
 VGS.forEach(v=>v.upd())}
@@ -1386,8 +1418,9 @@ if(l.startsWith('- ')){if(!ul){ul=document.createElement('ul');sec.append(ul)}ul
 else{ul=null;sec.append(el('h4',l))}}
 box.querySelectorAll('details').forEach(x=>{if(x.children.length<2)x.remove()})}
 async function show(kind,title){const n=++req;document.getElementById('crt').textContent=title;
-box.className=kind==='thanks'?'thx':'';box.textContent='…';document.getElementById('crx').setAttribute('aria-label',t('close'));d.showModal();
-try{const r=await fetch(F[kind],{cache:'no-store'});if(!r.ok)throw 0;const txt=await r.text();
+box.className=kind==='thanks'?'thx':'';box.lang=kind==='thanks'?LOC:'en';box.textContent='…';document.getElementById('crx').setAttribute('aria-label',t('close'));d.showModal();
+try{let r=kind==='thanks'?await fetch(`info/thanks_${LOC.toLowerCase()}.txt`,{cache:'no-store'}).catch(()=>null):null;
+if(!r||!r.ok)r=await fetch(F[kind],{cache:'no-store'});if(!r.ok)throw 0;const txt=await r.text();
 if(n!==req)return;box.textContent='';(kind==='thanks'?thanks:log)(txt);box.scrollTop=0}
 catch(e){if(n===req)box.textContent=t('cr_load_err')}}
 document.querySelectorAll('.crb button').forEach(b=>b.addEventListener('click',()=>show(b.dataset.doc,b.textContent)));

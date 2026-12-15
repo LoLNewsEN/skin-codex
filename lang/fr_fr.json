@@ -109,9 +109,7 @@
   "list_line": "Afficher les {n} skins de cette gamme",
   "list_uni": "Afficher les {n} skins de cet univers",
   "more": "{n} skins de plus.",
-  "splash_hint": "Survolez pour voir l'illustration complète",
   "splash_view": "Voir l'illustration complète",
-  "full_view": "Voir en pleine qualité",
   "splash_anim": "Animé",
   "splash_still": "Normal",
   "sec_chroma": "Chromas",
@@ -194,13 +192,8 @@
   "_16": "===== PROMOTIONS HEBDOMADAIRES =====",
   "nav_sales": "Promotions hebdomadaires",
   "sales_intro": "Découvrez les skins actuellement en promotion cette semaine.",
-  "sale_count": "{n} skins en promotion",
-  "sale_badge": "PROMO",
   "sale_ends": "La promotion se termine dans {d}",
   "sale_price_original": "Prix d'origine",
-  "sale_price_discounted": "Prix promotionnel",
   "sale_discount_pct": "-{pct}%",
-  "f_discount_all": "Réduction : toutes",
-  "f_discount_range": "{min}%–{max}% de réduction",
   "empty_sales": "Aucun skin n'est en promotion pour le moment."
 }

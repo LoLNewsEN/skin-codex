@@ -109,9 +109,7 @@
   "list_line": "Pokaż skórki z tej linii ({n})",
   "list_uni": "Pokaż skórki z tego uniwersum ({n})",
   "more": "Jeszcze skórek: {n}.",
-  "splash_hint": "Najedź kursorem, aby zobaczyć pełną grafikę",
   "splash_view": "Zobacz pełną grafikę",
-  "full_view": "Zobacz w pełnej jakości",
   "splash_anim": "Animowany",
   "splash_still": "Zwykły",
   "sec_chroma": "Chromy",
@@ -194,13 +192,8 @@
   "_16": "===== COTYGODNIOWE PROMOCJE =====",
   "nav_sales": "Cotygodniowe promocje",
   "sales_intro": "Przeglądaj skórki objęte promocją w tym tygodniu.",
-  "sale_count": "Skórki w promocji: {n}",
-  "sale_badge": "PROMOCJA",
   "sale_ends": "Promocja kończy się za {d}",
   "sale_price_original": "Cena wyjściowa",
-  "sale_price_discounted": "Cena promocyjna",
   "sale_discount_pct": "-{pct}%",
-  "f_discount_all": "Zniżka: wszystkie",
-  "f_discount_range": "Zniżka {min}%–{max}%",
   "empty_sales": "Obecnie żadna skórka nie jest objęta promocją."
 }

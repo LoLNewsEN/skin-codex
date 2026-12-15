@@ -109,9 +109,7 @@
   "list_line": "Mostra le {n} skin di questa linea",
   "list_uni": "Mostra le {n} skin di questo universo",
   "more": "Altre {n} skin.",
-  "splash_hint": "Passa il cursore per vedere l'illustrazione completa",
   "splash_view": "Vedi l'illustrazione completa",
-  "full_view": "Visualizza in qualità originale",
   "splash_anim": "Animato",
   "splash_still": "Normale",
   "sec_chroma": "Chroma",
@@ -194,13 +192,8 @@
   "_16": "===== OFFERTE SETTIMANALI =====",
   "nav_sales": "Offerte settimanali",
   "sales_intro": "Scopri le skin attualmente in offerta questa settimana.",
-  "sale_count": "{n} skin in offerta",
-  "sale_badge": "OFFERTA",
   "sale_ends": "L'offerta termina tra {d}",
   "sale_price_original": "Prezzo originale",
-  "sale_price_discounted": "Prezzo scontato",
   "sale_discount_pct": "-{pct}%",
-  "f_discount_all": "Sconto: tutti",
-  "f_discount_range": "{min}%–{max}% di sconto",
   "empty_sales": "Nessuna skin è attualmente in offerta."
 }

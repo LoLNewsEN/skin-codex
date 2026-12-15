@@ -27,7 +27,7 @@ A fan project where you can search and filter League of Legends skins and other 
 - **Skinlines and universes:** their descriptions and the skins they include
 - **Skin details:** splash art, animated splash art (where available) and chromas
 - **Cosmetics:** banners, icons, wards, emotes and Nexus Finishers
-- **Weekly sales:** skins currently on sale, with discount percentages (WIP)
+- **Weekly sales:** skins currently on sale, with discount percentages
 - **12 languages**
 - Works on desktop and mobile
 

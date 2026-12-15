@@ -109,9 +109,7 @@
   "list_line": "Bu kostüm serisindeki {n} kostümü listele",
   "list_uni": "Bu evrendeki {n} kostümü listele",
   "more": "{n} kostüm daha var.",
-  "splash_hint": "Tam yükleme görselini görmek için imleci üzerine getir",
   "splash_view": "Yükleme görselini tam görüntüle",
-  "full_view": "Tam kalitede görüntüle",
   "splash_anim": "Animasyonlu",
   "splash_still": "Normal",
   "sec_chroma": "Renkler",
@@ -194,13 +192,8 @@
   "_16": "===== HAFTALIK İNDİRİMLER =====",
   "nav_sales": "Haftalık İndirimler",
   "sales_intro": "Bu hafta indirimde olan kostümlere göz at.",
-  "sale_count": "{n} kostüm indirimde",
-  "sale_badge": "İNDİRİMDE",
   "sale_ends": "İndirim bitimine {d} kaldı",
   "sale_price_original": "Orijinal fiyat",
-  "sale_price_discounted": "İndirimli fiyat",
   "sale_discount_pct": "%-{pct}",
-  "f_discount_all": "İndirim: hepsi",
-  "f_discount_range": "%{min}–%{max} indirim",
   "empty_sales": "Şu anda indirimde kostüm yok."
 }

@@ -109,9 +109,7 @@
   "list_line": "Die {n} Skins dieser Skinlinie anzeigen",
   "list_uni": "Die {n} Skins dieses Universums anzeigen",
   "more": "{n} weitere Skins.",
-  "splash_hint": "Zum Ansehen des vollständigen Splash-Arts mit der Maus darüberfahren",
   "splash_view": "Vollständiges Splash-Art ansehen",
-  "full_view": "In voller Qualität ansehen",
   "splash_anim": "Animiert",
   "splash_still": "Normal",
   "sec_chroma": "Chromas",
@@ -194,13 +192,8 @@
   "_16": "===== WÖCHENTLICHE ANGEBOTE =====",
   "nav_sales": "Wöchentliche Angebote",
   "sales_intro": "Entdecke die Skins, die diese Woche im Angebot sind.",
-  "sale_count": "{n} Skins im Angebot",
-  "sale_badge": "ANGEBOT",
   "sale_ends": "Angebot endet in {d}",
   "sale_price_original": "Originalpreis",
-  "sale_price_discounted": "Angebotspreis",
   "sale_discount_pct": "-{pct}%",
-  "f_discount_all": "Rabatt: alle",
-  "f_discount_range": "{min}%–{max}% Rabatt",
   "empty_sales": "Derzeit ist kein Skin im Angebot."
 }

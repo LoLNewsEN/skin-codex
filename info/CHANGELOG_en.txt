@@ -2,8 +2,13 @@
 
 Added
 - Thanks for other languages.
+- Added Weekly Sales.
+
+Changed
+- Reduced the size of the buttons in the left panel.
 
 Fixed
+- Fixed buttons disappearing on the phone interface.
 - Fixed the download button failing for images that were deleted or missing from the local folder. Images are now looked up in the local folder first and downloaded from there if found, otherwise CDragon is used as a fallback.
 
 • December 14, 2026

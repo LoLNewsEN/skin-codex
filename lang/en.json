@@ -109,9 +109,7 @@
   "list_line": "List the {n} skins in this skinline",
   "list_uni": "List the {n} skins in this universe",
   "more": "{n} more skins.",
-  "splash_hint": "Hover to view the full splash art",
   "splash_view": "View full splash art",
-  "full_view": "View full quality",
   "splash_anim": "Animated",
   "splash_still": "Normal",
   "sec_chroma": "Chromas",
@@ -194,13 +192,8 @@
   "_16": "===== WEEKLY SALES =====",
   "nav_sales": "Weekly Sales",
   "sales_intro": "Browse the skins currently on sale this week.",
-  "sale_count": "{n} skins on sale",
-  "sale_badge": "ON SALE",
   "sale_ends": "Sale ends in {d}",
   "sale_price_original": "Original price",
-  "sale_price_discounted": "Sale price",
   "sale_discount_pct": "-{pct}%",
-  "f_discount_all": "Discount: all",
-  "f_discount_range": "{min}%–{max}% off",
   "empty_sales": "No skins are on sale right now."
 }

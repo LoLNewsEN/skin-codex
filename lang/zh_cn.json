@@ -109,9 +109,7 @@
   "list_line": "查看此系列的 {n} 款皮肤",
   "list_uni": "查看此宇宙的 {n} 款皮肤",
   "more": "还有 {n} 款皮肤。",
-  "splash_hint": "将鼠标悬停以查看完整原画",
   "splash_view": "查看完整原画",
-  "full_view": "以原始画质查看",
   "splash_anim": "动态",
   "splash_still": "普通",
   "sec_chroma": "幻色",
@@ -194,13 +192,8 @@
   "_16": "===== 每周特惠 =====",
   "nav_sales": "每周特惠",
   "sales_intro": "浏览本周特惠的皮肤。",
-  "sale_count": "{n} 款皮肤正在特惠",
-  "sale_badge": "特惠",
   "sale_ends": "特惠将于 {d} 后结束",
   "sale_price_original": "原价",
-  "sale_price_discounted": "特惠价",
   "sale_discount_pct": "-{pct}%",
-  "f_discount_all": "折扣：全部",
-  "f_discount_range": "{min}%–{max}% 折扣",
   "empty_sales": "目前没有皮肤处于特惠中。"
 }

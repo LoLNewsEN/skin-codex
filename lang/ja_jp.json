@@ -109,9 +109,7 @@
   "list_line": "このスキンラインの{n}個のスキンを表示",
   "list_uni": "このユニバースの{n}個のスキンを表示",
   "more": "ほか{n}個のスキン。",
-  "splash_hint": "カーソルを合わせるとスプラッシュアート全体を表示します",
   "splash_view": "スプラッシュアート全体を表示",
-  "full_view": "フル画質で表示",
   "splash_anim": "アニメーション",
   "splash_still": "通常",
   "sec_chroma": "クロマ",
@@ -194,13 +192,8 @@
   "_16": "===== 週替わりセール =====",
   "nav_sales": "週替わりセール",
   "sales_intro": "今週セール中のスキンを閲覧できます。",
-  "sale_count": "{n}個のスキンがセール中",
-  "sale_badge": "セール",
   "sale_ends": "セール終了まで残り{d}",
   "sale_price_original": "通常価格",
-  "sale_price_discounted": "セール価格",
   "sale_discount_pct": "-{pct}%",
-  "f_discount_all": "割引：すべて",
-  "f_discount_range": "{min}%～{max}%オフ",
   "empty_sales": "現在セール中のスキンはありません。"
 }

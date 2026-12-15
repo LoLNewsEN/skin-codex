@@ -4,9 +4,22 @@
 
 Eklendi
 - Diğer diller için teşekkür yazısı.
+- Haftalık İndirimler eklendi.
+
+Değiştirildi
+- Sol paneldeki butonların boyutu küçültüldü.
 
 Düzeltildi
+- Telefon arayüzünde kaybolan butonlar düzeltildi.
 - Silinmiş veya yerel klasörde bulunmayan görsellerde indirme butonunun çalışmaması giderildi. Görseller artık önce yerel klasörde aranıyor, bulunursa oradan indiriliyor, bulunamazsa CDragon'dan indiriliyor.
+
+(Program)
+
+Eklendi
+- Build data alanına Haftalık İndirim API desteği eklendi.
+
+Değiştirildi
+- Arayüz sadeleştirilip kullanımı kolaylaştırıldı.
 
 
 ************

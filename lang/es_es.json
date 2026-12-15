@@ -109,9 +109,7 @@
   "list_line": "Ver los {n} aspectos de esta línea",
   "list_uni": "Ver los {n} aspectos de este universo",
   "more": "{n} aspectos más.",
-  "splash_hint": "Pasa el cursor para ver la ilustración completa",
   "splash_view": "Ver la ilustración completa",
-  "full_view": "Ver en calidad completa",
   "splash_anim": "Animado",
   "splash_still": "Normal",
   "sec_chroma": "Cromas",
@@ -194,13 +192,8 @@
   "_16": "===== OFERTAS SEMANALES =====",
   "nav_sales": "Ofertas semanales",
   "sales_intro": "Consulta los aspectos que están de oferta esta semana.",
-  "sale_count": "{n} aspectos de oferta",
-  "sale_badge": "OFERTA",
   "sale_ends": "La oferta termina en {d}",
   "sale_price_original": "Precio original",
-  "sale_price_discounted": "Precio de oferta",
   "sale_discount_pct": "-{pct}%",
-  "f_discount_all": "Descuento: todos",
-  "f_discount_range": "{min}%–{max}% de descuento",
   "empty_sales": "No hay ningún aspecto de oferta en este momento."
 }
