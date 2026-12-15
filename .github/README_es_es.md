@@ -36,8 +36,8 @@ Si ves una traducción incorrecta o que falta, datos erróneos o cualquier otro 
 
 ## Fuentes de datos
 
-La información procede de los archivos del juego de League of Legends y puede estar desactualizada o contener errores. Las imágenes se cargan desde [CommunityDragon](https://raw.communitydragon.org/); de algunas también hay una copia en el sitio para que carguen más rápido.
+La información procede de los archivos del juego de League of Legends y puede estar desactualizada o contener errores. Las imágenes se cargan desde [CommunityDragon](https://raw.communitydragon.org/). De algunas también hay una copia en el sitio para que carguen más rápido.
 
 ## Información legal
 
-Skin Codex es un proyecto de fans hecho con recursos de Riot Games bajo la política «[Legal Jibber Jabber](https://www.riotgames.com/en/legal)» de Riot Games. No está afiliado a Riot Games ni cuenta con su respaldo; todo el contenido del juego pertenece a Riot Games.
+Skin Codex es un proyecto de fans hecho con recursos de Riot Games bajo la política «[Legal Jibber Jabber](https://www.riotgames.com/en/legal)» de Riot Games. No está afiliado a Riot Games ni cuenta con su respaldo. Todo el contenido del juego pertenece a Riot Games.

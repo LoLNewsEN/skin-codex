@@ -141,7 +141,7 @@
 
   "_11": "===== PÁGINA DE CRÉDITOS =====",
   "cr_purpose_t": "Objetivo del sitio",
-  "cr_purpose": "Skin Codex es un proyecto de fans que reúne en un solo lugar los aspectos, líneas de aspectos, universos, iconos, centinelas, emotes, banderas y remates de nexo de League of Legends para que puedas buscarlos y filtrarlos. Empezó como una herramienta para mi uso personal; más tarde la mejoré y la abrí a todos. Se hizo con la ayuda de inteligencia artificial y es gratuita y sin fines de lucro.",
+  "cr_purpose": "Skin Codex es un proyecto de fans que reúne en un solo lugar los aspectos, líneas de aspectos, universos, iconos, centinelas, emotes, banderas y remates de nexo de League of Legends para que puedas buscarlos y filtrarlos. Empezó como una herramienta para mi uso personal. Más tarde la mejoré y la abrí a todos. Se hizo con la ayuda de inteligencia artificial y es gratuita y sin fines de lucro.",
   "cr_data_t": "Fuentes de datos",
   "cr_data": "La información de campeones, aspectos, líneas de aspectos, universos, iconos, centinelas, emotes, banderas y remates de nexo proviene directamente de los archivos del juego de League of Legends. Los datos pueden estar desactualizados o contener errores.",
   "cr_assets": "Todas las imágenes pertenecen a Riot Games. Se obtienen de CommunityDragon y algunas también se guardan como copias locales en este sitio para que carguen más rápido:",
@@ -149,14 +149,14 @@
   "cr_report": "Si encuentras una traducción incorrecta o faltante, datos erróneos o cualquier otro problema, puedes avisarnos creando un reporte en la página de GitHub. En los errores de traducción, indicar la línea afectada y tu propuesta de traducción ayuda a corregirlo más rápido. O, para una respuesta más rápida, puedes escribirnos por el servidor de Discord:",
   "discord_link": "Servidor de Discord",
   "cr_legal_t": "Información legal",
-  "cr_legal": "Skin Codex es un proyecto de fans hecho con recursos de Riot Games bajo la política «Legal Jibber Jabber» de Riot Games. No está afiliado a Riot Games ni cuenta con su respaldo; todo el contenido del juego pertenece a Riot Games.",
+  "cr_legal": "Skin Codex es un proyecto de fans hecho con recursos de Riot Games bajo la política «Legal Jibber Jabber» de Riot Games. No está afiliado a Riot Games ni cuenta con su respaldo. Todo el contenido del juego pertenece a Riot Games.",
   "cr_rm": "Si Riot Games o un titular de derechos solicita el retiro de algún contenido, este será retirado.",
   "cr_thanks": "Agradecimientos",
   "cr_changelog": "Registro de cambios",
   "cr_load_err": "No se pudo cargar el archivo. Inténtalo de nuevo en un momento.",
 
   "_12": "===== PIE DE PÁGINA =====",
-  "footer": "Skin Codex es un proyecto de fans hecho con recursos de Riot Games bajo la política «Legal Jibber Jabber» de Riot Games. Riot Games no respalda ni patrocina este proyecto. Este sitio no está afiliado a Riot Games; todo el contenido del juego pertenece a Riot Games.",
+  "footer": "Skin Codex es un proyecto de fans hecho con recursos de Riot Games bajo la política «Legal Jibber Jabber» de Riot Games. Riot Games no respalda ni patrocina este proyecto. Este sitio no está afiliado a Riot Games. Todo el contenido del juego pertenece a Riot Games.",
 
   "_13": "===== BANDERAS =====",
   "nav_banners": "Banderas",

@@ -3,7 +3,7 @@
 (Site)
 
 Düzeltildi
-- Silinmiş veya yerel klasörde bulunmayan görsellerde indirme butonunun çalışmaması giderildi. Görseller artık önce yerel klasörde aranıyor; bulunursa oradan indiriliyor, bulunamazsa CDragon'dan indiriliyor.
+- Silinmiş veya yerel klasörde bulunmayan görsellerde indirme butonunun çalışmaması giderildi. Görseller artık önce yerel klasörde aranıyor, bulunursa oradan indiriliyor, bulunamazsa CDragon'dan indiriliyor.
 
 
 ************
@@ -17,12 +17,12 @@ Eklendi
 - Renk penceresinin altına "Renkler" listesi eklendi. O kostüme ait diğer renkler listeleniyor ve tek dokunuşla geçiş yapılabiliyor.
 
 Değiştirildi
-- Çok renge sahip kostümlerde renk listesi yatay kaydırma yerine alt alta ızgara şeklinde bölünüyor; tüm renklere kaydırmadan anında erişiliyor. 25 renkli kostümler bile az yer kaplayacak şekilde listede yalnızca küçük görseller gösteriliyor, renk adı başlıkta ve dokunulunca/üzerine gelince görünüyor.
+- Çok renge sahip kostümlerde renk listesi yatay kaydırma yerine alt alta ızgara şeklinde bölünüyor. Tüm renklere kaydırmadan anında erişiliyor. 25 renkli kostümler bile az yer kaplayacak şekilde listede yalnızca küçük görseller gösteriliyor, renk adı başlıkta ve dokunulunca/üzerine gelince görünüyor.
 - Renk penceresi küçük ekranlarda kaydırılabilir hale getirildi. Telefonda liste varken renk görseli küçültülerek liste ile birlikte ekrana sığması sağlandı.
 - Simge, totem, ifade ve kostüm pencerelerinde sağ üstteki göz butonu yerine indirme butonu ile değiştirildi.
 
 Düzeltildi
-- Telefonda listeden başka bir renk seçince pencerenin en üste sıçraması giderildi; seçilen renk görünür kalıyor.
+- Telefonda listeden başka bir renk seçince pencerenin en üste sıçraması giderildi, seçilen renk görünür kalıyor.
 
 
 ************
@@ -34,14 +34,14 @@ Düzeltildi
 Eklendi
 - Nexus Bitiriciler eklendi.
 - Yeni bitiriciler "Yenilikler" sayfasında gösteriliyor.
-- Kostüm serileri ve evrenler sayfalarına sıralama seçeneği eklendi. Varsayılan sıralama (en yeni en başta) korunuyor; isteğe bağlı olarak en çok veya en az kostüme sahip olana göre sıralanabiliyor.
+- Kostüm serileri ve evrenler sayfalarına sıralama seçeneği eklendi. Varsayılan sıralama (en yeni en başta) korunuyor, isteğe bağlı olarak en çok veya en az kostüme sahip olana göre sıralanabiliyor.
 - Yükleme görseli penceresindeki "Animasyonlu" ve "Normal" butonlarının arkasına koyu bir panel eklendi.
 - Kostümler, simgeler, totemler ve ifadeler sayfalarına "Filtreleri temizle" butonu eklendi. Arama kutusu dahil herhangi bir filtre aktifken sonuç sayısının yanında görünüyor ve tek tıkla tüm filtreleri sıfırlıyor.
-- Nexus Bitirici videoları için tarayıcının varsayılan oynatıcısı yerine siteye özel bir video oynatıcı eklendi. Oynat/duraklat, ilerleme çubuğu, süre göstergesi ve tam ekran kontrolleri var; video oynarken kontroller otomatik gizleniyor. Klavye kısayolları destekleniyor (Boşluk veya K: oynat/duraklat, F: tam ekran, sol/sağ ok: 5 saniye geri/ileri) ve videoya çift tıklayınca tam ekrana geçiliyor.
+- Nexus Bitirici videoları için tarayıcının varsayılan oynatıcısı yerine siteye özel bir video oynatıcı eklendi. Oynat/duraklat, ilerleme çubuğu, süre göstergesi ve tam ekran kontrolleri var, video oynarken kontroller otomatik gizleniyor. Klavye kısayolları destekleniyor (Boşluk veya K: oynat/duraklat, F: tam ekran, sol/sağ ok: 5 saniye geri/ileri) ve videoya çift tıklayınca tam ekrana geçiliyor.
 - Nexus Bitirici video oynatıcısına videoyu indirme butonu eklendi.
 
 Değiştirildi
-- Kostümler sayfasındaki tüm filtreler (nadirlik, kostüm serisi, evren, eski sürüm) birbirine bağlandı. Birini seçince diğerlerinde yalnızca ilişkili seçenekler listeleniyor; arama kutusu ve seçili şampiyon da listeleri daraltıyor.
+- Kostümler sayfasındaki tüm filtreler (nadirlik, kostüm serisi, evren, eski sürüm) birbirine bağlandı. Birini seçince diğerlerinde yalnızca ilişkili seçenekler listeleniyor, arama kutusu ve seçili şampiyon da listeleri daraltıyor.
 - Kostüm filtrelerindeki seçeneklerin yanında sonuç sayısı gösteriliyor. Nadirlik ve eski sürüm seçimleri de kaldırılabilir etiket olarak listenin üstünde görünüyor.
 - Simgeler sayfasındaki yıl, nadirlik, eski sürüm, espor, bölge, etkinlik ve takım filtreleri birbirine bağlandı.
 - Totemler sayfasındaki etkinlik, nadirlik ve eski sürüm filtreleri birbirine bağlandı.
@@ -52,7 +52,7 @@ Değiştirildi
 - Telefonda animasyonlu yükleme görselleri, sayfa açıldığında artık otomatik oynamıyor.
 - "Diğer kostümler" listesinde renk simgesi küçültüldü. Hatıra simgesi isim satırından çıkarılıp kostüm görselinin sağ üst köşesine, renk simgesiyle simetrik olacak şekilde taşındı.
 - Kostümler, simgeler, totemler ve ifadeler sayfalarındaki arama kutusunun genişliği de artık seçilen dildeki çeviriye göre otomatik ayarlanıyor. Tüm arama kutularının varsayılan genişliği 10 px artırıldı.
-- Sayfa kodunun içine gömülü İngilizce yedek metinler kaldırıldı; tüm arayüz metinleri artık yalnızca dil dosyalarından geliyor. "Filtreleri temizle" ve video oynatıcı metinleri 12 dilin hepsine eklendi.
+- Sayfa kodunun içine gömülü İngilizce yedek metinler kaldırıldı, tüm arayüz metinleri artık yalnızca dil dosyalarından geliyor. "Filtreleri temizle" ve video oynatıcı metinleri 12 dilin hepsine eklendi.
 - Önizleme (embed) yazısına Renkler ve Nexus Bitirici bilgisi eklendi.
 
 Düzeltildi

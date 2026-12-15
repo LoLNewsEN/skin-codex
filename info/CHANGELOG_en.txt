@@ -1,7 +1,7 @@
 • December 15, 2026
 
 Fixed
-- Fixed the download button failing for images that were deleted or missing from the local folder. Images are now looked up in the local folder first and downloaded from there if found; otherwise CDragon is used as a fallback.
+- Fixed the download button failing for images that were deleted or missing from the local folder. Images are now looked up in the local folder first and downloaded from there if found, otherwise CDragon is used as a fallback.
 
 • December 14, 2026
 
@@ -10,26 +10,26 @@ Added
 - Added a "Chromas" list at the bottom of the chroma window. It lists the other chromas of that skin and lets you switch with one tap.
 
 Changed
-- For skins with many chromas, the chroma list is now split into a grid instead of scrolling horizontally, so every chroma is reachable instantly without scrolling. Only small thumbnails are shown in the list so even a 25-chroma skin takes little space; the chroma name appears in the title and when you tap or hover.
+- For skins with many chromas, the chroma list is now split into a grid instead of scrolling horizontally, so every chroma is reachable instantly without scrolling. Only small thumbnails are shown in the list so even a 25-chroma skin takes little space, the chroma name appears in the title and when you tap or hover.
 - The chroma window is now scrollable on small screens. On phones, the chroma image is made smaller while the list is shown so both fit on screen together.
 - Replaced the eye button in the top right of the icon, ward, emote and chroma windows with a download button.
 
 Fixed
-- Fixed the window jumping to the top on phones when picking another chroma from the list; the selected chroma stays in view.
+- Fixed the window jumping to the top on phones when picking another chroma from the list, the selected chroma stays in view.
 
 • December 13, 2026
 
 Added
 - Added Nexus Finishers.
 - New finishers now appear on the "What's new" page.
-- Added a sort option to the Skinlines and Universes pages. The default order (newest first) is unchanged; you can optionally sort by most or fewest skins.
+- Added a sort option to the Skinlines and Universes pages. The default order (newest first) is unchanged. You can optionally sort by most or fewest skins.
 - Added a dark panel behind the "Animated" and "Normal" buttons in the splash art window.
 - Added a "Clear filters" button to the Skins, Icons, Wards and Emotes pages. It appears next to the result count whenever any filter (including the search box) is active, and resets all filters in one click.
 - Replaced the browser's default player with a custom video player for Nexus Finisher videos. It has play/pause, a progress bar, a time display and fullscreen controls, and the controls hide automatically during playback. Keyboard shortcuts are supported (Space or K: play/pause, F: fullscreen, left/right arrows: skip 5 seconds back/forward), and double-clicking the video enters fullscreen.
 - Added a download button to the Nexus Finisher video player.
 
 Changed
-- All filters on the Skins page (rarity, skinline, universe, legacy) are now linked. Selecting one limits the others to related options; the search box and selected champion also narrow the lists.
+- All filters on the Skins page (rarity, skinline, universe, legacy) are now linked. Selecting one limits the others to related options, the search box and selected champion also narrow the lists.
 - Skin filter options now show result counts. Rarity and legacy selections also appear as removable tags above the list.
 - Linked the year, rarity, legacy, esports, region, event and team filters on the Icons page.
 - Linked the event, rarity and legacy filters on the Wards page.
@@ -40,7 +40,7 @@ Changed
 - Animated splash art no longer autoplays on phones when a page opens.
 - Made the chroma icon smaller in the "Other skins" list. Moved the legacy icon from the name row to the top right corner of the skin image, mirroring the chroma icon.
 - The search box width on the Skins, Icons, Wards and Emotes pages now adjusts to the selected language. Increased the default width of all search boxes by 10px.
-- Removed the English fallback text embedded in the page code; all interface text now comes from the language files only. Added the "Clear filters" and video player text to all 12 languages.
+- Removed the English fallback text embedded in the page code, all interface text now comes from the language files only. Added the "Clear filters" and video player text to all 12 languages.
 - Added chroma and Nexus Finisher info to the embed preview text.
 
 Fixed
