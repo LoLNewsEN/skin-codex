@@ -37,7 +37,7 @@ If you see a wrong or missing translation, incorrect data or any other problem, 
 
 ## Data sources
 
-Information comes from the League of Legends game files and may be outdated or contain errors. Images are loaded from [CommunityDragon](https://raw.communitydragon.org/); copies of some are also kept on the site so they load faster.
+Information comes from the League of Legends game files and may be outdated or contain errors. Images are loaded from [CommunityDragon](https://raw.communitydragon.org/), copies of some are also kept on the site so they load faster.
 
 ## Legal
 
