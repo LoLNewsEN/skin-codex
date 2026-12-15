@@ -20,7 +20,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;700&family=Manrope:wght@400;500;700&family=Saira:wght@500;600;700&display=swap" rel="stylesheet">
 <style>
-:root{--nw:118px;--ic:30px;--bg:#0a1018;--ink:#ece6d8;--mute:#98a2ad;--gold:#c9ab70;--line:rgba(201,171,112,.22);--glass:rgba(12,18,27,.62)}
+:root{--nw:132px;--ic:32px;--bg:#0a1018;--ink:#ece6d8;--mute:#98a2ad;--gold:#c9ab70;--line:rgba(201,171,112,.22);--glass:rgba(12,18,27,.62)}
 *{box-sizing:border-box}html{scroll-padding-top:90px;overflow-y:scroll}
 body{margin:0;background:var(--bg);color:var(--ink);font:400 15px/1.6 Manrope,system-ui,sans-serif;padding-left:var(--nw);display:flex;flex-direction:column}
 #bg{position:fixed;inset:0 0 auto 0;height:90vh;z-index:0;pointer-events:none;overflow:hidden;contain:strict}
@@ -122,10 +122,10 @@ footer{position:relative;z-index:1;flex:none;margin-top:auto;text-align:center;c
 .rm{display:inline-block;position:relative;width:22px;height:22px;margin-right:6px;vertical-align:-6px}
 .rm img{position:absolute;inset:0;width:100%;height:100%;object-fit:contain}
 #lg{position:absolute;top:16px;right:20px;z-index:10;flex:none;background-color:rgba(10,16,24,.88);padding-left:20px}
-#nav{position:fixed;inset:0 auto 0 0;width:var(--nw);z-index:25;display:grid;grid-template-rows:1fr auto 1fr;justify-items:center;padding:18px 0;background:rgba(8,13,20,.94);border-right:1px solid var(--line)}
+#nav{position:fixed;inset:0 auto 0 0;width:var(--nw);min-width:var(--nw);max-width:var(--nw);overflow-x:hidden;overflow-y:auto;scrollbar-width:none;z-index:25;display:grid;grid-template-rows:1fr auto 1fr;justify-items:center;padding:18px 0;background:rgba(8,13,20,.94);border-right:1px solid var(--line)}
 #nav .g{display:flex;flex-direction:column;gap:5px}
 #nav .g.t{align-self:start}#nav .g.m{align-self:center}#nav .g.b{align-self:end}
-#nav button{all:unset;box-sizing:border-box;display:block;cursor:pointer;width:104px;padding:10px 0 8px;border-radius:17px;text-align:center;color:var(--mute);font-size:13px;font-weight:500;line-height:1.2}
+#nav button{all:unset;box-sizing:border-box;display:block;cursor:pointer;width:118px;padding:10px 0 8px;border-radius:17px;text-align:center;color:var(--mute);font-size:13px;font-weight:500;line-height:1.2}
 #nav button i{display:flex;align-items:center;justify-content:center;height:var(--ic);font:normal 30px/1 "Cormorant Garamond",serif;margin-bottom:4px;opacity:.6;transition:opacity .2s}
 #nav button i img{width:var(--ic);height:var(--ic);object-fit:contain;display:block}
 #nav button:hover i,#nav button.on i{opacity:1}
@@ -134,6 +134,7 @@ footer{position:relative;z-index:1;flex:none;margin-top:auto;text-align:center;c
 #nav button:hover{color:var(--ink)}
 #nav button.on{color:var(--gold);background:rgba(201,171,112,.12)}
 #nav button:focus-visible{outline:2px solid var(--gold)}
+#nav::-webkit-scrollbar{display:none}
 .view{display:none}.view.on{display:block}
 .nsec{margin:0 0 40px}.nsec[hidden]{display:none}.nsec h2{font:700 30px "Cormorant Garamond",serif;margin:0 0 14px}
 .cred{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,460px),1fr));gap:28px 56px;margin-top:24px}
@@ -166,8 +167,8 @@ footer{position:relative;z-index:1;flex:none;margin-top:auto;text-align:center;c
 #crc ul{margin:0;padding-left:20px}
 @media(min-width:900px){body.cr main{padding-top:32px;padding-bottom:16px}body.cr footer{padding-bottom:14px}}
 body.cr #bg,body.bnr #bg{display:none}
-@media(min-width:701px){#nav .g.b button{width:72px;padding:5px 0 4px;font-size:11px;border-radius:12px}#nav .g.b button i{height:18px;margin-bottom:2px}#nav .g.b button i img{width:18px;height:18px}}
-@media(min-width:701px) and (max-height:820px){:root{--nw:110px;--ic:27px}#nav button{width:98px;padding:7px 0 6px;font-size:12.5px}#nav .g{gap:3px}#nav .nwb{font-size:10.5px;padding:4px 6px 4px 7px}#nav .g.b button{width:68px;font-size:10.5px}}
+@media(min-width:701px){#nav .g.b button{width:80px;padding:5px 0 4px;font-size:11px;border-radius:12px}#nav .g.b button i{height:18px;margin-bottom:2px}#nav .g.b button i img{width:18px;height:18px}}
+@media(min-width:701px) and (max-height:820px){#nav button{padding:7px 0 6px}#nav .g{gap:3px}}
 @media(max-width:700px){
 :root{--ic:24px}
 body{padding-left:0;padding-bottom:124px}#dr{inset:0 0 124px 0}#lg{top:10px;right:10px}#ht{left:16px;top:12px}#v-home,#v-new{padding-top:24px}
@@ -487,7 +488,7 @@ select option{white-space:normal;overflow-wrap:anywhere;padding:10px 12px;font-s
 @media(max-width:700px){.card .ds{font-size:10.5px;line-height:1.3}
 .bar.fb{display:grid;grid-template-columns:1fr 1fr;width:100%;max-width:100%;margin-left:0;transform:none;grid-auto-flow:row dense}
 .bar.fb input{grid-column:1/-1}.bar.fb select{width:100%;field-sizing:fixed}.bar.fb select.wd{grid-column:1/-1}}
-@media(min-width:701px) and (max-height:760px){#nav button{padding:5px 0 4px;font-size:12px}#nav button i{height:23px;font-size:23px;margin-bottom:2px}#nav button i img{width:23px;height:23px}#nav .g{gap:2px}}
+@media(min-width:701px) and (max-height:760px){#nav button{padding:5px 0 4px}#nav .g{gap:2px}}
 #nav,#nav *{-webkit-user-select:none;user-select:none;-webkit-touch-callout:none}
 .row>.lsw{align-self:center}
 @media(max-width:560px){.row>.lsw{align-self:flex-start}}
@@ -639,14 +640,14 @@ select option{white-space:normal;overflow-wrap:anywhere;padding:10px 12px;font-s
 <aside id="sd"><button id="sdt" type="button" aria-expanded="false" aria-controls="sdl"><svg width="14" height="14" viewBox="0 0 14 14" aria-hidden="true"><path d="M2.5 4.5l4.5 5 4.5-5" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg><span></span></button><div class="sl" id="sdl"></div></aside></div>
 <div id="zv" aria-hidden="true"><div class="zt"><button type="button" data-zm="a"></button><button type="button" data-zm="s"></button></div><video class="zva" muted loop playsinline disablepictureinpicture></video><img alt=""></div>
 <div id="cm" role="dialog" aria-modal="true"><div class="cb"></div><div class="cl"></div></div>
-<script src="data/data.js?v=1162367086"></script>
-<script src="data/local.js?v=1162367086"></script>
-<script src="data/chromas.js?v=1162367086"></script>
-<script src="data/banners.js?v=1162367086"></script>
-<script src="data/anim.js?v=1162367086" onerror="this.remove()"></script>
-<script src="data/sales.js?v=1162367086" onerror="this.remove()"></script>
+<script src="data/data.js?v=4209173502"></script>
+<script src="data/local.js?v=4209173502"></script>
+<script src="data/chromas.js?v=4209173502"></script>
+<script src="data/banners.js?v=4209173502"></script>
+<script src="data/anim.js?v=4209173502" onerror="this.remove()"></script>
+<script src="data/sales.js?v=4209173502" onerror="this.remove()"></script>
 <!-- gecikmeli veri; ?v= damgasını build_data.py ekler -->
-<template id="lz"><script src="data/icons.js?v=1162367086"></script><script src="data/wards.js?v=1162367086"></script><script src="data/emotes.js?v=1162367086"></script><script src="data/finishers.js?v=1162367086"></script></template>
+<template id="lz"><script src="data/icons.js?v=4209173502"></script><script src="data/wards.js?v=4209173502"></script><script src="data/emotes.js?v=4209173502"></script><script src="data/finishers.js?v=4209173502"></script></template>
 <script>
 const D=DATA,$=s=>document.querySelector(s),esc=s=>String(s).replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
 /* arama normalizasyonu */
