@@ -27,6 +27,7 @@ League of Legends kostümlerini ve diğer kozmetiklerini tek yerde arayıp filtr
 - **Kostüm serileri ve evrenler:** Açıklamaları ve içerdikleri kostümler
 - **Kostüm detayları:** Yükleme görselleri, animasyonlu yükleme görselleri (olan kostümlerde) ve renkler
 - **Kozmetikler:** Sancaklar, simgeler, totemler, ifadeler ve Nexus Bitiriciler
+- **Haftalık indirimler:** Şu anda indirimde olan kostümler ve indirim yüzdeleri
 - **12 dil desteği**
 - Masaüstü ve mobil uyumlu arayüz
 
@@ -36,8 +37,8 @@ Yanlış veya eksik bir çeviri, hatalı veri ya da başka bir sorun görürseni
 
 ## Veri kaynakları
 
-Bilgiler League of Legends oyun dosyalarından alınır. Güncel olmayabilir veya hata içerebilir. Görseller [CommunityDragon](https://raw.communitydragon.org/) üzerinden çekilir, bir kısmının kopyası daha hızlı yüklenmesi için sitede de bulunur.
+Bilgiler League of Legends oyun dosyalarından alınır; güncel olmayabilir veya hata içerebilir. Görseller [CommunityDragon](https://raw.communitydragon.org/) üzerinden çekilir, bir kısmının kopyası daha hızlı yüklenmesi için sitede de bulunur.
 
 ## Yasal uyarı
 
-Skin Codex, Riot Games'in “[Legal Jibber Jabber](https://www.riotgames.com/en/legal)” politikası kapsamında, Riot Games varlıkları kullanılarak hazırlanmış bir hayran projesidir. Riot Games ile bağlantılı değildir ve Riot Games tarafından onaylanmamıştır. Tüm oyun içeriği Riot Games'e aittir.
+Skin Codex, Riot Games'in “[Legal Jibber Jabber](https://www.riotgames.com/en/legal)” politikası kapsamında, Riot Games varlıkları kullanılarak hazırlanmış bir hayran projesidir. Riot Games ile bağlantılı değildir ve Riot Games tarafından onaylanmamıştır; tüm oyun içeriği Riot Games'e aittir.

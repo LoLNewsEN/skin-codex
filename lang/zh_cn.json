@@ -149,14 +149,14 @@
   "cr_report": "如果你发现翻译有误或缺失、数据不正确或其他问题，可以在 GitHub 页面创建议题进行反馈。对于翻译错误，附上相关行和你建议的译文可以让修正更快完成。或者，你也可以通过 Discord 服务器更快地联系我们：",
   "discord_link": "Discord 服务器",
   "cr_legal_t": "法律信息",
-  "cr_legal": "Skin Codex 是依据 Riot Games 的“Legal Jibber Jabber”政策、使用 Riot Games 素材制作的粉丝项目。本站与 Riot Games 无关联，也未获其认可。所有游戏内容均归 Riot Games 所有。",
+  "cr_legal": "Skin Codex 是依据 Riot Games 的“Legal Jibber Jabber”政策、使用 Riot Games 素材制作的粉丝项目。本站与 Riot Games 无关联，也未获其认可；所有游戏内容均归 Riot Games 所有。",
   "cr_rm": "如果 Riot Games 或权利人要求移除任何内容，该内容将被移除。",
   "cr_thanks": "鸣谢",
   "cr_changelog": "更新日志",
   "cr_load_err": "无法加载文件，请稍后重试。",
 
   "_12": "===== 页脚 =====",
-  "footer": "Skin Codex 是依据 Riot Games 的“Legal Jibber Jabber”政策、使用 Riot Games 素材制作的粉丝项目。Riot Games 不对本项目表示认可或提供赞助。本网站与 Riot Games 无关联。所有游戏内容均归 Riot Games 所有。",
+  "footer": "Skin Codex 是依据 Riot Games 的“Legal Jibber Jabber”政策、使用 Riot Games 素材制作的粉丝项目。Riot Games 不对本项目表示认可或提供赞助。本网站与 Riot Games 无关联；所有游戏内容均归 Riot Games 所有。",
 
   "_13": "===== 旗帜 =====",
   "nav_banners": "旗帜",
@@ -189,5 +189,18 @@
   "vp_seek": "进度",
   "vp_fs": "全屏",
   "vp_fs_exit": "退出全屏",
-  "vp_download": "下载"
+  "vp_download": "下载",
+
+  "_16": "===== 每周特惠 =====",
+  "nav_sales": "每周特惠",
+  "sales_intro": "浏览本周特惠的皮肤。",
+  "sale_count": "{n} 款皮肤正在特惠",
+  "sale_badge": "特惠",
+  "sale_ends": "特惠将于 {d} 后结束",
+  "sale_price_original": "原价",
+  "sale_price_discounted": "特惠价",
+  "sale_discount_pct": "-{pct}%",
+  "f_discount_all": "折扣：全部",
+  "f_discount_range": "{min}%–{max}% 折扣",
+  "empty_sales": "目前没有皮肤处于特惠中。"
 }

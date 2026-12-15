@@ -141,7 +141,7 @@
 
   "_11": "===== PAGE DES CRÉDITS =====",
   "cr_purpose_t": "Objectif du site",
-  "cr_purpose": "Skin Codex est un projet de fan qui rassemble au même endroit les skins, gammes de skins, univers, icônes, balises, emotes, bannières et finishers de Nexus de League of Legends, afin de pouvoir les rechercher et les filtrer. Il a d'abord été conçu pour mon usage personnel. Je l'ai ensuite amélioré et ouvert à tous. Il a été réalisé avec l'aide de l'intelligence artificielle et il est gratuit et non commercial.",
+  "cr_purpose": "Skin Codex est un projet de fan qui rassemble au même endroit les skins, gammes de skins, univers, icônes, balises, emotes, bannières et finishers de Nexus de League of Legends, afin de pouvoir les rechercher et les filtrer. Il a d'abord été conçu pour mon usage personnel ; je l'ai ensuite amélioré et ouvert à tous. Il a été réalisé avec l'aide de l'intelligence artificielle et il est gratuit et non commercial.",
   "cr_data_t": "Sources des données",
   "cr_data": "Les informations sur les champions, skins, gammes de skins, univers, icônes, balises, emotes, bannières et finishers de Nexus proviennent directement des fichiers du jeu League of Legends. Les données peuvent être obsolètes ou contenir des erreurs.",
   "cr_assets": "Toutes les images appartiennent à Riot Games. Elles sont récupérées depuis CommunityDragon, et certaines sont aussi conservées en copie locale sur ce site pour se charger plus vite :",
@@ -149,14 +149,14 @@
   "cr_report": "Si vous trouvez une traduction erronée ou manquante, des données incorrectes ou tout autre problème, vous pouvez le signaler en créant un ticket sur la page GitHub. Pour une erreur de traduction, indiquer la ligne concernée et votre proposition de traduction accélère la correction. Vous pouvez aussi nous contacter plus rapidement via le serveur Discord :",
   "discord_link": "Serveur Discord",
   "cr_legal_t": "Mentions légales",
-  "cr_legal": "Skin Codex est un projet de fan réalisé avec des ressources de Riot Games, conformément à la politique « Legal Jibber Jabber » de Riot Games. Il n'est ni affilié à Riot Games ni approuvé par Riot Games. Tout le contenu du jeu appartient à Riot Games.",
+  "cr_legal": "Skin Codex est un projet de fan réalisé avec des ressources de Riot Games, conformément à la politique « Legal Jibber Jabber » de Riot Games. Il n'est ni affilié à Riot Games ni approuvé par Riot Games ; tout le contenu du jeu appartient à Riot Games.",
   "cr_rm": "Si Riot Games ou un détenteur de droits demande le retrait d'un contenu, celui-ci sera retiré.",
   "cr_thanks": "Remerciements",
   "cr_changelog": "Journal des modifications",
   "cr_load_err": "Impossible de charger le fichier. Réessayez dans un instant.",
 
   "_12": "===== PIED DE PAGE =====",
-  "footer": "Skin Codex est un projet de fan réalisé avec des ressources de Riot Games, conformément à la politique « Legal Jibber Jabber » de Riot Games. Riot Games ne soutient ni ne parraine ce projet. Ce site n'est pas affilié à Riot Games. Tout le contenu du jeu appartient à Riot Games.",
+  "footer": "Skin Codex est un projet de fan réalisé avec des ressources de Riot Games, conformément à la politique « Legal Jibber Jabber » de Riot Games. Riot Games ne soutient ni ne parraine ce projet. Ce site n'est pas affilié à Riot Games ; tout le contenu du jeu appartient à Riot Games.",
 
   "_13": "===== BANNIÈRES =====",
   "nav_banners": "Bannières",
@@ -189,5 +189,18 @@
   "vp_seek": "Position",
   "vp_fs": "Plein écran",
   "vp_fs_exit": "Quitter le plein écran",
-  "vp_download": "Télécharger"
+  "vp_download": "Télécharger",
+
+  "_16": "===== PROMOTIONS HEBDOMADAIRES =====",
+  "nav_sales": "Promotions hebdomadaires",
+  "sales_intro": "Découvrez les skins actuellement en promotion cette semaine.",
+  "sale_count": "{n} skins en promotion",
+  "sale_badge": "PROMO",
+  "sale_ends": "La promotion se termine dans {d}",
+  "sale_price_original": "Prix d'origine",
+  "sale_price_discounted": "Prix promotionnel",
+  "sale_discount_pct": "-{pct}%",
+  "f_discount_all": "Réduction : toutes",
+  "f_discount_range": "{min}%–{max}% de réduction",
+  "empty_sales": "Aucun skin n'est en promotion pour le moment."
 }

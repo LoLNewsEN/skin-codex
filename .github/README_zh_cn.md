@@ -40,4 +40,4 @@
 
 ## 法律信息
 
-Skin Codex 是依据 Riot Games 的“[Legal Jibber Jabber](https://www.riotgames.com/en/legal)”政策、使用 Riot Games 素材制作的粉丝项目。本站与 Riot Games 无关联，也未获其认可。所有游戏内容均归 Riot Games 所有。
+Skin Codex 是依据 Riot Games 的“[Legal Jibber Jabber](https://www.riotgames.com/en/legal)”政策、使用 Riot Games 素材制作的粉丝项目。本站与 Riot Games 无关联，也未获其认可；所有游戏内容均归 Riot Games 所有。

@@ -27,6 +27,7 @@ Projekt fanowski, w którym w jednym miejscu można wyszukiwać i filtrować sk�
 - **Linie skórek i uniwersa:** opisy i należące do nich skórki
 - **Szczegóły skórek:** grafiki, animowane grafiki (jeśli są) i chromy
 - **Kosmetyki:** sztandary, ikony, totemy, emotki i wykończenia Nexusa
+- **Cotygodniowe promocje:** skórki aktualnie objęte promocją wraz z procentem zniżki
 - **12 języków**
 - Działa na komputerach i telefonach
 
@@ -36,8 +37,8 @@ Jeśli znajdziesz błędne lub brakujące tłumaczenie, nieprawidłowe dane albo
 
 ## Źródła danych
 
-Informacje pochodzą z plików gry League of Legends i mogą być nieaktualne lub zawierać błędy. Obrazy są pobierane z [CommunityDragon](https://raw.communitydragon.org/). Kopie niektórych są też na stronie, aby ładowały się szybciej.
+Informacje pochodzą z plików gry League of Legends i mogą być nieaktualne lub zawierać błędy. Obrazy są pobierane z [CommunityDragon](https://raw.communitydragon.org/); kopie niektórych są też na stronie, aby ładowały się szybciej.
 
 ## Informacje prawne
 
-Skin Codex to projekt fanowski stworzony z wykorzystaniem zasobów Riot Games zgodnie z polityką „[Legal Jibber Jabber](https://www.riotgames.com/en/legal)” firmy Riot Games. Nie jest powiązany z Riot Games ani przez nią zatwierdzony. Cała zawartość gry należy do Riot Games.
+Skin Codex to projekt fanowski stworzony z wykorzystaniem zasobów Riot Games zgodnie z polityką „[Legal Jibber Jabber](https://www.riotgames.com/en/legal)” firmy Riot Games. Nie jest powiązany z Riot Games ani przez nią zatwierdzony; cała zawartość gry należy do Riot Games.

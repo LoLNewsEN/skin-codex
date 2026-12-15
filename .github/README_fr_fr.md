@@ -27,6 +27,7 @@ Un projet de fan pour rechercher et filtrer au même endroit les skins et autres
 - **Gammes de skins et univers :** leurs descriptions et les skins qu'ils contiennent
 - **Détails des skins :** illustrations, illustrations animées (si disponibles) et chromas
 - **Cosmétiques :** bannières, icônes, balises, emotes et finishers de Nexus
+- **Promotions hebdomadaires :** skins actuellement en promotion, avec leur pourcentage de réduction
 - **12 langues**
 - Adapté aux ordinateurs et aux mobiles
 
@@ -36,8 +37,8 @@ Si vous voyez une traduction erronée ou manquante, des données incorrectes ou 
 
 ## Sources des données
 
-Les informations proviennent des fichiers du jeu League of Legends et peuvent être obsolètes ou contenir des erreurs. Les images sont chargées depuis [CommunityDragon](https://raw.communitydragon.org/). Certaines sont aussi copiées sur le site pour s'afficher plus vite.
+Les informations proviennent des fichiers du jeu League of Legends et peuvent être obsolètes ou contenir des erreurs. Les images sont chargées depuis [CommunityDragon](https://raw.communitydragon.org/) ; certaines sont aussi copiées sur le site pour s'afficher plus vite.
 
 ## Mentions légales
 
-Skin Codex est un projet de fan réalisé avec des ressources de Riot Games, conformément à la politique « [Legal Jibber Jabber](https://www.riotgames.com/en/legal) » de Riot Games. Il n'est ni affilié à Riot Games ni approuvé par Riot Games. Tout le contenu du jeu appartient à Riot Games.
+Skin Codex est un projet de fan réalisé avec des ressources de Riot Games, conformément à la politique « [Legal Jibber Jabber](https://www.riotgames.com/en/legal) » de Riot Games. Il n'est ni affilié à Riot Games ni approuvé par Riot Games ; tout le contenu du jeu appartient à Riot Games.
