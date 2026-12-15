@@ -630,13 +630,13 @@ select option{white-space:normal;overflow-wrap:anywhere;padding:10px 12px;font-s
 <aside id="sd"><button id="sdt" type="button" aria-expanded="false" aria-controls="sdl"><svg width="14" height="14" viewBox="0 0 14 14" aria-hidden="true"><path d="M2.5 4.5l4.5 5 4.5-5" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg><span></span></button><div class="sl" id="sdl"></div></aside></div>
 <div id="zv" aria-hidden="true"><div class="zt"><button type="button" data-zm="a"></button><button type="button" data-zm="s"></button></div><video class="zva" muted loop playsinline disablepictureinpicture></video><img alt=""></div>
 <div id="cm" role="dialog" aria-modal="true"><div class="cb"></div><div class="cl"></div></div>
-<script src="data/data.js?v=3329557931"></script>
-<script src="data/local.js?v=3329557931"></script>
-<script src="data/chromas.js?v=3329557931"></script>
-<script src="data/banners.js?v=3329557931"></script>
-<script src="data/anim.js?v=3329557931" onerror="this.remove()"></script>
+<script src="data/data.js?v=653519497"></script>
+<script src="data/local.js?v=653519497"></script>
+<script src="data/chromas.js?v=653519497"></script>
+<script src="data/banners.js?v=653519497"></script>
+<script src="data/anim.js?v=653519497" onerror="this.remove()"></script>
 <!-- gecikmeli veri; ?v= damgasını build_data.py ekler -->
-<template id="lz"><script src="data/icons.js?v=3329557931"></script><script src="data/wards.js?v=3329557931"></script><script src="data/emotes.js?v=3329557931"></script><script src="data/finishers.js?v=3329557931"></script></template>
+<template id="lz"><script src="data/icons.js?v=653519497"></script><script src="data/wards.js?v=653519497"></script><script src="data/emotes.js?v=653519497"></script><script src="data/finishers.js?v=653519497"></script></template>
 <script>
 const D=DATA,$=s=>document.querySelector(s),esc=s=>String(s).replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
 /* arama normalizasyonu */
@@ -1015,13 +1015,13 @@ const gI=new VG($('#igrid'),{minW:170,ar:1,pad:140}),gW=new VG($('#wgrid'),{minW
 gNI=new VG($('#ni'),{minW:170,ar:1,pad:140}),gNW=new VG($('#nw'),{minW:250,h:270}),gNE=new VG($('#ne'),{minW:170,ar:1,pad:140}),gNB=new VG($('#nb'),{minW:210,ar:1480/580,pad:72});
 /* ortak modal */
 let cmZ=null;
-function dlFile(src){if(!src)return;const u=new URL(src,location.href),fn=decodeURIComponent(u.pathname.split('/').pop())||'image',
+function dlFile(src,alt){if(!src)return;const u=new URL(src,location.href),fn=decodeURIComponent(u.pathname.split('/').pop())||'image',
 save=h=>{const a=document.createElement('a');a.href=h;a.download=fn;a.rel='noopener';document.body.appendChild(a);a.click();a.remove()};
-if(u.origin===location.origin)return save(u.href);
+if(u.origin===location.origin)return fetch(u.href).then(r=>{if(!r.ok)throw 0;return r.blob()}).then(b=>{const o=URL.createObjectURL(b);save(o);setTimeout(()=>URL.revokeObjectURL(o),4000)}).catch(()=>{if(alt)dlFile(alt);else window.open(u.href,'_blank','noopener')});
 fetch(u.href,{mode:'cors'}).then(r=>{if(!r.ok)throw 0;return r.blob()}).then(b=>{const o=URL.createObjectURL(b);save(o);setTimeout(()=>URL.revokeObjectURL(o),4000)}).catch(()=>window.open(u.href,'_blank','noopener'))}
 function cmGen(o){cmZ=o.zoom||null;$('#cm').classList.remove('hl');{const L=$('#cm .cl');L.innerHTML='';L.dataset.sid=''}$('#cm .cb').innerHTML=`<button class="cx" data-cx aria-label="${esc(t('close'))}">✕</button><div class="cim${o.two?' two':''}">${o.im}${o.zoom&&o.zoom[0]?`<button class="zb" type="button" data-dl title="${esc(t('vp_download'))}" aria-label="${esc(t('vp_download'))}"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12"/><path d="M7 10l5 5 5-5"/><path d="M4 21h16"/></svg></button>`:''}</div><div class="ct"><div class="chd">${o.head||''}<h3>${esc(o.title)}</h3></div>${o.sub?`<p class="csk">${o.sub}</p>`:''}${o.desc?`<p class="cds">${escBr(o.desc)}</p>`:''}${o.rows||''}</div>`;
 $('#cm').classList.add('on');$('#cm .cx').focus()}
-$('#cm').addEventListener('click',e=>{if(e.target.closest('[data-dl]')&&cmZ){e.preventDefault();dlFile(cmZ[0]);return}
+$('#cm').addEventListener('click',e=>{if(e.target.closest('[data-dl]')&&cmZ){e.preventDefault();dlFile(cmZ[0],cmZ[1]);return}
 {const o=e.target.closest('[data-cmi]');if(o){cmShow(+o.dataset.cmi);const n=$('#cm .cmo.on');if(n)n.focus({preventScroll:true});const m=$('#cm .cim');if(m)m.scrollIntoView({block:'nearest'});return}}
 if(e.target.closest('[data-zvi]')&&cmZ){e.preventDefault();zvShow(cmZ[0],cmZ[1],cmZ[2]);return}const p=e.target.closest('[data-cch]');if(p){cmOff();go('champion/'+p.dataset.cch);scrollTo(0,0)}});
 const rHead=n=>{const r=rk(n),i=r?rIcon(r):'';return i?`<span title="${esc(rl(r))}">${i}</span>`:''};

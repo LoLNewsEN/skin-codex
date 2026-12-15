@@ -1,7 +1,12 @@
+• December 15, 2026
+
+Fixed
+- Fixed the download button failing for images that were deleted or missing from the local folder. Images are now looked up in the local folder first and downloaded from there if found; otherwise CDragon is used as a fallback.
+
 • December 14, 2026
 
 Added
-- Added Changelog and Thanks. (Credits)
+- Added Changelog and Thanks.
 - Added a "Chromas" list at the bottom of the chroma window. It lists the other chromas of that skin and lets you switch with one tap.
 
 Changed
