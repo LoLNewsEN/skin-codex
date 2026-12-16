@@ -208,7 +208,7 @@
   "_17": "===== PROFILE / COLLECTION =====",
   "nav_profile": "Saved",
   "profile_intro": "Save any skin, icon, ward, emote, banner or finisher here. Your collection is stored only on this device and browser. It is not an account and does not sync anywhere.",
-  "profile_storage_note": "Clearing your browser data, using private/incognito mode, or not visiting this site for a long time on some mobile browsers can delete this. Export a backup if you want to keep it safe.",
+  "profile_storage_note": "Clearing your browser data, using incognito mode, or not visiting this site for a long time on some mobile browsers can delete this. Export a backup if you want to keep it safe.",
   "profile_count": "{n} items saved",
   "profile_empty": "You haven't saved anything yet. Use the bookmark icon on any card to add it here.",
   "profile_empty_filtered": "Nothing matches this filter in your collection.",
