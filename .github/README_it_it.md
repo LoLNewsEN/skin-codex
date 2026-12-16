@@ -25,9 +25,10 @@ Un progetto di fan per cercare e filtrare in un unico posto le skin e gli altri 
 - **Novità:** contenuti aggiunti con l'ultimo aggiornamento
 - **Campioni e skin:** filtra per rarità, linea di skin, universo e stato legacy
 - **Linee di skin e universi:** descrizioni e skin incluse
-- **Dettagli delle skin:** illustrazioni, illustrazioni animate (se disponibili) e chroma
-- **Elementi estetici:** stendardi, icone, sentinelle, emote e finisher del Nexus
+- **Dettagli delle skin:** illustrazioni, illustrazioni animate (se disponibili), chroma e cornici
+- **Elementi estetici:** stendardi, icone, sentinelle, emote, finisher del Nexus e una galleria di tutte le cornici
 - **Offerte settimanali:** skin attualmente in offerta, con relativa percentuale di sconto
+- **Salvati:** salva skin, icone, sentinelle, emote, stendardi e finisher del Nexus nella collezione, filtra per tipo, organizzali in cartelle, spostali o rimuovili in blocco ed esporta o importa backup. Senza account. Tutto resta solo sul tuo dispositivo e browser
 - **12 lingue**
 - Compatibile con desktop e dispositivi mobili
 
@@ -37,8 +38,8 @@ Se trovi una traduzione errata o mancante, dati sbagliati o qualsiasi altro prob
 
 ## Fonti dei dati
 
-Le informazioni provengono dai file di gioco di League of Legends e potrebbero essere obsolete o contenere errori. Le immagini vengono caricate da [CommunityDragon](https://raw.communitydragon.org/); di alcune c'è anche una copia sul sito per caricarle più velocemente.
+Le informazioni provengono dai file di gioco di League of Legends e potrebbero essere obsolete o contenere errori. Le immagini vengono caricate da [CommunityDragon](https://raw.communitydragon.org/). Di alcune c'è anche una copia sul sito per caricarle più velocemente.
 
 ## Note legali
 
-Skin Codex è un progetto di fan realizzato con risorse di Riot Games in base alla policy «[Legal Jibber Jabber](https://www.riotgames.com/en/legal)» di Riot Games. Non è affiliato a Riot Games né da essa approvato; tutti i contenuti del gioco appartengono a Riot Games.
+Skin Codex è un progetto di fan realizzato con risorse di Riot Games in base alla policy «[Legal Jibber Jabber](https://www.riotgames.com/en/legal)» di Riot Games. Non è affiliato a Riot Games né da essa approvato. Tutti i contenuti del gioco appartengono a Riot Games.

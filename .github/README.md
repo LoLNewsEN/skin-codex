@@ -25,9 +25,10 @@ A fan project where you can search and filter League of Legends skins and other 
 - **What's new:** content added in the latest update
 - **Champions and skins:** filter by rarity, skinline, universe and legacy status
 - **Skinlines and universes:** their descriptions and the skins they include
-- **Skin details:** splash art, animated splash art (where available) and chromas
-- **Cosmetics:** banners, icons, wards, emotes and Nexus Finishers
+- **Skin details:** splash art, animated splash art (where available), chromas and borders
+- **Cosmetics:** banners, icons, wards, emotes, Nexus Finishers and a gallery of all skin borders
 - **Weekly sales:** skins currently on sale, with discount percentages
+- **Saved:** keep skins, icons, wards, emotes, banners and Nexus Finishers in a collection, filter by type, sort into folders, move or remove in bulk, and export or import backups. No account needed. Stored only on your device and browser
 - **12 languages**
 - Works on desktop and mobile
 
@@ -37,7 +38,7 @@ If you see a wrong or missing translation, incorrect data or any other problem, 
 
 ## Data sources
 
-Information comes from the League of Legends game files and may be outdated or contain errors. Images are loaded from [CommunityDragon](https://raw.communitydragon.org/), copies of some are also kept on the site so they load faster.
+Information comes from the League of Legends game files and may be outdated or contain errors. Images are loaded from [CommunityDragon](https://raw.communitydragon.org/). Copies of some are also kept on the site so they load faster.
 
 ## Legal
 

@@ -25,9 +25,10 @@ League of Legends kostümlerini ve diğer kozmetiklerini tek yerde arayıp filtr
 - **Yenilikler:** Son güncellemeyle eklenen içerikler
 - **Şampiyonlar ve kostümler:** Nadirlik, kostüm serisi, evren ve hatıra durumuna göre filtreleme
 - **Kostüm serileri ve evrenler:** Açıklamaları ve içerdikleri kostümler
-- **Kostüm detayları:** Yükleme görselleri, animasyonlu yükleme görselleri (olan kostümlerde) ve renkler
-- **Kozmetikler:** Sancaklar, simgeler, totemler, ifadeler ve Nexus Bitiriciler
+- **Kostüm detayları:** Yükleme görselleri, animasyonlu yükleme görselleri (olan kostümlerde), renkler ve çerçeveler
+- **Kozmetikler:** Sancaklar, simgeler, totemler, ifadeler, Nexus Bitiriciler ve tüm kostüm çerçevelerinin yer aldığı sayfa
 - **Haftalık indirimler:** Şu anda indirimde olan kostümler ve indirim yüzdeleri
+- **Kaydedilenler:** Kostüm, simge, totem, ifade, sancak ve Nexus Bitiricileri koleksiyona kaydetme, türe göre filtreleme, klasörlere ayırma, toplu taşıma veya kaldırma ve yedeği dışa/içe aktarma. Hesap gerektirmez. Yalnızca kullandığınız cihaz ve tarayıcıda saklanır
 - **12 dil desteği**
 - Masaüstü ve mobil uyumlu arayüz
 
@@ -37,8 +38,8 @@ Yanlış veya eksik bir çeviri, hatalı veri ya da başka bir sorun görürseni
 
 ## Veri kaynakları
 
-Bilgiler League of Legends oyun dosyalarından alınır; güncel olmayabilir veya hata içerebilir. Görseller [CommunityDragon](https://raw.communitydragon.org/) üzerinden çekilir, bir kısmının kopyası daha hızlı yüklenmesi için sitede de bulunur.
+Bilgiler League of Legends oyun dosyalarından alınır. Güncel olmayabilir veya hata içerebilir. Görseller [CommunityDragon](https://raw.communitydragon.org/) üzerinden çekilir, bir kısmının kopyası daha hızlı yüklenmesi için sitede de bulunur.
 
 ## Yasal uyarı
 
-Skin Codex, Riot Games'in “[Legal Jibber Jabber](https://www.riotgames.com/en/legal)” politikası kapsamında, Riot Games varlıkları kullanılarak hazırlanmış bir hayran projesidir. Riot Games ile bağlantılı değildir ve Riot Games tarafından onaylanmamıştır; tüm oyun içeriği Riot Games'e aittir.
+Skin Codex, Riot Games'in “[Legal Jibber Jabber](https://www.riotgames.com/en/legal)” politikası kapsamında, Riot Games varlıkları kullanılarak hazırlanmış bir hayran projesidir. Riot Games ile bağlantılı değildir ve Riot Games tarafından onaylanmamıştır. Tüm oyun içeriği Riot Games'e aittir.

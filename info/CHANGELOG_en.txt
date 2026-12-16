@@ -1,3 +1,35 @@
+• December 16, 2026
+
+Added
+- Added a "Borders" page. Every skin border is listed in one place and can be searched by skin name, champion or ID. Its menu button sits next to Nexus Finishers.
+- Added a "Border" section below the chromas on skin pages. Skins that have a border show their bordered loading screen, click it to view it larger.
+- Enlarged border images now open inside a panel that separates them from the page behind.
+- Added a download button to the border preview, in the top right corner of the image.
+- For skins whose borders are sold separately (Risen, Immortalized and similar), the border layers are now stacked on top of the skin's loading screen and shown as one image, and can be downloaded as a single combined PNG.
+- Borders that come in a signed and an unsigned version (e.g. Immortalized Legend) are now listed as two separate cards labelled "Signature" / "Without Signature". Both also appear side by side on the skin page.
+- Added a "Saved" page. Skins, icons, wards, emotes, banners and Nexus Finishers can be saved to your collection, listed by category and filtered by type.
+- Added a bookmark button to cards and next to the skin name on the skin page.
+- Added folders for organising saved items, with multi-select for moving several at once.
+- Added options to export, import and clear the collection. No account is needed, the collection is stored only on the device and browser you use.
+- Added a "Remove from saved" button to the multi-select bar. Selected items can be removed from the collection in one go.
+- The bottom menu on the phone interface can now be collapsed and expanded. It is open by default, slides down smoothly when closed, and stays closed on later visits if you leave it closed. The page bottom spacing, the "back to top" button and the windows move together with the menu.
+
+Changed
+- Added borders to the embed preview text, and chromas and borders to the description on the Credits page.
+- Hid the skin IDs at the bottom right of the skin cards on the Saved page. The year on icons is hidden as well.
+- Tidied up the Saved page on phones: reduced the folder name, skin name and rarity text/icon sizes. Wards are now shown two per row with larger images, and their description is hidden on the card.
+- Made the chroma icon on cards smaller on the Saved page on phones.
+- Aligned the bookmark, legacy and chroma icons on cards and made the legacy and chroma icons the same size.
+- Selected cards now have an even border on all four sides, and the selection check mark moved to the bottom right.
+- On phones the multi-select bar no longer ends up under the bottom menu, it stays above it and wraps buttons onto a second row when they do not fit.
+- Reorganised the left panel on desktop into groups with two columns: What's new alone at the top, then Home / Skins / Skinlines / Universes and Weekly Sales, then the cosmetics (Banners, Icons, Wards, Emotes, Nexus Finishers, Borders), then Saved, with Credits at the very bottom. Added dividers between groups and adjusted the panel width and button sizes to match.
+- The bottom menu on phones is now split into 3 rows (5 / 5 / 4) and uses the same button order as desktop. Saved and Credits are separated by a line in the last row.
+
+Fixed
+- Fixed the Credits button not being visible on phones because the added buttons did not fit in the bottom menu. All buttons are now visible.
+- Removed the blue tap highlight that appeared when tapping anywhere on the page on phones.
+- Added range deselection with Shift + click on the Saved page. Shift-clicking an already selected card now deselects every card between it and the last clicked card.
+
 • December 15, 2026
 
 Added
