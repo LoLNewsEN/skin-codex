@@ -1,3 +1,49 @@
+• 16 Aralık 2026 Çarşamba
+
+(Site)
+
+Eklendi
+- "Çerçeveler" sayfası eklendi. Tüm kostüm çerçeveleri tek yerde listeleniyor, kostüm adı, şampiyon veya ID ile aranabiliyor. Menü butonu Nexus Bitiriciler'in yanında.
+- Kostüm sayfalarına, renklerin altına "Çerçeve" bölümü eklendi. Çerçevesi olan kostümlerin çerçeveli yükleme görseli gösteriliyor.
+- Çerçeve görseli büyütüldüğünde arka plandan ayrılan bir pano içinde açılıyor.
+- Çerçeve önizlemesine indirme butonu eklendi, görselin sağ üst köşesinde duruyor.
+- Çerçevesi ayrı satılan kostümler (Haşmetli, Ulu ve benzeri) için çerçeveler, kostümün yükleme görselinin üstüne katman katman bindirilerek tek görsel halinde gösteriliyor ve birleşik PNG olarak indirilebiliyor.
+- İmzalı ve imzasız hali bulunan çerçeveler (ör. Ölümsüz Efsane) iki ayrı kart olarak listeleniyor, kartların altında "İmza" / "İmzasız" yazıyor. Kostüm sayfasında da ikisi yan yana görünüyor.
+- "Kaydedilenler" sayfası eklendi. Kostüm, simge, totem, ifade, sancak ve Nexus Bitiriciler koleksiyona kaydedilebiliyor, kategorilerine ayrılmış şekilde listeleniyor ve türe göre filtrelenebiliyor.
+- Kartlara ve kostüm sayfasında kostüm adının yanına yer imi butonu eklendi.
+- Kaydedilenleri klasörlere ayırma ve toplu seçip taşıma eklendi.
+- Koleksiyonu dışa aktarma, içe aktarma ve temizleme seçenekleri eklendi. Koleksiyon hesap gerektirmiyor, yalnızca kullanılan cihaz ve tarayıcıda saklanıyor.
+- Toplu seçim çubuğuna "Kaydedilenlerden kaldır" butonu eklendi. Seçilen içerikler tek seferde koleksiyondan çıkarılabiliyor.
+
+- Telefon arayüzündeki alt menü açılıp kapanabilir hale getirildi. Menü varsayılan olarak açık, kapatılırsa yumuşak bir geçişle iner ve kapalı bırakıldığında sonraki ziyaretlerde de kapalı kalıyor. Açılıp kapanırken sayfa alt boşluğu, "yukarı çık" butonu ve pencereler de menüyle birlikte kayıyor.
+
+Değiştirildi
+- Önizleme (embed) yazısına çerçeveler, Hakkında sayfasındaki açıklamaya renkler ve çerçeveler eklendi.
+- Kaydedilenler sayfasında kostüm kartlarının sağ altındaki kostüm ID'leri gizlendi. Simgelerdeki yıl yazısı da aynı şekilde gizlendi.
+- Telefonda Kaydedilenler sayfası düzenlendi: klasör adı, kostüm adı ve nadirlik yazı/ikon boyutları küçültüldü. Totemler artık yan yana ikişer tane gösteriliyor, görselleri büyütüldü ve kart içindeki açıklama gizlendi.
+- Telefonda Kaydedilenler sayfasındaki kartlarda renk simgesi küçültüldü.
+- Kartlardaki yer imi, legacy ve renk simgeleri aynı hizaya getirildi, legacy ile renk simgesi aynı boyuta eşitlendi.
+- Seçilen kartların çerçevesi dört kenarda da eşit kalınlıkta yapıldı ve seçim işareti sağ alta taşındı.
+- Telefonda toplu seçim çubuğu artık alt menünün altında kalmıyor, menünün üstünde duruyor ve sığmayan butonlar alt satıra geçiyor.
+- Bilgisayar arayüzünde sol menü gruplara ayrıldı ve 2 sütunlu hale getirildi: Yenilikler tek başına en üstte, ardından Ana Sayfa / Kostümler / Kostüm Serileri / Evrenler ve Haftalık İndirimler, ardından kozmetikler (Sancaklar, Simgeler, Totemler, İfadeler, Nexus Bitiriciler, Çerçeveler), ardından Kaydedilenler ve en altta Hakkında. Gruplar arasına çizgi eklendi, menü genişliği ve buton boyutları buna göre ayarlandı.
+- Telefondaki alt menü 3 satıra bölündü (5 / 5 / 4) ve buton sırası bilgisayar arayüzüyle aynı hale getirildi. Kaydedilenler ve Hakkında butonları son satırda çizgiyle ayrıldı.
+
+Düzeltildi
+- Telefonda buton sayısı arttığı için alt menüye sığmayan Hakkında butonunun görünmemesi giderildi, tüm butonlar artık görünüyor.
+- Telefonda sayfada herhangi bir yere dokununca çıkan mavi dokunma vurgusu kaldırıldı.
+- Kaydedilenler sayfasında Shift + tıklama ile seçimi kaldırma eklendi. Seçili bir karta Shift ile tıklayınca, son tıklanan kart ile arasındaki tüm seçimler kalkıyor.
+
+(Program)
+
+Eklendi
+- Normal çerçeve desteği eklendi. Kostümlerin çerçeveli yükleme görseli yolları skins.json dosyasından okunup borders.js dosyasına yazılıyor.
+- League Classic kostümleri (adı "Classic" ile başlayanlar) çerçeve listesine alınmıyor.
+- Çerçevesi ayrı satılan kostümlerin (skinAugments) çerçeveleri skins.json dosyasından okunuyor. Bu kostümlerde vintage yerine katman çerçeveleri (layer0, layer1 ...) kullanılıyor.
+- İmza katmanı olan kostümler için imzalı ve imzasız halleri borders.js dosyasına ayrı ayrı yazılıyor. Bu değişikliğin sitede görünmesi için "Çerçeveler" konusunun yeniden çalıştırılması gerekiyor.
+
+
+************
+
 • 15 Aralık 2026 Salı
 
 (Site)
@@ -7,7 +53,7 @@ Eklendi
 - Haftalık İndirimler eklendi.
 
 Değiştirildi
-- Sol paneldeki butonların boyutu küçültüldü.
+- Sol menüdeki butonların boyutu küçültüldü.
 
 Düzeltildi
 - Telefon arayüzünde kaybolan butonlar düzeltildi.

@@ -22,7 +22,7 @@ Changed
 - Aligned the bookmark, legacy and chroma icons on cards and made the legacy and chroma icons the same size.
 - Selected cards now have an even border on all four sides, and the selection check mark moved to the bottom right.
 - On phones the multi-select bar no longer ends up under the bottom menu, it stays above it and wraps buttons onto a second row when they do not fit.
-- Reorganised the left panel on desktop into groups with two columns: What's new alone at the top, then Home / Skins / Skinlines / Universes and Weekly Sales, then the cosmetics (Banners, Icons, Wards, Emotes, Nexus Finishers, Borders), then Saved, with Credits at the very bottom. Added dividers between groups and adjusted the panel width and button sizes to match.
+- Reorganised the left menu on desktop into groups with two columns: What's new alone at the top, then Home / Skins / Skinlines / Universes and Weekly Sales, then the cosmetics (Banners, Icons, Wards, Emotes, Nexus Finishers, Borders), then Saved, with Credits at the very bottom. Added dividers between groups and adjusted the menu width and button sizes to match.
 - The bottom menu on phones is now split into 3 rows (5 / 5 / 4) and uses the same button order as desktop. Saved and Credits are separated by a line in the last row.
 
 Fixed
@@ -37,7 +37,7 @@ Added
 - Added Weekly Sales.
 
 Changed
-- Reduced the size of the buttons in the left panel.
+- Reduced the size of the buttons in the left menu.
 
 Fixed
 - Fixed buttons disappearing on the phone interface.
