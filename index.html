@@ -831,6 +831,7 @@ body:has(#sbar:not([hidden])) #up{bottom:calc(var(--nh) + 120px)}
 <section><h2 data-i="cr_report_t"></h2><p data-i="cr_report"></p><p><a href="https://github.com/LoLNewsEN/skin-codex/issues/new/choose/" target="_blank" rel="noopener">https://github.com/LoLNewsEN</a> · <a href="https://discord.gg/ZEGB2y54bU" target="_blank" rel="noopener" data-i="discord_link"></a></p></section>
 <section class="wide"><h2 data-i="cr_legal_t"></h2><p data-i="cr_legal"></p><p data-i="cr_rm"></p></section>
 </div>
+<div id="gc-count" style="text-align:right;color:var(--mute);font-size:13px;padding:8px 24px 0"></div>
 </section>
 </main>
 <footer data-i="footer"></footer>
@@ -839,15 +840,15 @@ body:has(#sbar:not([hidden])) #up{bottom:calc(var(--nh) + 120px)}
 <aside id="sd"><button id="sdt" type="button" aria-expanded="false" aria-controls="sdl"><svg width="14" height="14" viewBox="0 0 14 14" aria-hidden="true"><path d="M2.5 4.5l4.5 5 4.5-5" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg><span></span></button><div class="sl" id="sdl"></div></aside></div>
 <div id="zv" aria-hidden="true"><div class="zt"><button type="button" data-zm="a"></button><button type="button" data-zm="s"></button></div><video class="zva" muted loop playsinline disablepictureinpicture></video><img alt=""><button type="button" class="zdl" data-zdl><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12"/><path d="M7 10l5 5 5-5"/><path d="M4 21h16"/></svg></button></div>
 <div id="cm" role="dialog" aria-modal="true"><div class="cb"></div><div class="cl"></div></div>
-<script src="data/data.js?v=1896931072"></script>
-<script src="data/local.js?v=1896931072"></script>
-<script src="data/chromas.js?v=1896931072"></script>
-<script src="data/borders.js?v=1896931072" onerror="this.remove()"></script>
-<script src="data/banners.js?v=1896931072"></script>
-<script src="data/anim.js?v=1896931072" onerror="this.remove()"></script>
-<script src="data/sales.js?v=1896931072" onerror="this.remove()"></script>
+<script src="data/data.js?v=3719626877"></script>
+<script src="data/local.js?v=3719626877"></script>
+<script src="data/chromas.js?v=3719626877"></script>
+<script src="data/borders.js?v=3719626877" onerror="this.remove()"></script>
+<script src="data/banners.js?v=3719626877"></script>
+<script src="data/anim.js?v=3719626877" onerror="this.remove()"></script>
+<script src="data/sales.js?v=3719626877" onerror="this.remove()"></script>
 <!-- ?v= damgasını build_data.py ekler -->
-<template id="lz"><script src="data/icons.js?v=1896931072"></script><script src="data/wards.js?v=1896931072"></script><script src="data/emotes.js?v=1896931072"></script><script src="data/finishers.js?v=1896931072"></script></template>
+<template id="lz"><script src="data/icons.js?v=3719626877"></script><script src="data/wards.js?v=3719626877"></script><script src="data/emotes.js?v=3719626877"></script><script src="data/finishers.js?v=3719626877"></script></template>
 <script>
 const D=DATA,$=s=>document.querySelector(s),esc=s=>String(s).replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
 /* arama normalizasyonu */
@@ -1799,6 +1800,13 @@ document.getElementById('crx').addEventListener('click',()=>d.close());
 d.addEventListener('click',e=>{if(e.target===d)d.close()});
 d.addEventListener('close',()=>{if(/^(changelog|thanks)(\/|$)/.test(cur()))history.replaceState(null,'',root()+'#credits')});
 addEventListener('hashchange',sync)}
+</script>
+<script data-goatcounter="https://lolnewsen.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
+<script>
+fetch('https://lolnewsen.goatcounter.com/counter/TOTAL.json')
+  .then(r=>r.ok?r.json():Promise.reject())
+  .then(d=>{const el=document.getElementById('gc-count');if(el)el.textContent=d.count})
+  .catch(()=>{});
 </script>
 </body>
 </html>
