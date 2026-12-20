@@ -1,3 +1,92 @@
+• 20 Aralık 2026 Pazar
+
+(Site)
+
+Eklendi
+- Sitenin sağ altına "Bir şeyler yanlış?" butonu eklendi. Tıklayınca GitHub'daki sorun bildirme sayfası yeni sekmede açılıyor. Yanlış veri, eksik çeviri veya başka bir sorunu hızlıca bildirmek için kullanılabiliyor. Üzerine gelince "GitHub'da sorun bildir" ipucu görünüyor.
+
+Değiştirildi
+- "Yukarı çık" butonu, yeni butona yer açmak için biraz yukarı alındı.
+- Sandık sayfalarında tüm kategoriler (Kostümler, Şampiyonlar, Simgeler, Totemler, İfadeler, Diğer) artık açık geliyor. Yalnızca Hextech Sandığı'nda kategoriler kapalı başlıyor, adlar ve sayılar görünüyor. Aramada eşleşen kategoriler yine otomatik açılıyor.
+
+Düzeltildi
+- Bir sandıkta elle kapatılan kategori, başka bir sandığa geçince de kapalı kalıyordu (ör. Kostümler kapalı geliyordu). Sandık değişince açma/kapama durumu sıfırlanıyor.
+- Haşmetli simgelerin nadirliği yanlış (Ulu) gösteriliyordu, Haşmetli olarak düzeltildi.
+
+(Program)
+
+Eklendi
+- API sekmesine "Sitedeki sandıkları sil..." düğmesi eklendi. Sitedeki data/chest/ altındaki sandıklar bir listede gösteriliyor (dosya adı, recipe, havuz, hatalı havuz ve kalem sayısı). İşaretlenen sandıklar siteden kaldırılıyor, data/chest/index.js (CHEST_LIST) ve index.html sürüm damgası yeniden yazılıyor.
+- Silinen sandık dosyaları kalıcı olarak silinmiyor, betiğin yanındaki silinen_sandiklar/<tarih_saat>/ klasörüne taşınıyor. Geri almak için dosyayı data/chest/ içine geri kopyalamak yeterli. Dil dosyalarındaki chest.<ad> anahtarlarına dokunulmuyor.
+
+************
+
+• 19 Aralık 2026 Cumartesi
+
+(Site)
+
+Eklendi
+- Sandıklar sayfasında bir sandığa tıklayınca sandığın kendi sayfası açılıyor. Sandıktan çıkabilecek tüm içerikler kategorilere ayrılmış şekilde listeleniyor: Kostümler, Renkler, Şampiyonlar, Simgeler, Totemler ve İfadeler. Aynı içerik birden fazla havuzda geçse bile bir kez gösteriliyor.
+- Sandık sayfasına arama kutusu ve "Chests" geri düğmesi eklendi, ikisi aynı çubukta duruyor (geri düğmesi solda).
+- Sandık adının yanına küçük bir soru işareti eklendi. Tıklayınca sandığın havuz listesi (havuz yolu, çıkma oranı ve içindeki ganimet sayısı) açılıyor, tekrar tıklayınca kapanıyor. Oran seçilen dile göre yazılıyor.
+- Kostüm ve şampiyon kartlarına tıklayınca ilgili kostüm veya şampiyon sayfası açılıyor.
+- Havuz yolundaki bölümler (ör. "Şampiyon kristali", "Sihirdar simgesi") artık çevrilebilir. Her bölüm dil dosyalarında chl.<slug> anahtarıyla aranıyor, anahtar yoksa oyun istemcisindeki metin gösteriliyor.
+- Kostüm, şampiyon, simge, totem ve ifade olmayan ganimetlerin (Hextech Sandığı, İhtişamlı Öz gibi) adları çevrilebilir hale getirildi: dil dosyalarında loot.<lootName> anahtarıyla aranıyor, anahtar yoksa API'den gelen ad gösteriliyor.
+- Bu ganimetlerin görselleri eklendi. Görsel, havuz verisindeki oyun içi simge yolundan geliyor; Hextech Sandığı için sandık simgesi öncelikli kullanılıyor.
+- Ganimetin miktarı kartta yazıyor (ör. "10 İhtişamlı Öz"). Miktar havuzun quantity alanından, yoksa yoldaki "10 <ganimet adı>" bölümünden okunuyor.
+
+Değiştirildi
+- Sandık içeriklerindeki kostüm ve şampiyonlar Haftalık İndirimler'deki gibi geniş yükleme görseli kartlarıyla gösteriliyor. Kartlarda kostüm ID'si yazmıyor, nadirlik (Efsanevi, Destansı vb.) işareti, renk ve eski sürüm simgeleri kostümler sayfasındaki gibi görünüyor.
+- Sandık içindeki şampiyon kartları artık dikey yükleme görseli yerine kostüm kartlarıyla aynı boyutta, geniş görselle gösteriliyor.
+- Ganimet adları ve görselleri artık API'den gelen ada değil, sitenin kendi veri ve çeviri dosyalarına bağlı. Adlar ganimetin sonundaki ID'den bulunuyor ve kullanıcının seçtiği dile göre otomatik değişiyor. Sitede karşılığı bulunamayan ganimetlerde API'den gelen ad yedek olarak gösteriliyor.
+- Sandık içindeki her kategori, hangi dil seçili olursa olsun İngilizce ada göre alfabetik sıralanıyor. Dil değişince adlar değişiyor ama sıra değişmiyor.
+- Olası ödüller (havuz listesi) paneli genişletildi.
+
+Düzeltildi
+- Ganimet kimliği (lootName) tanınmayan kostümler (ör. Kozmik Paladin Sion) "Diğer" kategorisinde kalıyordu. Artık ganimetin adı sitedeki kostüm adlarıyla eşleştirilip normal kostüm kartı olarak gösteriliyor. Kostüm sitede hiç yoksa API'den gelen adla ve CDragon yükleme görseliyle yine Kostümler kategorisinde görünüyor.
+- API sorgusu boş döndüğü için gösterilmeyen ganimetler (Hextech Anahtarı, Turuncu Öz) artık gösteriliyor. Havuzun sorgusu tek bir lootName ise ganimet sorgudan kuruluyor; havuz listesindeki ganimet sayısı da buna göre 1 yazıyor.
+
+(Program)
+
+Eklendi
+- Sandık havuzlarındaki ganimetlerin oyun içi simge yolu (tilePath/iconPath) kaydediliyor. API vermezse envanterdeki aynı ganimetin simgesi kullanılıyor. Sandık dosyasında sitede görseli olmayan ganimetler için "img" alanı olarak yazılıyor. Mevcut sandık dosyalarında görsellerin çıkması için "Havuzları getir"in yeniden çalıştırılması gerekiyor.
+- data/chest/labels.json dosyası yazılıyor: çevrilebilir havuz yolu bölümleri (chl.<slug>) ve ganimet adları (loot.<lootName>) istemci dilindeki metinle listeleniyor. Anahtarlar dil dosyalarına kopyalanıp çevrilebilir.
+- Havuz yolunda gösterilmeyecek bölümler için liste eklendi ("Muhtelif ganimet içerikleri" varsayılan). Ayarlarda "chest_hide_labels" ile yenisi eklenebiliyor. Liste data/chest/index.js içine CHEST_HIDE olarak yazılıyor.
+- lootName kostüm olarak tanınmayan ganimetlerin adı, data.js ve tüm text.<dil>.js dosyalarındaki kostüm adlarıyla eşleştirilip {"k": "skin", "id": ID} olarak yazılıyor.
+- Veri derlemesi sonunda mevcut sandık dosyaları taranıp eşleşebilen ganimetler otomatik düzeltiliyor, elle bir şey yapmaya gerek yok. İsteğe bağlı olarak aynı işi yapan fix_chest_items.py eklendi (LCU gerekmiyor).
+- Havuzun sorgusu tek bir lootName ise ve API boş döndürdüyse ganimet sorgudan kuruluyor.
+
+Değiştirildi
+- API sekmesindeki ganimet tablosunda adlar artık API'den değil sitenin veri ve çeviri dosyalarından (kostüm, şampiyon, renk, simge, totem, ifade) çözülüyor. Tabloya yükleme görseli, simge, totem ve ifade görsel yolunu gösteren bir sütun eklendi, aramada bu adlar da kullanılıyor. Sitede adı bulunamayan ganimetlerin sayısı tablonun yanında yazıyor.
+- Sandık dosyalarında (data/chest/<ad>.js) çözülebilen ganimetler artık {"lootName", "k": tür, "id": ID} olarak yazılıyor. API'den gelen localizedName alanı yalnızca çözülemeyen ganimetlerde yedek olarak tutuluyor. Mevcut sandık dosyalarının yeni biçime geçmesi için "Havuzları getir"in yeniden çalıştırılması gerekiyor.
+- lootName tanıma kuralı gevşetildi: kimlikten önce ek ifade bulunan ganimetler (ör. CHAMPION_SKIN_xxx_123) da tanınıyor.
+- Sandık sayfasının yeni sürümde çalışması için dil dosyalarına chest_back, chest_info, chest_item_count, chest_items_search, chest_items_empty ve chest_cat_skin, chest_cat_champ, chest_cat_chroma, chest_cat_icon, chest_cat_ward, chest_cat_emote, chest_cat_other anahtarlarının eklenmesi gerekiyor. Ayrıca havuz yolu bölümleri için chl.<slug> ve ganimet adları için loot.CURRENCY_mythic, loot.CHEST_generic anahtarları eklendi (en.json ve tr.json hazır, diğer dillere de eklenmeli). Eklenene kadar bu metinler İngilizce veya istemci dilinde görünüyor.
+
+************
+
+• 18 Aralık 2026 Cuma
+
+(Site)
+
+Eklendi
+- Kostüm sayfasındaki "Yükleme Ekranı" bölümüne, çerçevesi olsun olmasın her kostüm için normal (çerçevesiz) yükleme ekranı görseli de eklendi, kartın altında "Çerçevesiz" yazıyor. Çerçevesi olan kostümlerde çerçeveli ve çerçevesiz görseller yan yana listeleniyor.
+- Şanlı kostümlerin derece çerçeveleri eklendi. Her derece için ayrı bir çerçeve kartı gösteriliyor, kartın altında derecenin adı yazıyor. Bu kartlar hem kostüm sayfasında hem "Çerçeveler" sayfasında listeleniyor ve büyütülüp indirilebiliyor.
+
+Değiştirildi
+- Kostüm sayfasındaki "Yükleme Ekranı" bölümünde sıralama değiştirildi. Çerçevesiz görsel artık solda, çerçeveli görseller sağda duruyor.
+- Kostüm sayfasındaki "Çerçeve" başlığı "Yükleme Ekranı" olarak değiştirildi, çünkü bölüm artık çerçevesiz yükleme ekranını da içeriyor. Tüm çerçevelerin listelendiği ayrı sayfanın adı ("Çerçeveler") değişmedi.
+
+Düzeltildi
+- Şanlı kostümlerde bütün derece çerçevelerinin tek görselde üst üste binmesi giderildi.
+
+(Program)
+
+Değiştirildi
+- Şanlı kostümlerin derece çerçeveleri artık skins.json dosyasından derece başına ayrı katman listesi olarak okunup borders.js dosyasına yazılıyor. Diğer kostümlerin çıktısı değişmedi. Bu değişikliğin sitede görünmesi için "Çerçeveler" konusunun yeniden çalıştırılması gerekiyor.
+
+
+************
+
 • 16 Aralık 2026 Çarşamba
 
 (Site)

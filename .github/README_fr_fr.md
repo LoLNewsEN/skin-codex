@@ -28,6 +28,7 @@ Un projet de fan pour rechercher et filtrer au même endroit les skins et autres
 - **Détails des skins :** illustrations, illustrations animées (si disponibles), chromas et bordures
 - **Cosmétiques :** bannières, icônes, balises, emotes, finishers de Nexus et une galerie de toutes les bordures
 - **Promotions hebdomadaires :** skins actuellement en promotion, avec leur pourcentage de réduction
+- **Coffres :** le coffre Hextech et tout ce qu'il peut contenir (skins, chromas, champions, icônes, balises, emotes et autre butin, comme les clés Hextech et l'essence mythique), avec les taux d'obtention de chaque lot de récompenses
 - **Enregistrés :** ajoutez skins, icônes, balises, emotes, bannières et finishers de Nexus à votre collection, filtrez par type, classez-les dans des dossiers, déplacez-les ou retirez-les par lot, et exportez ou importez des sauvegardes. Sans compte. Stockage uniquement sur votre appareil et votre navigateur
 - **12 langues**
 - Adapté aux ordinateurs et aux mobiles

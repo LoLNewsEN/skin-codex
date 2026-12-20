@@ -28,6 +28,7 @@ Projekt fanowski, w którym w jednym miejscu można wyszukiwać i filtrować sk�
 - **Szczegóły skórek:** grafiki, animowane grafiki (jeśli są), chromy i ramki
 - **Kosmetyki:** sztandary, ikony, totemy, emotki, wykończenia Nexusa i galeria wszystkich ramek
 - **Cotygodniowe promocje:** skórki aktualnie objęte promocją wraz z procentem zniżki
+- **Skrzynie:** skrzynia Hextech i wszystko, co może zawierać (skórki, chromy, bohaterowie, ikony, totemy, emotki oraz inne łupy, takie jak klucze Hextech i mityczna esencja), wraz z szansami na wypadnięcie w każdej puli nagród
 - **Zapisane:** dodawaj do kolekcji skórki, ikony, totemy, emotki, sztandary i wykończenia Nexusa, filtruj według typu, porządkuj w folderach, przenoś lub usuwaj zbiorczo oraz eksportuj i importuj kopie. Bez konta. Dane są tylko na twoim urządzeniu i w przeglądarce
 - **12 języków**
 - Działa na komputerach i telefonach

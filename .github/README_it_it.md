@@ -28,6 +28,7 @@ Un progetto di fan per cercare e filtrare in un unico posto le skin e gli altri 
 - **Dettagli delle skin:** illustrazioni, illustrazioni animate (se disponibili), chroma e cornici
 - **Elementi estetici:** stendardi, icone, sentinelle, emote, finisher del Nexus e una galleria di tutte le cornici
 - **Offerte settimanali:** skin attualmente in offerta, con relativa percentuale di sconto
+- **Forzieri:** il Forziere Hextech e tutto ciò che può contenere (skin, chroma, campioni, icone, sentinelle, emote e altro bottino, come Chiavi Hextech ed Essenza mitica), con le probabilità di ogni gruppo di premi
 - **Salvati:** salva skin, icone, sentinelle, emote, stendardi e finisher del Nexus nella collezione, filtra per tipo, organizzali in cartelle, spostali o rimuovili in blocco ed esporta o importa backup. Senza account. Tutto resta solo sul tuo dispositivo e browser
 - **12 lingue**
 - Compatibile con desktop e dispositivi mobili

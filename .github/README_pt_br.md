@@ -28,6 +28,7 @@ Um projeto de fã para buscar e filtrar em um só lugar as skins e outros itens 
 - **Detalhes das skins:** artes, artes animadas (quando houver), cromas e bordas
 - **Cosméticos:** estandartes, ícones, sentinelas, emotes, finalizações do Nexus e uma galeria com todas as bordas
 - **Promoções semanais:** skins atualmente em promoção, com a porcentagem de desconto
+- **Baús:** o Baú Hextec e tudo o que ele pode conter (skins, cromas, campeões, ícones, sentinelas, emotes e outros espólios, como Chaves Hextec e Essência Mítica), com as chances de cada grupo de prêmios
 - **Salvos:** salve skins, ícones, sentinelas, emotes, estandartes e finalizações do Nexus na sua coleção, filtre por tipo, organize em pastas, mova ou remova em massa e exporte ou importe backups. Sem conta. Fica salvo apenas no seu dispositivo e navegador
 - **12 idiomas**
 - Funciona no computador e no celular

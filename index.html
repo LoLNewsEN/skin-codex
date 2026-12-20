@@ -51,7 +51,7 @@ select{appearance:none;-webkit-appearance:none;padding-right:42px;background-ima
 #lbar,#ubar{width:fit-content;max-width:100%;margin-inline:auto;justify-content:center;flex-wrap:wrap;padding:6px;gap:8px}
 #lbar input,#ubar input{flex:0 0 auto;min-width:150px;padding:7px 14px;font-size:14px}
 #lbar select,#ubar select{flex:0 0 auto;field-sizing:content;white-space:nowrap;padding:7px 34px 7px 14px;font-size:14px;background-position:right 14px center}
-body:not(.rd) :is(#nav,main,#lg,#ht,footer){visibility:hidden}
+body:not(.rd) :is(#nav,main,#lg,#ht,footer,#rp){visibility:hidden}
 #v-home,#v-new{padding-top:30px}
 #ht{display:none;position:absolute;top:16px;left:calc(var(--nw) + 28px);z-index:2;margin:0;font-size:clamp(24px,2.6vw,36px);pointer-events:none}body.nw #ht{display:block}
 :focus-visible{outline:2px solid var(--gold);outline-offset:2px}
@@ -148,6 +148,7 @@ footer{position:relative;z-index:1;flex:none;margin-top:auto;text-align:center;c
 .cred p a{display:inline;margin:0}
 .crh{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:10px 16px}
 .crb{display:flex;flex-wrap:wrap;gap:10px}
+@media(min-width:701px){.crb{position:relative;top:28px}}
 .crb button,#crx{font:600 14px Manrope,system-ui,sans-serif;color:var(--gold);background:var(--glass);border:1px solid var(--line);border-radius:999px;padding:8px 18px;cursor:pointer}
 .crb button:hover,#crx:hover{border-color:var(--gold);color:#fff}
 #crd{width:min(760px,calc(100vw - 28px));max-height:min(80vh,720px);padding:0;border:1px solid var(--line);border-radius:14px;background:var(--bg);color:var(--ink)}
@@ -316,7 +317,7 @@ select option:hover,select option:focus-visible{background:rgba(255,255,255,.07)
 select option:checked{background:rgba(201,171,112,.16);color:var(--gold)}
 select option:disabled{color:#6b7580;cursor:default}
 }
-#v-banners .bar,#v-borders .bar,#v-finishers .bar{width:fit-content;max-width:100%}
+#v-banners .bar,#v-borders .bar,#v-finishers .bar,#v-chests .bar{width:fit-content;max-width:100%}
 /* finisher video penceresi */
 #cm.vid .cb{flex-direction:column;width:min(960px,100%);padding-top:56px}
 #cm.vid .cim{width:100%;aspect-ratio:16/9;flex:none;align-self:stretch;max-width:none;background:#000}
@@ -363,7 +364,7 @@ select option:disabled{color:#6b7580;cursor:default}
 .bar input,.bar select{min-width:0;font-size:12px!important;padding-top:7px!important;padding-bottom:7px!important}
 .bar select{font-size:11px!important;padding-left:10px!important;padding-right:26px!important;background-position:right 9px center!important;text-overflow:ellipsis}
 .bar input:focus{font-size:16px!important}
-#v-lines .bar,#v-unis .bar,#v-banners .bar,#v-borders .bar,#v-finishers .bar,#hbar,#lbar,#ubar{width:100%}
+#v-lines .bar,#v-unis .bar,#v-banners .bar,#v-borders .bar,#v-finishers .bar,#v-chests .bar,#hbar,#lbar,#ubar{width:100%}
 .bar input,#hbar select,#lbar select,#ubar select{flex:1 1 100%!important;width:100%;field-sizing:fixed}#hbar,#lbar,#ubar{flex-wrap:wrap}
 #v-skins .bar{display:grid;grid-template-columns:1fr 1fr;width:100%}#v-skins .bar #q{grid-column:1/-1}
 #v-skins .bar select{width:100%;field-sizing:fixed}
@@ -543,7 +544,7 @@ select option{white-space:normal;overflow-wrap:anywhere;padding:10px 12px;font-s
 .pbar select{width:auto;flex:0 0 auto}
 .sv svg{width:15px;height:15px;fill:none;stroke:currentColor;stroke-width:2;stroke-linejoin:round}
 .sv[aria-pressed="true"] svg{fill:currentColor}
-#nav button[data-v="profile"] i svg,#nav button[data-v="borders"] i svg{width:var(--ic);height:var(--ic);fill:#cfb073}
+#nav button[data-v="profile"] i svg,#nav button[data-v="borders"] i svg,#nav button[data-v="chests"] i svg{width:var(--ic);height:var(--ic);fill:#cfb073}
 .hsv{display:inline-flex;align-items:center;gap:8px;margin-left:14px;vertical-align:middle;padding:8px 16px;border-radius:999px;border:1px solid var(--gold);background:var(--glass);color:var(--gold);font:600 14px/1 Manrope,sans-serif;cursor:pointer;text-shadow:none}
 .hsv[aria-pressed="true"]{background:var(--gold);color:#111}
 .hsv svg{width:18px;height:18px}
@@ -605,8 +606,8 @@ body.nvc #nav #nvt svg{transform:rotate(180deg)}
 #nav .g.m button,#nav .g.b button{width:100%;min-width:0;padding:8px 3px 7px;font-size:12px;line-height:1.2;border-radius:14px}
 #nav .g.m button i,#nav .g.b button i{height:32px;margin-bottom:3px}
 #nav .g.m button i img,#nav .g.b button i img{width:30px;height:30px}
-#nav .g.m button[data-v="profile"] i svg,#nav .g.m button[data-v="borders"] i svg{width:30px;height:30px}
-#nav button[data-v="profile"],#nav button[data-v="credits"],#nav button[data-v="new"],#nav button[data-v="sales"]{grid-column:1/-1}
+#nav .g.m button[data-v="profile"] i svg,#nav .g.m button[data-v="borders"] i svg,#nav .g.m button[data-v="chests"] i svg{width:30px;height:30px}
+#nav button[data-v="profile"],#nav button[data-v="credits"],#nav button[data-v="new"],#nav button[data-v="sales"],#nav button[data-v="chests"]{grid-column:1/-1}
 #nav button[data-v="new"]{order:1}
 #nav button[data-v="home"]{order:3}
 #nav button[data-v="skins"]{order:4}
@@ -618,6 +619,7 @@ body.nvc #nav #nvt svg{transform:rotate(180deg)}
 #nav button[data-v="wards"]{order:11}
 #nav button[data-v="emotes"]{order:12}
 #nav button[data-v="finishers"],#nav button[data-v="borders"]{order:13}
+#nav button[data-v="chests"]{order:14}
 #nav button[data-v="profile"]{order:15}
 #nav button[data-v="credits"]{order:17}
 #nav hr.dv:nth-of-type(1){order:16}
@@ -633,12 +635,12 @@ body.nvc #nav #nvt svg{transform:rotate(180deg)}
 #nav hr.dv{margin:4px 0}
 }
 @media(min-width:701px){
-#nav .g button:is([data-v="profile"],[data-v="new"],[data-v="sales"],[data-v="credits"]){justify-self:center;width:max-content;min-width:calc(50% - 1px);max-width:100%;padding-left:10px;padding-right:10px}
+#nav .g button:is([data-v="profile"],[data-v="new"],[data-v="sales"],[data-v="credits"],[data-v="chests"]){justify-self:center;width:max-content;min-width:calc(50% - 1px);max-width:100%;padding-left:10px;padding-right:10px}
 }
 @media(max-width:700px){
 #nav{grid-template-columns:repeat(60,minmax(0,1fr))}
 #nav .g button,#nav .g.m button:nth-of-type(-n+8){grid-column:span 12}
-#nav .g.m button[data-v="profile"],#nav .g.m button[data-v="finishers"],#nav .g.m button[data-v="borders"],#nav .g.b button[data-v="credits"]{grid-column:span 15}
+#nav .g.m button[data-v="profile"],#nav .g.m button[data-v="finishers"],#nav .g.m button[data-v="borders"],#nav .g.m button[data-v="chests"],#nav .g.b button[data-v="credits"]{grid-column:span 12}
 #nav .g.m button[data-v="profile"],#nav .g.b button[data-v="credits"]{border-left:1px solid var(--line);border-radius:0}
 #nav button[data-v="new"]{order:1}
 #nav button[data-v="home"]{order:2}
@@ -650,7 +652,7 @@ body.nvc #nav #nvt svg{transform:rotate(180deg)}
 #nav button[data-v="icons"]{order:8}
 #nav button[data-v="wards"]{order:9}
 #nav button[data-v="emotes"]{order:10}
-#nav button[data-v="finishers"],#nav button[data-v="borders"]{order:11}
+#nav button[data-v="finishers"],#nav button[data-v="borders"],#nav button[data-v="chests"]{order:11}
 #nav button[data-v="profile"]{order:12}
 #nav button[data-v="credits"]{order:13}
 }
@@ -677,11 +679,64 @@ body:has(#sbar:not([hidden])) #up{bottom:calc(var(--nh) + 120px)}
 }
 #sbar #sremove{color:#ff6b6b;border-color:#e5534b;background:transparent}
 #sbar #sremove:hover,#sbar #sremove:focus-visible{background:rgba(229,83,75,.15);border-color:#ff6b6b}
+.card.ch .im{position:relative;display:flex;align-items:center;justify-content:center}
+.card.ch .im img{position:absolute;inset:0;object-fit:contain}
+/* sandık içeriği */
+#v-chests [hidden]{display:none!important}
+.chp{all:unset;box-sizing:border-box;cursor:pointer;display:flex;align-items:center;gap:12px;width:100%;padding:9px 14px;border-radius:12px;background:var(--glass);border:1px solid var(--line);color:var(--ink);font-size:13.5px;line-height:1.35}
+.chp:hover,.chp.on{border-color:var(--gold)}
+.chp.on{background:rgba(201,171,112,.12)}
+.chp span{flex:1;min-width:0;overflow-wrap:anywhere}
+.chp b{color:var(--gold);font-weight:600;white-space:nowrap}
+.chp i{font-style:normal;color:var(--mute);white-space:nowrap;min-width:46px;text-align:right}
+#kpools{display:grid;grid-template-rows:0fr;margin:0;max-width:1400px;visibility:hidden;transition:grid-template-rows .32s ease,margin .32s ease,visibility 0s .32s}
+#kpools.open{grid-template-rows:1fr;margin:0 0 20px;visibility:visible;transition:grid-template-rows .32s ease,margin .32s ease,visibility 0s}
+#kpools>.kpi{min-height:0;overflow:hidden;display:flex;flex-direction:column;gap:8px}
+@media(prefers-reduced-motion:reduce){#kpools,#kpools.open{transition:none}}
+.chh{display:flex;align-items:center;gap:10px;margin:16px 0 14px}.chh h2{margin:0}
+#kdet .bar{display:flex;align-items:center;flex-wrap:nowrap}#kdet .bar input{flex:1 1 auto!important;width:auto!important;min-width:0}#kdet .bar .pill{flex:0 0 auto;white-space:nowrap}#kdet .bar select{flex:0 1 auto;width:auto;max-width:42%;field-sizing:content}
+.chc{all:unset;cursor:pointer;display:inline-flex;align-items:center;gap:8px;border-radius:6px}
+.chc:focus-visible{outline:2px solid var(--gold);outline-offset:3px}
+.chc svg{width:16px;height:16px;flex:none;stroke:var(--gold);fill:none;stroke-width:2.2;stroke-linecap:round;stroke-linejoin:round;transition:transform .2s}
+#kcats section.col .chc svg{transform:rotate(-90deg)}
+#kcats section.col>div{display:none}
+@media(prefers-reduced-motion:reduce){.chc svg{transition:none}}
+#kcats h3{margin:24px 0 14px;font-size:21px}#kcats h3 small{color:var(--mute);font-weight:500;font-size:15px;margin-left:8px}
+#kcats .card:not(.ic) .im{position:relative}
+#kcats .card:not(.ic) .m{display:flex;flex-direction:column;gap:6px}#kcats .card:not(.ic) .m>b{font-size:16px}
+/* telefon: sandık içeriği kart adları daha küçük */
+@media(max-width:700px){#kcats .card:not(.ic) .m{gap:4px}#kcats .card:not(.ic) .m>b{font-size:12.5px;line-height:1.25}#kcats .card.ic .m b{font-size:11px;line-height:1.2}#kcats .card .m small{font-size:10.5px}}
+.chq{display:inline-flex;align-items:center;justify-content:center;width:20px;height:20px;border:0;padding:0;cursor:pointer;border-radius:50%;background:var(--gold);color:#111;font:800 12px/1 Manrope,sans-serif;vertical-align:middle}
+/* sorun bildir butonu */
+#rp{position:relative;flex:none;display:inline-flex;align-items:center;gap:6px;height:32px;padding:0 13px 0 6px;border-radius:999px;border:1.5px solid var(--gold);background:linear-gradient(rgba(201,171,112,.16),rgba(201,171,112,.16)),rgba(10,16,24,.96);color:var(--ink);font:700 12px/1 Manrope,system-ui,sans-serif;text-decoration:none;white-space:nowrap;backdrop-filter:blur(8px);box-shadow:0 2px 10px rgba(0,0,0,.4);-webkit-tap-highlight-color:transparent;transition:color .2s,border-color .2s,background .2s,box-shadow .2s}
+#rp:hover,#rp:focus-visible{color:var(--bg);background:var(--gold);box-shadow:0 2px 14px rgba(201,171,112,.35)}
+#rp svg{width:20px;height:20px;flex:none}
+#rp svg .c{fill:var(--gold);stroke:none;transition:fill .2s}
+#rp svg .m{fill:none;stroke:var(--bg);stroke-width:2.8;stroke-linecap:round;transition:stroke .2s}
+#rp svg .d{fill:var(--bg);stroke:none;transition:fill .2s}
+#rp:hover svg .c,#rp:focus-visible svg .c{fill:var(--bg)}
+#rp:hover svg .m,#rp:focus-visible svg .m{stroke:var(--gold)}
+#rp:hover svg .d,#rp:focus-visible svg .d{fill:var(--gold)}
+#tb{position:absolute;top:16px;right:20px;z-index:10;display:flex;align-items:center;gap:8px;max-width:calc(100vw - 20px)}body.nw #tb{max-width:calc(100vw - 170px)}
+#tb #lg{position:static;top:auto;right:auto;min-width:0;max-width:none}
+#rp{cursor:pointer;appearance:none;margin:0}
+#rpd{width:min(420px,calc(100vw - 28px));border:1px solid var(--line);border-radius:16px;background:var(--bg);color:var(--ink);padding:24px 22px 22px;box-shadow:0 20px 60px rgba(0,0,0,.55)}
+#rpd::backdrop{background:rgba(0,0,0,.6);backdrop-filter:blur(2px)}
+#rpd h2{margin:0 34px 10px 0;font-size:20px;line-height:1.25}
+#rpd p{margin:0 0 20px;color:var(--mute);font-size:14px;line-height:1.55}
+#rpdx{position:absolute;top:12px;right:12px;width:30px;height:30px;padding:0;border-radius:50%;border:1px solid var(--line);background:var(--glass);color:var(--mute);font-size:13px;line-height:1;cursor:pointer}
+#rpdx:hover{color:var(--gold);border-color:var(--gold)}
+.rpl{display:flex;gap:10px;flex-wrap:wrap}
+.rpb{flex:1 1 150px;display:inline-flex;align-items:center;justify-content:center;gap:9px;height:44px;padding:0 14px;border-radius:999px;border:1px solid var(--line);background:var(--glass);color:var(--ink);font:700 13px/1 Manrope,system-ui,sans-serif;text-decoration:none;white-space:nowrap;transition:color .2s,border-color .2s,background .2s}
+.rpb svg{width:18px;height:18px;flex:none;fill:currentColor}
+.rpb:hover,.rpb:focus-visible{border-color:var(--gold);color:var(--gold);background:rgba(201,171,112,.1)}
+.rpb.dc:hover,.rpb.dc:focus-visible{border-color:#5865f2;color:#9aa4ff;background:rgba(88,101,242,.14)}
+@media(max-width:700px){#tb{top:10px;right:10px;gap:6px}#rp{width:32px;height:32px;padding:0;justify-content:center;border-width:1px}#rp span{display:none}#rp svg{width:20px;height:20px}}
 </style>
 </head>
 <body>
 <div id="bg"><i></i><i></i></div>
-<select id="lg"></select><button id="up" type="button" aria-label="↑">↑</button>
+<div id="tb"><button type="button" id="rp" data-tt="report_title" aria-haspopup="dialog"><svg viewBox="0 0 24 24" aria-hidden="true"><circle class="c" cx="12" cy="12" r="12"/><path class="m" d="M12 6.2v7.2"/><circle class="d" cx="12" cy="17.6" r="1.5"/></svg><span data-i="report_btn"></span></button><select id="lg"></select></div><button id="up" type="button" aria-label="↑">↑</button>
 <nav id="nav">
 <button type="button" id="nvt" aria-expanded="true"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></button>
 <div class="g t"></div>
@@ -702,6 +757,7 @@ body:has(#sbar:not([hidden])) #up{bottom:calc(var(--nh) + 120px)}
 <button data-v="emotes" data-h="emotes"><i><img src="img/icon/ifade.png" alt="" onerror="this.parentNode.remove()"></i><span data-i="nav_emotes"></span></button>
 <button data-v="finishers" data-h="finishers"><i><img src="img/icon/finisher.png" alt="" onerror="this.parentNode.remove()"></i><span data-i="nav_finishers"></span></button>
 <button data-v="borders" data-h="borders"><i><svg viewBox="0 0 24 24" aria-hidden="true"><path fill-rule="evenodd" d="M5 2h14v17l-7 3-7-3zm2.5 2.5v13l4.5 2 4.5-2v-13z"/></svg></i><span data-i="nav_borders"></span></button>
+<button data-v="chests" data-h="chests"><i><img src="img/icon/chest.png" alt="" onerror="this.parentNode.remove()"></i><span data-i="nav_chests"></span></button>
 <hr class="dv">
 </div>
 <div class="g b"><button data-v="credits" data-h="credits"><i><img src="img/icon/credit.png" alt="" onerror="this.parentNode.remove()"></i><span data-i="nav_credits"></span></button></div>
@@ -822,6 +878,20 @@ body:has(#sbar:not([hidden])) #up{bottom:calc(var(--nh) + 120px)}
 <div class="tag" id="xtag"></div>
 <div id="xgrid"></div>
 </section>
+<section class="view" id="v-chests">
+<h1 data-i="nav_chests"></h1>
+<p class="sub" data-i="chests_intro"></p>
+<div class="bar"><input id="kq" type="search" data-ph="chests_search_ph" data-al="search_aria"></div>
+<div class="tag" id="ktag"></div>
+<div id="kgrid"></div>
+<div id="kdet" hidden>
+<div class="bar"><button type="button" class="pill" id="kback"></button><input id="kiq" type="search"><select id="kir"></select></div>
+<div class="chh"><h2 id="kdt"></h2><button type="button" class="chq" id="kinfo" aria-expanded="false">?</button></div>
+<div id="kpools" aria-hidden="true"></div>
+<div class="tag" id="kitag"></div>
+<div id="kcats"></div>
+</div>
+</section>
 <section class="view" id="v-credits">
 <div class="crh"><h1 data-i="nav_credits"></h1>
 <div class="crb"><button type="button" data-doc="thanks" data-i="cr_thanks"></button><button type="button" data-doc="log" data-i="cr_changelog"></button></div></div>
@@ -834,20 +904,22 @@ body:has(#sbar:not([hidden])) #up{bottom:calc(var(--nh) + 120px)}
 </section>
 </main>
 <div style="position:relative"><footer data-i="footer"></footer><span id="gc-count" style="position:absolute;right:24px;bottom:0;color:var(--mute);font-size:13px"></span></div>
+<dialog id="rpd" aria-labelledby="rpdt"><button type="button" id="rpdx" data-ta="close">✕</button><h2 id="rpdt" data-i="report_title"></h2><p data-i="report_desc"></p><div class="rpl"><a class="rpb" href="https://github.com/LoLNewsEN/skin-codex/issues/new/choose/" target="_blank" rel="noopener"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82.64-.18 1.32-.27 2-.27.68 0 1.36.09 2 .27 1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.013 8.013 0 0016 8c0-4.42-3.58-8-8-8z"/></svg><span data-i="report_github"></span></a><a class="rpb dc" href="https://discord.gg/ZEGB2y54bU" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20.317 4.3698a19.7913 19.7913 0 00-4.8851-1.5152.0741.0741 0 00-.0785.0371c-.211.3753-.4447.8648-.6083 1.2495-1.8447-.2762-3.68-.2762-5.4868 0-.1636-.3933-.4058-.8742-.6177-1.2495a.077.077 0 00-.0785-.037 19.7363 19.7363 0 00-4.8852 1.515.0699.0699 0 00-.0321.0277C.5334 9.0458-.319 13.5799.0992 18.0578a.0824.0824 0 00.0312.0561c2.0528 1.5076 4.0413 2.4228 5.9929 3.0294a.0777.0777 0 00.0842-.0276c.4616-.6304.8731-1.2952 1.226-1.9942a.076.076 0 00-.0416-.1057c-.6528-.2476-1.2743-.5495-1.8722-.8923a.077.077 0 01-.0076-.1277c.1258-.0943.2517-.1923.3718-.2914a.0743.0743 0 01.0776-.0105c3.9278 1.7933 8.18 1.7933 12.0614 0a.0739.0739 0 01.0785.0095c.1202.099.246.1981.3728.2924a.077.077 0 01-.0066.1276 12.2986 12.2986 0 01-1.873.8914.0766.0766 0 00-.0407.1067c.3604.698.7719 1.3628 1.225 1.9932a.076.076 0 00.0842.0286c1.961-.6067 3.9495-1.5219 6.0023-3.0294a.077.077 0 00.0313-.0552c.5004-5.177-.8382-9.6739-3.5485-13.6604a.061.061 0 00-.0312-.0286zM8.02 15.3312c-1.1825 0-2.1569-1.0857-2.1569-2.419 0-1.3332.9555-2.4189 2.157-2.4189 1.2108 0 2.1757 1.0952 2.1568 2.419 0 1.3332-.9555 2.4189-2.1569 2.4189zm7.9748 0c-1.1825 0-2.1569-1.0857-2.1569-2.419 0-1.3332.9554-2.4189 2.1569-2.4189 1.2108 0 2.1757 1.0952 2.1568 2.419 0 1.3332-.946 2.4189-2.1568 2.4189Z"/></svg><span data-i="report_discord"></span></a></div></dialog>
 <dialog id="crd" aria-labelledby="crt"><header><h2 id="crt"></h2><button type="button" id="crx">✕</button></header><div id="crc" lang="en"></div></dialog>
 <div id="dr" role="dialog" aria-modal="true"><div class="p" id="pn" tabindex="-1"></div>
 <aside id="sd"><button id="sdt" type="button" aria-expanded="false" aria-controls="sdl"><svg width="14" height="14" viewBox="0 0 14 14" aria-hidden="true"><path d="M2.5 4.5l4.5 5 4.5-5" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg><span></span></button><div class="sl" id="sdl"></div></aside></div>
 <div id="zv" aria-hidden="true"><div class="zt"><button type="button" data-zm="a"></button><button type="button" data-zm="s"></button></div><video class="zva" muted loop playsinline disablepictureinpicture></video><img alt=""><button type="button" class="zdl" data-zdl><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12"/><path d="M7 10l5 5 5-5"/><path d="M4 21h16"/></svg></button></div>
 <div id="cm" role="dialog" aria-modal="true"><div class="cb"></div><div class="cl"></div></div>
-<script src="data/data.js?v=805875217"></script>
-<script src="data/local.js?v=805875217"></script>
-<script src="data/chromas.js?v=805875217"></script>
-<script src="data/borders.js?v=805875217" onerror="this.remove()"></script>
-<script src="data/banners.js?v=805875217"></script>
-<script src="data/anim.js?v=805875217" onerror="this.remove()"></script>
-<script src="data/sales.js?v=805875217" onerror="this.remove()"></script>
+<script src="data/data.js?v=587167386"></script>
+<script src="data/local.js?v=587167386"></script>
+<script src="data/chromas.js?v=587167386"></script>
+<script src="data/borders.js?v=587167386" onerror="this.remove()"></script>
+<script src="data/banners.js?v=587167386"></script>
+<script src="data/anim.js?v=587167386" onerror="this.remove()"></script>
+<script src="data/sales.js?v=587167386" onerror="this.remove()"></script>
+<script src="data/chest/index.js?v=3542137568" onerror="this.remove()"></script>
 <!-- ?v= damgasını build_data.py ekler -->
-<template id="lz"><script src="data/icons.js?v=805875217"></script><script src="data/wards.js?v=805875217"></script><script src="data/emotes.js?v=805875217"></script><script src="data/finishers.js?v=805875217"></script></template>
+<template id="lz"><script src="data/icons.js?v=587167386"></script><script src="data/wards.js?v=587167386"></script><script src="data/emotes.js?v=587167386"></script><script src="data/finishers.js?v=587167386"></script></template>
 <script>
 const D=DATA,$=s=>document.querySelector(s),esc=s=>String(s).replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
 /* arama normalizasyonu */
@@ -866,6 +938,8 @@ const t=(k,v={})=>String(CUR[k]??(missUI()&&!/profile|collection/.test(k)?NOTR()
 const RO=['NoRarity','Rare','Epic','Legendary','Mythic','Ultimate','Exalted','Transcendent'];
 const rl=r=>CUR['rarity.'+r]||(missUI()?NOTR():(EN['rarity.'+r]||r));
 const jget=u=>fetch(u,{cache:'no-store'}).then(r=>r.ok?r.json():Promise.reject()).catch(()=>null);
+/* dil dosyaları: hatalar konsolda görünür */
+const jgetL=u=>fetch(u,{cache:'no-store'}).then(async r=>{if(!r.ok)throw new Error('HTTP '+r.status);const s=(await r.text()).replace(/^\uFEFF/,'');try{return JSON.parse(s)}catch(e){try{const o=JSON.parse(s.replace(/,(\s*[}\]])/g,'$1'));console.warn(u+': sondaki virgül düzeltildi, dosyayı onarın');return o}catch(e2){throw e}}}).catch(e=>{console.error('Dil dosyası yüklenemedi: '+u,e);return null});
 const loadText=c=>new Promise(res=>{if(c==='en'||(window.TEXT&&TEXT[c.replace('_','-')]))return res();const s=document.createElement('script');s.src=`data/text.${c.replace('_','-')}.js?v=${(window.LOCAL||{}).v||''}`;s.onload=s.onerror=res;document.head.appendChild(s)});
 const tx=(k,id,i)=>((TX[k]||{})[id]||[])[i]||'';
 /* veri */
@@ -905,9 +979,13 @@ const locPath=(kind,id)=>{
   return e!=null?`img/${sub}${id}.${e}`:null;
 };
 const hasImg=(s,k)=>locPath(k?'s':'l',s.id)!=null;
-const two=(a,b)=>a?`src="${a}"${b?` data-fb="${b}"`:''} onerror="fb(this)"`:'';
+/* yerel görsel yoksa yedek adresi kullan (gereksiz 404 isteklerini önler) */
+const IR=new Map();
+const two=(a,b)=>{if(!a)return '';const r=IR.get(a);return r?`src="${r}" onerror="fb(this)"`:`src="${a}"${b?` data-fb="${b}" data-o="${a}"`:''} onerror="fb(this)"`};
 const ims=(s,k)=>{const p=k?s.sp:s.lp,cd=p?CD+p:'',lo=locPath(k?'s':'l',s.id)||'';return two(lo||cd,lo?cd:'')};
-const fb=i=>{const u=i.dataset.fb;if(u&&!i.dataset.t){i.dataset.t=1;i.src=u}else i.remove()};
+const fb=i=>{const u=i.dataset.fb;if(u&&!i.dataset.t){i.dataset.t=1;if(i.dataset.o)IR.set(i.dataset.o,u);i.src=u}else i.remove()};
+/* küçük görselleri bellekte tut, liste yenilenince hızlı gelsin */
+const IK=new Map();document.addEventListener('load',e=>{const i=e.target;if(!i||i.tagName!=='IMG')return;const u=i.currentSrc;if(!u||IK.has(u)||i.naturalWidth>512)return;if(IK.size>400)IK.delete(IK.keys().next().value);const m=new Image();m.src=u;IK.set(u,m)},true);
 const cmp=(a,b)=>a[1].localeCompare(b[1],LOC);
 const RB=['img/rarity/'],RX=['png','webp','svg'],RW={},NI=new Set(['NoRarity']);
 const rUrls=r=>{const l=r.toLowerCase();return RB.flatMap(b=>[r,l,'rarity_'+l,'rarity-'+l].flatMap(n=>RX.map(e=>b+n+'.'+e)))};
@@ -965,14 +1043,15 @@ function apply(){sdCh=0;document.documentElement.lang=LOC;document.title=t('titl
 document.querySelectorAll('[data-i]').forEach(e=>e.textContent=t(e.dataset.i));
 document.querySelectorAll('footer,[data-i="cr_legal"]').forEach(ft=>{ft.innerHTML=esc(ft.textContent).replace(/Legal Jibber Jabber/g,'<a href="https://www.riotgames.com/en/legal" target="_blank" rel="noopener">Legal Jibber Jabber</a>')});
 document.querySelectorAll('[data-ph]').forEach(e=>{e.placeholder=t(e.dataset.ph);e.setAttribute('aria-label',t(e.dataset.al))});
+document.querySelectorAll('[data-tt]').forEach(e=>{e.title=t(e.dataset.tt)});
 luKey=null;fillLU();
 [['#hs',hs],['#ls',ls],['#us',us]].forEach(([id,v])=>{$(id).innerHTML=['','count_desc','count_asc'].map(k=>`<option value="${k}"${k===v?' selected':''}>${esc(t(k?'sort_'+k:'sort_default'))}</option>`).join('');$(id).setAttribute('aria-label',t('sort_aria'))});
-$('#lg').setAttribute('aria-label',t('language'));$('#nav').setAttribute('aria-label',t('nav_aria'));$('#nvt').setAttribute('aria-label',t('nav_aria'));
-fitNew();fitUI();renderHome();renderSkins();renderLines();renderUnis();renderBanners();renderBorders();renderIcons(1);renderWards(1);renderEmotes(1);renderFin();renderNew();renderSales();renderProfile();route(1)}
+$('#lg').setAttribute('aria-label',t('language'));$('#rpdx').setAttribute('aria-label',t('close'));$('#rp').setAttribute('aria-label',t('report_btn'));$('#nav').setAttribute('aria-label',t('nav_aria'));$('#nvt').setAttribute('aria-label',t('nav_aria'));
+fitNew();fitUI();renderHome();renderSkins();renderLines();renderUnis();renderBanners();renderBorders();renderIcons(1);renderWards(1);renderEmotes(1);renderFin();renderChests();renderNew();renderSales();renderProfile();route(1)}
 function fitNew(){const b=$('.nwb');if(!b)return;b.style.fontSize='';let fs=parseFloat(getComputedStyle(b).fontSize);const max=b.closest('button').clientWidth-18;
 while(b.offsetWidth>max&&fs>7){fs-=.5;b.style.fontSize=fs+'px'}}
 addEventListener('resize',fitNew);
-async function setLang(c){lang=c;LOC=c.replace('_','-');CUR=c==='en'?{}:(await jget(`lang/${c}.json`))||{};await loadText(c);TX=(window.TEXT&&TEXT[c.replace('_','-')])||{};uiOK=c==='en'||Object.keys(CUR).length>0;txOK=c==='en'||Object.keys(TX).length>0;
+async function setLang(c){lang=c;LOC=c.replace('_','-');CUR=c==='en'?{}:(await jgetL(`lang/${c}.json`))||{};await Promise.all([loadText(c),chTxAll(c)]);TX=(window.TEXT&&TEXT[c.replace('_','-')])||{};uiOK=c==='en'||Object.keys(CUR).length>0;txOK=c==='en'||Object.keys(TX).length>0;
 try{localStorage.setItem('lang',c)}catch(e){}$('#lg').value=c;apply()}
 let L1=0;
 let rt=0;
@@ -1086,14 +1165,18 @@ i.alt=bnName(b);i.src=lo||CD+b.p;$('#zv').classList.add('on')};$('#bgrid').addEv
 const BRD=window.BORDERS||{};
 /* önce img/local/border/, yoksa CDragon */
 let bdZ=null;
-/* Çerçeveler: yol (vintage) | katmanlar | {s: imzalı, u: imzasız} */
-const bdForms=id=>{const v=BRD[id];if(!v)return[];if(typeof v==='string')return[{k:'',v}];if(Array.isArray(v))return v.length?[{k:'',L:v}]:[];return[['s',v.s],['u',v.u]].filter(a=>Array.isArray(a[1])&&a[1].length).map(a=>({k:a[0],L:a[1]}))};
-const bdFull=id=>{const v=BRD[id];return Array.isArray(v)?v:v&&typeof v==='object'?v.s||v.u||[]:[]};
+/* Çerçeve verisi: v = görsel yolu veya katmanlar, n = normal yükleme ekranı */
+const bdForms=id=>{const r=BRD[id],v=r&&typeof r==='object'&&!Array.isArray(r)?r.v:r;if(!v)return[];if(typeof v==='string')return[{k:'',v}];if(Array.isArray(v))return v.length?[{k:'',L:v}]:[];return[['s',v.s],['u',v.u],...Object.entries(v.r||{}).map(([n,a])=>['r_'+n,a])].filter(a=>Array.isArray(a[1])&&a[1].length).map(a=>({k:a[0],L:a[1]}))};
+const bdFull=id=>{const r=BRD[id],v=r&&typeof r==='object'&&!Array.isArray(r)?r.v:r;return Array.isArray(v)?v:v&&typeof v==='object'?v.s||v.u||[]:[]};
+const bdRk=n=>{const k='tier.'+n.toUpperCase(),v=t(k);return v===k?n.charAt(0).toUpperCase()+n.slice(1):v};
 const bdForm=(id,k)=>{const a=bdForms(id);return a.find(f=>f.k===k)||a[0]};
-const bdTag=k=>k==='s'?t('border_signed'):k==='u'?t('border_unsigned'):'';
+const bdNorm=id=>{const r=BRD[id];return r&&typeof r==='object'&&!Array.isArray(r)?r.n||'':''};
+const bdTag=k=>k==='s'?t('border_signed'):k==='u'?t('border_unsigned'):k==='n'?t('border_normal'):/^r_/.test(k||'')?bdRk(k.slice(2)):'';
 const bdIm=(x,f)=>f.v?`<img loading="lazy" decoding="async" src="${esc(CD+f.v)}" alt="" onerror="this.closest('.sec')?.remove()">`:`<span class="bst"><img decoding="async" ${ims(x,0)} alt="">${f.L.map(p=>`<img loading="lazy" decoding="async" src="${esc(CD+p)}" alt="" onerror="this.remove()">`).join('')}</span>`;
+/* çerçevesiz (normal) yükleme ekranı kartı */
+const bdNormIm=x=>`<img loading="lazy" decoding="async" ${ims(x,0)} alt="">`;
 let bdTok=0,bdU='';
-const bdLoc=(id,p,k)=>`img/local/border/${id}${k?'_'+k:''}${bdExt(p)}`;
+const bdLoc=(id,p,k)=>k<0?'':`img/local/border/${id}${k?'_'+k:''}${bdExt(p)}`;
 /* önce yerel, olmazsa CDragon */
 const bdFetch=(lo,cd)=>{const g=u=>fetch(u,{mode:'cors'}).then(r=>{if(!r.ok)throw 0;return r.blob()}).then(b=>{if(b.type&&!/^image\//.test(b.type))throw 0;return b});return (lo?g(lo).catch(()=>g(cd)):g(cd)).then(b=>createImageBitmap(b))};
 /* görsel + katmanlar -> tek PNG */
@@ -1107,9 +1190,13 @@ function bdSave(b,n){const u=URL.createObjectURL(b),a=document.createElement('a'
 const bdExt=p=>{const m=/\.[a-z0-9]+$/i.exec(p||'');return m?m[0].toLowerCase():'.png'};
 function bdPos(){const z=$('#zv');if(!z.classList.contains('bd'))return;const i=$('#zv img'),b=$('#zv .zdl');if(!i||!b)return;const a=z.getBoundingClientRect(),r=i.getBoundingClientRect();if(!r.width)return;b.style.top=(r.top-a.top+22)+'px';b.style.left=(r.right-a.left-22-34)+'px'}
 {const i=$('#zv img');if(i)i.addEventListener('load',bdPos);addEventListener('resize',bdPos)}
-function bdOpen(id,alt,k=''){const f=bdForm(id,k);if(!f)return;const z=$('#zv'),tok=++bdTok;
+function bdOpen(id,alt,k=''){const z=$('#zv'),tok=++bdTok;
+if(k==='n'){const n=bdNorm(id);if(!n)return;const lo=locPath('l',id)||'',cd=CD+n;
+zvShow(lo||cd,lo?cd:'',alt);z.classList.add('bd');bdZ=[lo||cd,cd];
+const b=$('#zv .zdl');if(b){const l=t('vp_download');b.title=l;b.setAttribute('aria-label',l)}requestAnimationFrame(()=>{bdPos();requestAnimationFrame(bdPos)});return}
+const f=bdForm(id,k);if(!f)return;
 if(f.L){const s=byId.get(id),lo=locPath('l',id)||'',cd=s&&s.lp?CD+s.lp:'',full=bdFull(id),last=f.L[f.L.length-1],fb=[bdLoc(id,last,full.indexOf(last)),CD+last],p=bdCompose(id,f.k);
-zvShow(lo||cd,lo?cd:'',alt);z.classList.add('bd');bdZ={p,f:fb,n:id+(f.k==='u'?'_unsigned':'')+'_border.png'};
+zvShow(lo||cd,lo?cd:'',alt);z.classList.add('bd');bdZ={p,f:fb,n:id+(f.k==='u'?'_unsigned':/^r_/.test(f.k)?'_'+f.k.slice(2):'')+'_border.png'};
 p.then(b=>{if(tok!==bdTok||!z.classList.contains('bd'))return;const o=bdU;bdU=URL.createObjectURL(b);$('#zv img').src=bdU;if(o)setTimeout(()=>URL.revokeObjectURL(o),2000)}).catch(()=>{})}
 else{const cd=CD+f.v;zvShow(cd,'',alt);z.classList.add('bd');bdZ=[bdLoc(id,f.v,0),cd]}
 const b=$('#zv .zdl');if(b){const l=t('vp_download');b.title=l;b.setAttribute('aria-label',l)}requestAnimationFrame(()=>{bdPos();requestAnimationFrame(bdPos)})}
@@ -1117,7 +1204,7 @@ const bdHTML=o=>`<button class="card" data-d="${o.x.id}" data-f="${o.f.k}"><div 
 const gD=new VG($('#dgrid'),{minW:180,pad:72});
 let dq='';
 function renderBorders(){const q=fold(dq).trim();
-const a=S.filter(x=>BRD[x.id]&&(!q||fold(sn(x)).includes(q)||fold(cn(x.ch)).includes(q)||String(x.id).includes(q))).sort((x,y)=>cn(x.ch).localeCompare(cn(y.ch),LOC)||x.id-y.id);
+const a=S.filter(x=>bdForms(x.id).length&&(!q||fold(sn(x)).includes(q)||fold(cn(x.ch)).includes(q)||String(x.id).includes(q))).sort((x,y)=>cn(x.ch).localeCompare(cn(y.ch),LOC)||x.id-y.id);
 const L=a.flatMap(x=>bdForms(x.id).map(f=>({x,f})));gD.set(L,bdHTML,t('empty_borders'));$('#dtag').textContent=t('border_count',{n:L.length})}
 $('#dq').addEventListener('input',e=>{dq=e.target.value;renderBorders();toTop('#dgrid')});
 $('#dgrid').addEventListener('click',e=>{const c=e.target.closest('.card'),x=c&&byId.get(+c.dataset.d);if(x){const k=c.dataset.f||'',tg=bdTag(k);bdOpen(x.id,sn(x)+(tg?' · '+tg:''),k)}});
@@ -1200,8 +1287,8 @@ ${more?`<div class="chips" style="margin-bottom:10px"><button class="pill" data-
 us.forEach(u=>{const a=uS(u),more=a.some(x=>x.id!==id),ls=u[3].filter(hasL);h+=`<div class="sec"><div class="eb">${esc(lb('sec_uni'))}</div><h3>${gBtn('u',u[0],uname(u))}</h3>${udesc(u)?`<p>${escBr(udesc(u))}</p>`:''}
 ${more||ls.length?`<div class="chips" style="margin-bottom:10px">${more?`<button class="pill" data-f="u" data-v="${u[0]}">${esc(t('list_uni',{n:a.length}))}</button>`:''}${ls.map(l=>`<button class="pill" data-g="l:${l}">${esc(lname(l))}</button>`).join('')}</div>`:''}${more?strip(a,id):''}</div>`});
 if(s.cr>0)h+=`<div class="sec" id="crs"><div class="eb">${esc(t('sec_chroma'))}</div><div class="crl"><span class="kv">${esc(t('chroma_load'))}</span></div></div>`;
-const bp=bdForms(s.id);
-if(bp.length)h+=`<div class="sec" id="brs"><div class="eb">${esc(t('sec_border'))}</div><div class="brl">${bp.map(f=>`<div class="brw"><button type="button" class="brd" data-br data-bf="${f.k}" title="${esc(bdTag(f.k)||t('sec_border'))}" aria-label="${esc(sn(s))}">${bdIm(s,f)}</button>${f.k?`<small class="brt">${esc(bdTag(f.k))}</small>`:''}</div>`).join('')}</div></div>`;
+const bp=bdForms(s.id),bn=bdNorm(s.id);
+if(bp.length||bn)h+=`<div class="sec" id="brs"><div class="eb">${esc(t('sec_border'))}</div><div class="brl">${bn?`<div class="brw"><button type="button" class="brd" data-br data-bf="n" title="${esc(bdTag('n'))}" aria-label="${esc(sn(s))}">${bdNormIm(s)}</button><small class="brt">${esc(bdTag('n'))}</small></div>`:''}${bp.map(f=>`<div class="brw"><button type="button" class="brd" data-br data-bf="${f.k}" title="${esc(bdTag(f.k)||t('sec_border'))}" aria-label="${esc(sn(s))}">${bdIm(s,f)}</button>${f.k?`<small class="brt">${esc(bdTag(f.k))}</small>`:''}</div>`).join('')}</div></div>`;
 h+='</div>';const top=$('#pn').scrollTop;zvOff();cmOff();$('#pn').innerHTML=h;$('#dr').classList.add('open');renderSd(s);$('#pn').scrollTop=keep?top:0;if(!keep)$('#pn').focus({preventScroll:true});
 if(s.cr>0)renderCr(s)}
 /* splash önizleme */
@@ -1227,7 +1314,7 @@ const CRD=window.CHROMA||{};
 /* [renkID, ad, açıklama, nadirlik, görsel, renkler...] */
 const crObj=a=>({id:a[0],path:a[4]||'',name:tx('chromas',a[0],0)||a[1]||'',desc:tx('chromas',a[0],1)||a[2]||'',r:a[3],colors:a.slice(5).filter(Boolean)});
 const crImg=c=>{const lo=locPath('c',c.id)||'',cd=c.path?CD+c.path:'',s=two(lo||cd,lo?cd:'');return s?`<img loading="lazy" ${s} alt="">`:''};
-const CRR={1:'Rare',2:'Epic',3:'Legendary',4:'Mythic',5:'Ultimate',6:'Transcendent',7:'Exalted'};
+const CRR={1:'Rare',2:'Epic',3:'Legendary',4:'Mythic',5:'Ultimate',6:'Exalted',7:'Transcendent'};
 const crName=c=>c.name||'#'+c.id;
 const crDot=c=>{const a=(c.colors||[]).filter(Boolean);return `<i class="cdot" style="background:${a.length>1?`linear-gradient(135deg,${esc(a[0])} 50%,${esc(a[1])} 50%)`:esc(a[0]||'#888')}"></i>`};
 let CRL=[];
@@ -1359,7 +1446,7 @@ cmGen({im:imgTwo(lp2('w',x.no,'ward'),wdCD(x))+(s?pimg(s):''),two:!!s,zoom:[lp2(
 /* ifadeler */
 let EM=null;
 const emI=()=>{if(!EM){const E=window.EMOTES||{},list=(E.e||[]).map(([id,n,d,ch,cat,sub,path])=>({id,n,d:d||'',ch:ch||[],cat:cat||'',sub:sub||'',path:path||''}));
-/* 0: normal, 1: TFT, 2: teknik (build_data.py ile aynı) */
+/* 0: normal, 1: TFT, 2: teknik */
 const emTier=x=>{const i=+x.id;return !(i>0)||i>=20000||/do not translate|placeholder/i.test(x.n||'')?2:i>=10000?1:0};
 list.sort((a,b)=>emTier(a)-emTier(b)||(+b.id)-(+a.id));list.forEach((x,i)=>x.o=i);EM={list,c:E.c||{},cn:E.cn||{},sn:E.sn||{},m:new Map(list.map(x=>[String(x.id),x]))}}return EM};
 const emCD=x=>{const m=String(x.path||'').match(/summoneremotes\/(.+)$/i);return m?`${CD}assets/loadouts/summoneremotes/${m[1].toLowerCase()}`:''};
@@ -1402,6 +1489,135 @@ const gF=new VG($('#xgrid'),{minW:170,ar:1,pad:140}),gNF=new VG($('#nf'),{minW:1
 function renderFin(){if(!window.FINISHERS){if(base==='finishers')need('finishers',renderFin,'#xtag');return}
 const q=fold(xq).trim(),a=fnI().filter(x=>!q||[fnN(x),x.n,x.own,x.id].some(v=>fold(v).includes(q)));
 gF.set(a,fnHTML,t('empty_finishers'));$('#xtag').textContent=t('finisher_count',{n:a.length})}
+/* sandık listesi: data/chest/index.js; adlar: text.<kod>.js (yoksa İngilizce, o da yoksa dosya adı) */
+const CHL=()=>[...new Set((window.CHEST_LIST||[]).map(String))];
+const chPretty=k=>k.replace(/[_-]+/g,' ').replace(/\b\w/g,c=>c.toUpperCase());
+/* sandık metinleri: data/chest/text.<kod>.js; seçili dil, yoksa İngilizce kullanılır */
+const chTxLoad=c=>new Promise(res=>{const k=c.replace('_','-');if(window.CHEST_TEXT&&CHEST_TEXT[k])return res();const s=document.createElement('script');s.src=`data/chest/text.${k}.js?v=${window.CHEST_V||(window.LOCAL||{}).v||''}`;s.onload=s.onerror=res;document.head.appendChild(s)});
+const chTxAll=c=>Promise.all([chTxLoad('en'),...(c==='en'?[]:[chTxLoad(c)])]);
+const chG=(l,g,k)=>{const o=((window.CHEST_TEXT||{})[l]||{})[g];return o&&Object.hasOwn(o,k)&&o[k]||''};
+/* elle çeviriler (lang/<dil>.json) otomatik olanların önüne geçer */
+const chMn=(m,g,k)=>{const v=m[g+'.'+k];return typeof v==='string'?v:''};
+const chEn=(g,k)=>chMn(EN,g,k)||chG('en',g,k),chTx=(g,k)=>chMn(lang==='en'?EN:CUR,g,k)||chG(LOC,g,k)||chEn(g,k);
+const chN=k=>chTx('chest',k)||chPretty(k);
+/* sandık simgesi: önce yerel dosya, yoksa oyunun kendi görseli, o da yoksa boş */
+const chIcon=k=>{const p=(window.CHEST_ICONS||{})[k];return two(`img/chest/${encodeURIComponent(k)}.png`,p?CD+p:'')};
+const chHTML=k=>`<button type="button" class="card ch" data-ch="${esc(k)}"><div class="im"><img decoding="async" loading="lazy" ${chIcon(k)} alt=""></div><div class="m"><b>${esc(chN(k))}</b></div></button>`;
+const gK=new VG($('#kgrid'),{minW:180,ar:1,pad:72});
+/* sandık içeriği sayfası (#chests/<ad>): adlar seçili dilde, liste İngilizce ada göre A-Z; başlıktaki "?" havuz bilgisini açar/kapatır */
+let chK='',chQ='',chR='',chD=null,chSeq=0;const chLoad={};
+const chData=k=>window.CHESTS&&CHESTS[k]?Promise.resolve(CHESTS[k]):chLoad[k]||(chLoad[k]=new Promise(res=>{const s=document.createElement('script');s.src=`data/chest/${encodeURIComponent(k)}.js?v=${window.CHEST_V||(window.LOCAL||{}).v||''}`;s.onload=()=>res((window.CHESTS||{})[k]||null);s.onerror=()=>{delete chLoad[k];res(null)};document.head.appendChild(s)}));
+const CHKM={CHAMPION_SKIN:'skin',CHAMPION:'champ',EMOTE:'emote',WARD_SKIN:'ward',SUMMONER_ICON:'icon',CHROMA:'chroma'};
+const chRef=it=>{if(it.k&&it.id!=null)return[it.k,+it.id];const m=/^(CHAMPION_SKIN|CHAMPION|EMOTE|WARD_SKIN|SUMMONER_ICON|CHROMA)(?:_[A-Z]+)*_(\d+)$/i.exec(it.lootName||'');return m?[CHKM[m[1].toUpperCase()],+m[2]]:null};
+let CRM=null;
+const crI=()=>{if(!CRM){CRM=new Map();for(const[sid,l] of Object.entries(window.CHROMA||{}))for(const c of l)CRM.set(c[0],{id:c[0],sid:+sid,n:c[1],r:c[3],path:c[4]})}return CRM};
+const CHCAT=['skin','chroma','champ','icon','ward','emote','other'];
+const CHCL={skin:['chest_cat_skin','Skins'],chroma:['chest_cat_chroma','Chromas'],champ:['chest_cat_champ','Champions'],icon:['chest_cat_icon','Icons'],ward:['chest_cat_ward','Wards'],emote:['chest_cat_emote','Emotes'],other:['chest_cat_other','Other']};
+const chRar=n=>{const r=rk(n);return r?`${rIcon(r)}${esc(rl(r))}`:''};
+/* kostüm/şampiyon kartı: geniş splash görseli */
+const chWide=(a,s,nm,sm)=>`<button class="card" ${a}>${s&&s.cr>0?RC:''}${s&&s.lg?LGI('lgc'):''}<div class="im">${s?`<img decoding="async" ${ims(s,1)} alt="">`:''}</div><div class="m"><b>${esc(nm)}</b>${sm?`<small>${sm}</small>`:''}</div></button>`;
+/* şampiyon kartı: taban kostümün yükleme ekranı görseli */
+const chChamp=(id,s,nm)=>`<button class="card" data-ch="${id}">${champCr.has(+id)?RC:''}<div class="im"><img decoding="async" ${ims(s,1)} alt=""></div><div class="m"><b>${esc(nm)}</b></div></button>`;
+const chSmall=(im,n,r)=>`<div class="card ic"><div class="im">${im}</div><div class="m"><b>${esc(n)}</b>${r?`<small><span class="rr">${r}</span></small>`:''}</div></div>`;
+/* ganimet kaydı: tür, seçili dildeki ad, İngilizce ad (sıralama), kart */
+function chRes(it,q=1){const r=chRef(it);let n='',en='',html='',kd='other',id=0,rr='';
+if(r){kd=r[0];id=r[1];
+if(kd==='skin'&&!byId.has(id)&&crI().has(id))kd='chroma';
+if(kd==='skin'){const s=byId.get(id);if(s){rr=s.r||'';n=sn(s);en=s.n;html=chWide(`data-id="${s.id}"`,s,n,`<span class="rr">${rIcon(s.r)}${esc(rl(s.r))}</span>`)}}
+else if(kd==='champ'){const s=repSkin(String(id));if(s){n=cn(id)||it.localizedName||'';en=(D.champs[id]||{}).n||n;html=chChamp(id,s,n)}}
+else if(kd==='chroma'){const c=crI().get(id);if(c){const s=byId.get(c.sid),cnm=tx('chromas',c.id,0)||c.n;n=s?`${sn(s)} (${cnm})`:cnm;en=s?`${s.n} (${c.n})`:c.n;rr=rk(c.r)||'u';html=chSmall(crImg(c)||PH(),n,chRar(c.r))}}
+else if(kd==='icon'){if(window.ICONS){icI();const x=ICM.get(String(id));if(x){rr=rk(x.r)||'u';n=icN(x);en=x.n;html=chSmall(icImg(x),n,chRar(x.r))}}}
+else if(kd==='ward'){if(window.WARDS){wI();const x=WM.get(String(id));if(x){rr=rk(x.r)||'u';n=wN(x);en=x.n;html=chSmall(imgTwo(lp2('w',x.no,'ward'),wdCD(x)),n,chRar(x.r))}}}
+else if(kd==='emote'){if(window.EMOTES){const x=emI().m.get(String(id));if(x){n=emN(x);en=x.n;html=chSmall(emImg(x),n,'')}}}}
+if(!html&&!r&&it.localizedName){const s=chByName(it.localizedName);if(s){kd='skin';id=s.id;rr=s.r||'';n=sn(s);en=s.n;html=chWide(`data-id="${s.id}"`,s,n,`<span class="rr">${rIcon(s.r)}${esc(rl(s.r))}</span>`)}}
+if(!html&&r&&it.localizedName){const u=kd==='skin'?`v1/champion-splashes/${Math.floor(id/1000)}/${id}.jpg`:kd==='champ'?`v1/champion-splashes/${id}/${id*1000}.jpg`:'';
+if(u){n=it.localizedName;en=n;html=chWide('',{id,sp:u,lp:u,cr:0,lg:0},n,'')}}
+if(!html){kd='other';id=0;const ln=it.lootName||'',nm=chTx('loot',ln)||it.localizedName||ln,enm=chEn('loot',ln)||nm;n=q>1?`${q} ${nm}`:nm;en=q>1?`${q} ${enm}`:enm;html=chSmall(chOImg(it),n,'')}
+return{kd,id,n,en:en||n,html,rr:kd==='skin'||kd==='chroma'||kd==='icon'||kd==='ward'?rr:'',lk:it.lootName||'',q:kd==='other'?q:1}}
+/* "diğer" ganimetlerin görseli; yoksa Hextech sandığı simgesi */
+/* simge yolu: eski kısa yazımlar tam adrese çevrilir */
+const CDR=CD.replace('plugins/rcp-be-lol-game-data/global/default/','');
+const chFe=p=>{p=String(p||'');const m=/^\/?fe\/([^/]+)\/(.*)$/i.exec(p);return m?`plugins/rcp-fe-${m[1]}/global/default/${m[2]}`.toLowerCase():p};
+const chUrl=x=>/^plugins\//.test(x)?CDR+x:CD+x;
+const chLootFb=ln=>{const l=String(ln||'').toLowerCase();if(!l)return[];return({currency_cosmetic:['assets/loot/currency_cosmetic.png'],currency_champion:['assets/loot/currency_champion.png']})[l]||[`plugins/rcp-fe-lol-loot/global/default/assets/loot_item_icons/${l}.png`,`assets/loot/${l}.png`]};
+const chOImg=it=>{const m=/^CHEST_(.+)$/i.exec(it.lootName||''),ci=window.CHEST_ICONS||{};let a='';if(m){const g=m[1].toLowerCase();a=ci[g==='generic'?'hextech_chest':'chest_'+g]||''}
+const c=[...new Set([a,chFe(it.img),chFe(it.img2),...chLootFb(it.lootName)].filter(Boolean))];return c.length?imgTwo(chUrl(c[0]),c[1]?chUrl(c[1]):''):PH()};
+/* tanınmayan ganimetleri kostüm adlarıyla eşleştir */
+const chKey=x=>String(x||'').toLocaleLowerCase('tr').normalize('NFKD').replace(/[\u0300-\u036f]/g,'').replace(/ı/g,'i').replace(/[^\p{L}\p{N}]+/gu,'');
+let chNM=null,chNL='';
+const chByName=n=>{if(!chNM||chNL!==lang){chNM=new Map();S.forEach(s=>{for(const v of[sn(s),s.n]){const k=chKey(v);if(k&&!chNM.has(k))chNM.set(k,s)}});chNL=lang}return chNM.get(chKey(n))};
+/* ganimet miktarı: önce quantity alanı, yoksa yoldaki "10 ..." bölümü */
+const chQty=(p,it)=>{const q=+p.quantity;if(q>1)return q;if(it.qn>1)return it.qn;const nk=chKey(it.localizedName);if(nk)for(const sg of String(p.path||'').split(' > ')){const m=/^(\d+)\s+(.+)$/.exec(sg.trim());if(m&&chKey(m[2])===nk)return +m[1]}return 1};
+/* sorgu tek ganimete aitse ganimeti sorgudan oluştur */
+const chItems=p=>{const a=p.items||[];if(a.length)return a;const m=/^\s*lootName\s*==\s*'([^']+)'\s*$/i.exec(p.query||'');if(!m)return a;const lb=String(p.label||String(p.path||'').split(' > ').pop()||'').trim(),k=(p.slugs||[])[String(p.path||'').split(' > ').length-1]||chSlug(lb);const mq=/^(\d+)\s+/.exec(lb),qn=mq?+mq[1]:0,nm=k?chL(k,lb):lb;return[{lootName:m[1],localizedName:qn?nm.replace(/^\d+\s+/,''):nm,qn}]};
+const chSec={};
+CHCAT.forEach(k=>{const el=document.createElement('section');el.hidden=true;el.innerHTML='<h3></h3><div></div>';$('#kcats').appendChild(el);
+chSec[k]={el,h:el.firstChild,g:new VG(el.lastChild,k==='skin'?{minW:250,ar:.5,pad:96}:k==='champ'?{minW:250,ar:.5,pad:96}:{minW:170,ar:1,pad:140})}});
+const chClear=()=>CHCAT.forEach(k=>{chSec[k].el.hidden=true;chSec[k].g.set([],()=>'','')});
+/* "?" paneli: havuz yolu, oran, ganimet sayısı */
+/* yolun ilk bölümü dil dosyasından, kalanı istemciden gelir */
+/* yol bölümü -> çeviri anahtarı */
+const chSlug=s=>String(s||'').replace(/ı/g,'i').replace(/İ/g,'I').normalize('NFKD').replace(/[\u0300-\u036f]/g,'').toLowerCase().replace(/[^a-z0-9]+/g,'_').replace(/^_+|_+$/g,'').slice(0,60);
+const chNm=s=>String(s||'').toLocaleLowerCase().replace(/\s+/g,' ').trim();
+/* yolun ilk bölümü: slugs[0], yoksa metin */
+const chHead=(x,s0)=>{const f=chNm(x),sg=chSlug(s0||'');
+const is=(key,fb,sl)=>sg===sl||[fb,EN[key],CUR[key],lk(key,fb),chG(LOC,'chl',sl),chG('en','chl',sl)].some(v=>v&&chNm(v)===f);
+if(is('chest_guaranteed','GUARANTEED','guaranteed')||f==='garanti')return['chest_guaranteed','GUARANTEED'];
+if(is('chest_chance','CHANCE','chance')||f==='şans'||f==='sans')return['chest_chance','CHANCE'];return null};
+/* chl.<slug>: önce slugs, yoksa metinden türetilen anahtar */
+/* istemciden gelen bölümlerin anahtarları İngilizce karşılığa eşlenir (window.CHL_ALIAS ile genişletilebilir) */
+const CHL_ALIAS=Object.assign({'kostum_kristali_veya_kalici_ebedi_kostum':'skin_shard_or_permanent_ultimate_skin','ebedi_nadirlikte_olmayan_rasgele_bir_kostum_kristali_veya_eb':'random_non_ultimate_skin_shard_or_ultimate_skin','sampiyon_kristali':'champion_shard','en_az_2400_mavi_oz_degerinde_sampiyon_kristali':'champion_shard_worth_at_least_2400_blue_essence','ifade':'emote','totem_gorunumu_kristali_ve_turuncu_oz':'ward_skin_shard_and_orange_essence','640_turuncu_oz_degerinde_totem_gorunumu_kristali':'ward_skin_shard_worth_640_orange_essence','turuncu_oz':'orange_essence','sihirdar_simgesi_ve_turuncu_oz':'summoner_icon_and_orange_essence','sihirdar_simgesi':'summoner_icon','ihtisamli_kostum':'mythic_skin'},window.CHL_ALIAS||{});
+const chL=(k,x)=>{const s=chSlug(x);for(const c of[k,s,CHL_ALIAS[s]]){if(!c)continue;const v=chTx('chl',c);if(v)return v}return x};
+const chPath=p=>{const a=String(p.path||p.label||'').split(' > ').map(x=>x.trim()),sl=p.slugs||[],m=chHead(a[0],sl[0]),
+H=new Set([...(window.CHEST_HIDE||[]),'muhtelif_ganimet_icerikleri','miscellaneous_loot_contents']),
+rest=a.map((x,i)=>[x,sl[i]||chSlug(x)]).slice(m?1:0).filter(([x,k])=>x&&!H.has(k)&&!H.has(chSlug(x))).map(([x,k])=>chL(k,x));
+return(m?[lk(m[0],m[1]),...rest]:rest).join(' > ')};
+function chPools(){const ps=(chD&&chD.pools)||[],pf=new Intl.NumberFormat(LOC,{style:'percent',maximumFractionDigits:2});
+$('#kpools').innerHTML='<div class="kpi">'+ps.map(p=>`<div class="chp"><span>${esc(chPath(p))}</span><b>${p.path_rate==null?'':esc(pf.format(p.path_rate))}</b><i>${chItems(p).length}</i></div>`).join('')+'</div>';
+const b=$('#kinfo'),l=lk('chest_info','Possible contents');b.title=l;b.setAttribute('aria-label',l)}
+/* kategori daraltma: başlığa tıkla */
+const chTog=new Map();
+/* kategoriler: Hextech sandığında kapalı, diğerlerinde açık; aramada eşleşenler açılır; başlığa tıklayınca açılır/kapanır */
+const chOpen=k=>chTog.has(k)?chTog.get(k):((chK!=='hextech_chest')||!!fold(chQ).trim()||!!chR);
+function chColApply(){CHCAT.forEach(k=>{const S=chSec[k],o=chOpen(k);S.el.classList.toggle('col',!o);const b=S.h.firstChild;if(b&&b.setAttribute)b.setAttribute('aria-expanded',String(o));if(o&&!S.el.hidden)S.g.draw()})}
+$('#kcats').addEventListener('click',e=>{const b=e.target.closest('.chc');if(!b)return;const k=b.dataset.k;chTog.set(k,!chOpen(k));chColApply()});
+/* sıralama: simge yıl+id, totem id, ifade sayfa sırası (en yeni önce); diğerleri A-Z */
+const chCmp=k=>{const nm=(x,y)=>x.en.localeCompare(y.en,'en')||x.id-y.id;
+if(k==='icon')return(x,y)=>{const a=ICM&&ICM.get(String(x.id)),b=ICM&&ICM.get(String(y.id));return((b?b.y:0)-(a?a.y:0))||y.id-x.id};
+if(k==='emote')return(x,y)=>{const m=emI().m,a=m.get(String(x.id)),b=m.get(String(y.id));return((a?a.o:1e9)-(b?b.o:1e9))||y.id-x.id};
+if(k==='ward')return(x,y)=>y.id-x.id||nm(x,y);
+return nm};
+function chDraw(){const q=fold(chQ).trim(),seen=new Set(),by={},pre=[];CHCAT.forEach(k=>by[k]=[]);
+for(const p of (chD&&chD.pools)||[])for(const it of chItems(p)){const x=chRes(it,chQty(p,it)),key=x.id?x.kd+':'+x.id:'o:'+x.lk+':'+x.q;if(seen.has(key))continue;seen.add(key);
+x.k=fold(x.n+' '+x.en+' '+x.lk+' '+(it.localizedName||''));if(!q||x.k.includes(q))pre.push(x)}
+/* nadirlik filtresi: seçenekler mevcut ganimetlerden gelir */
+const RC=new Map();pre.forEach(x=>{if(x.rr)RC.set(x.rr,(RC.get(x.rr)||0)+1)});
+fill('#kir',t('f_rarity'),fOpts(RC,chR,v=>v==='u'?t('rarity_unknown'):rl(v)).sort((a,b)=>rOrd(a[0],b[0])),chR);$('#kir').setAttribute('aria-label',t('f_rarity'));
+pre.forEach(x=>{if(!chR||x.rr===chR)by[x.kd].push(x)});
+$('#kiq').placeholder=lk('chest_items_search','Search items...');$('#kiq').setAttribute('aria-label',t('search_aria'));
+let tot=0;
+CHCAT.forEach(k=>{const a=by[k].sort(chCmp(k)),S=chSec[k];tot+=a.length;S.el.hidden=!a.length;
+S.h.innerHTML=`<button type="button" class="chc" data-k="${k}" aria-expanded="true"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg>${esc(lk(CHCL[k][0],CHCL[k][1]))}<small>${a.length}</small></button>`;S.g.set(a,x=>x.html,'')});
+$('#kitag').textContent=tot?lk('chest_item_count','{n} items').replace('{n}',tot):lk('chest_items_empty','No items.');chColApply()}
+function chDetail(){const k=chK,my=++chSeq;chD=null;$('#kdt').textContent=chN(k);$('#kback').textContent=lk('chest_back','← Chests');
+chClear();$('#kitag').textContent=t('data_load');
+chData(k).then(async d=>{if(my!==chSeq)return;if(!d){$('#kitag').textContent=t('data_err');return}
+const kinds=new Set();(d.pools||[]).forEach(p=>(p.items||[]).forEach(it=>{const r=chRef(it);if(r)kinds.add(r[0])}));
+await Promise.all([['icon','icons'],['ward','wards'],['emote','emotes']].filter(([a])=>kinds.has(a)).map(([,n])=>lazy(n)));
+if(my!==chSeq)return;chD=d;chPools();chDraw()})}
+let kq='';
+function renderChests(){const det=!!chK&&CHL().includes(chK);
+$('#kq').parentNode.hidden=det;$('#ktag').hidden=det;$('#kgrid').hidden=det;$('#kdet').hidden=!det;
+if(det){chDetail();return}
+const q=fold(kq).trim(),a=CHL().filter(k=>!q||[chN(k),chPretty(k),k].some(v=>fold(v).includes(q)));
+gK.set(a,chHTML,t('empty_chests'));$('#ktag').textContent=t('chest_count',{n:a.length})}
+$('#kq').addEventListener('input',e=>{kq=e.target.value;renderChests();toTop('#kgrid')});
+$('#kgrid').addEventListener('click',e=>{const c=e.target.closest('[data-ch]');if(c){go('chests/'+c.dataset.ch);scrollTo(0,0)}});
+$('#kback').addEventListener('click',()=>go('chests'));
+$('#kinfo').addEventListener('click',()=>{const p=$('#kpools'),o=p.classList.toggle('open');p.setAttribute('aria-hidden',String(!o));$('#kinfo').setAttribute('aria-expanded',String(o))});
+$('#kcats').addEventListener('click',e=>{const c=e.target.closest('[data-id],[data-ch]');if(!c)return;go(c.dataset.id||'champion/'+c.dataset.ch);scrollTo(0,0)});
+$('#kiq').addEventListener('input',e=>{chQ=e.target.value;chTog.clear();chDraw()});
+$('#kir').addEventListener('change',e=>{chR=e.target.value;chTog.clear();chDraw()});
 /* video oynatıcı */
 const VI={play:'<path d="M8 5v14l11-7z"/>',pause:'<path d="M6 5h4v14H6zM14 5h4v14h-4z"/>',
 replay:'<path d="M12 5V1L7 6l5 5V7c3.31 0 6 2.69 6 6s-2.69 6-6 6-6-2.69-6-6H4c0 4.42 3.58 8 8 8s8-3.58 8-8-3.58-8-8-8z"/>',
@@ -1509,8 +1725,8 @@ $('#sdt').addEventListener('click',()=>sdSet(!sdOpen));
 $('#sdl').addEventListener('click',e=>{const b=e.target.closest('.sr');if(!b)return;go(b.dataset.id);if(matchMedia('(max-width:700px)').matches)sdSet(false)});
 sdSet(false);
 /* hash yönlendirme */
-const VH={'':'home',profile:'profile',new:'new',sales:'sales',skins:'skins',skinlines:'lines',universes:'unis',banners:'banners',icons:'icons',wards:'wards',emotes:'emotes',finishers:'finishers',borders:'borders',credits:'credits'};
-const BH=()=>({profile:'profile',home:hc?'champion/'+hc:'',new:'new',sales:'sales',skins:'skins',lines:'skinlines',unis:'universes',banners:'banners',icons:'icons',wards:'wards',emotes:'emotes',finishers:'finishers',borders:'borders',credits:'credits'});
+const VH={'':'home',profile:'profile',new:'new',sales:'sales',skins:'skins',skinlines:'lines',universes:'unis',banners:'banners',icons:'icons',wards:'wards',emotes:'emotes',finishers:'finishers',borders:'borders',chests:'chests',credits:'credits'};
+const BH=()=>({profile:'profile',home:hc?'champion/'+hc:'',new:'new',sales:'sales',skins:'skins',lines:'skinlines',unis:'universes',banners:'banners',icons:'icons',wards:'wards',emotes:'emotes',finishers:'finishers',borders:'borders',chests:'chests',credits:'credits'});
 let base='home';
 const cur=()=>decodeURIComponent(location.hash.slice(1));
 const go=h=>{if(cur()===h)route();else location.hash=h};
@@ -1519,18 +1735,19 @@ const shut=()=>{$('#dr').classList.remove('open');openId=0;gStop();sdSet(false);
 clearTimeout(pcT);pcT=setTimeout(()=>{if(!$('#dr').classList.contains('open')){$('#pn').innerHTML='';$('#sdl').innerHTML='';sdCh=0}},800)};
 function close(){go(BH()[base])}
 function route(keep){const h=cur(),pb=base;let m;
-if(Object.hasOwn(VH,h)){base=VH[h];shut();zvOff();if(base==='home'&&hc){hc='';renderHome()}}
+if(Object.hasOwn(VH,h)){base=VH[h];shut();zvOff();if(base==='home'&&hc){hc='';renderHome()}if(chK){chK='';if(base==='chests')renderChests()}}
 else if(/^\d+$/.test(h)&&byId.has(+h))open_(+h,keep);
 else if((m=h.match(/^(skinline|universe)\/(\d+)$/))&&(m[1]==='skinline'?L.has(+m[2]):U.has(+m[2]))){
 if(!['lines','unis','new'].includes(base))base=m[1]==='skinline'?'lines':'unis';openG(m[1]==='skinline'?'l':'u',+m[2])}
 else if((m=h.match(/^champion\/(\d+)$/))&&champSkins.has(+m[1])){base='home';shut();if(hc!==m[1]){hc=m[1];renderHome()}}
 else if(/^(changelog|thanks)(\/|$)/.test(h)){base='credits';shut();zvOff()}
+else if((m=h.match(/^chests\/([\w-]+)$/))&&CHL().includes(m[1])){base='chests';shut();zvOff();if(chK!==m[1]){chK=m[1];chQ='';chR='';chTog.clear();$('#kiq').value='';$('#kpools').classList.remove('open');$('#kpools').setAttribute('aria-hidden','true');$('#kinfo').setAttribute('aria-expanded','false')}renderChests()}
 else{base='home';shut()}
 const rst=base==='new'&&nbDirty&&Object.hasOwn(VH,h);
 if(base!==pb||rst){if(base==='new')newBg();else bgClear()}
-if(base!==pb){SM.clear();if(base==='lines')renderLines();if(base==='unis')renderUnis();if(base==='new')renderNew();if(base==='icons')renderIcons(1);if(base==='wards')renderWards(1);if(base==='emotes')renderEmotes(1);if(base==='finishers')renderFin();if(base==='borders')renderBorders()
+if(base!==pb){SM.clear();if(base==='lines')renderLines();if(base==='unis')renderUnis();if(base==='new')renderNew();if(base==='icons')renderIcons(1);if(base==='wards')renderWards(1);if(base==='emotes')renderEmotes(1);if(base==='finishers')renderFin();if(base==='borders')renderBorders();if(base==='chests')renderChests()
 if(base==='sales')renderSales();if(base==='profile')renderProfile()}
-document.querySelectorAll('.view').forEach(v=>v.classList.toggle('on',v.id==='v-'+base));document.body.classList.toggle('cr',base==='credits');document.body.classList.toggle('nw',base==='new');document.body.classList.toggle('bnr',['profile','banners','icons','wards','emotes','finishers','borders'].includes(base));
+document.querySelectorAll('.view').forEach(v=>v.classList.toggle('on',v.id==='v-'+base));document.body.classList.toggle('cr',base==='credits');document.body.classList.toggle('nw',base==='new');document.body.classList.toggle('bnr',['profile','banners','icons','wards','emotes','finishers','borders','chests'].includes(base));
 document.querySelectorAll('#nav button').forEach(b=>b.classList.toggle('on',b.dataset.v===base));
 VGS.forEach(v=>v.upd())}
 addEventListener('hashchange',()=>route());
@@ -1563,7 +1780,7 @@ const sel=(el,w,hi,lo)=>{const o=el.selectedOptions&&el.selectedOptions[0];const
 const half=(inner-5)/2;
 document.querySelectorAll('#v-skins .bar select,.bar.fb select').forEach(e=>{if(sel(e,half,11,8))e.classList.remove('wd');else{e.classList.add('wd');sel(e,inner,11,8)}});
 document.querySelectorAll('#hbar select,#lbar select,#ubar select').forEach(e=>sel(e,inner,11,9));
-{const lg=$('#lg'),o=lg.selectedOptions[0];const mx=(document.body.classList.contains('nw')?cw-170:cw-20)-12-28-2;
+{const lg=$('#lg'),o=lg.selectedOptions[0];const mx=(document.body.classList.contains('nw')?cw-170:cw-20)-12-28-2-($('#rp').offsetWidth+8);
 const[px]=fitPx(lg,o?o.textContent:'',mx,1,12,9);lg.style.setProperty('--fs',px+'px')}
 {const iw=Math.min(barW,300)-12-30;document.querySelectorAll('.bar input').forEach(e=>{const[px]=fitPx(e,e.placeholder,iw,1,12.5,9.5);e.style.setProperty('--fp',px+'px')})}
 document.querySelectorAll('main h1,.nsec h2,.cred h2,.heroS h2,.sec h3,.cbio h3').forEach(el=>{
@@ -1709,6 +1926,11 @@ if(!d.dataset.sure&&getCollection().some(x=>x.folder===n)){d.dataset.sure=1;d.te
 deleteFolder(n);if(pfolder===n)pfolder=null;renderProfile();listFolders(null);return}
 const b=e.target.closest('[data-fo]');if(b)pickFolder(b.dataset.fo)};
 $('#fadd').onclick=addFolder;$('#fname').onkeydown=e=>{if(e.key==='Enter')addFolder()};$('#fx').onclick=()=>$('#fdlg').close();
+/* "Bir şeyler yanlış?": GitHub / Discord seçenekli küçük pencere */
+$('#rp').addEventListener('click',()=>$('#rpd').showModal());
+$('#rpdx').addEventListener('click',()=>$('#rpd').close());
+$('#rpd').addEventListener('click',e=>{if(e.target===e.currentTarget)e.currentTarget.close()});
+addEventListener('hashchange',()=>{const d=$('#rpd');if(d.open)d.close()});
 $('#fnew').onclick=()=>openFolders([]);$('#fdel').onclick=()=>{deleteFolder(pfolder);pfolder=null;renderProfile()};
 $('#pfolder').addEventListener('change',e=>{pfolder=e.target.value==='*'?null:e.target.value;renderProfile()});
 addEventListener('hashchange',()=>$('#fdlg').close());
@@ -1743,7 +1965,7 @@ $('#pno').onclick=()=>$('#pdlg').close();$('#pyes').onclick=()=>{clearCollection
 addEventListener('hashchange',()=>$('#pdlg').close());
 /* başlangıç */
 setTimeout(()=>document.body.classList.add('rd'),4000);
-(async()=>{const [ln,en,nj]=await Promise.all([jget('lang/languages.json'),jget('lang/en.json'),jget('data/new.json')]);
+(async()=>{const [ln,en,nj]=await Promise.all([jget('lang/languages.json'),jgetL('lang/en.json'),jget('data/new.json')]);
 if(!en){document.body.classList.add('rd');return}
 loadNew(nj);LANGS={};for(const k in (ln||{en:'English',tr:'Türkçe'}))LANGS[k.replace('-','_')]=ln?ln[k]:k==='en'?'English':'Türkçe';
 READY.push(...Object.keys(LANGS).filter(k=>k!=='en'));

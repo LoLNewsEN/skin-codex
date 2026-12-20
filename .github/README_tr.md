@@ -28,6 +28,7 @@ League of Legends kostümlerini ve diğer kozmetiklerini tek yerde arayıp filtr
 - **Kostüm detayları:** Yükleme görselleri, animasyonlu yükleme görselleri (olan kostümlerde), renkler ve çerçeveler
 - **Kozmetikler:** Sancaklar, simgeler, totemler, ifadeler, Nexus Bitiriciler ve tüm kostüm çerçevelerinin yer aldığı sayfa
 - **Haftalık indirimler:** Şu anda indirimde olan kostümler ve indirim yüzdeleri
+- **Sandıklar:** Hextech Sandığı ve içerebileceği her şey (kostümler, renkler, şampiyonlar, simgeler, totemler, ifadeler ile Hextech Anahtarı ve İhtişamlı Öz gibi diğer ganimetler), her ödül havuzunun düşme oranlarıyla birlikte
 - **Kaydedilenler:** Kostüm, simge, totem, ifade, sancak ve Nexus Bitiricileri koleksiyona kaydetme, türe göre filtreleme, klasörlere ayırma, toplu taşıma veya kaldırma ve yedeği dışa/içe aktarma. Hesap gerektirmez. Yalnızca kullandığınız cihaz ve tarayıcıda saklanır
 - **12 dil desteği**
 - Masaüstü ve mobil uyumlu arayüz

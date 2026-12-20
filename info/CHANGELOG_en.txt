@@ -1,3 +1,49 @@
+• December 20, 2026
+
+Added
+- Added a "Something wrong?" button at the bottom right of the site. It opens the GitHub issue page in a new tab, so you can quickly report wrong data, a missing translation or any other problem. A "Report an issue on GitHub" tooltip appears on hover.
+
+Changed
+- The "back to top" button was moved up slightly to make room for the new button.
+- All categories on a chest page (Skins, Champions, Icons, Wards, Emotes and Other) now open by default. Only the Hextech Chest starts with its categories collapsed, showing just the names and counts. Categories that match your search still open automatically.
+
+Fixed
+- A category you collapsed in one chest stayed collapsed when you opened another chest. It now resets when you switch chests.
+- The rarity of Exalted icons was shown incorrectly (as Transcendent). It now shows Exalted.
+
+• December 19, 2026
+
+Added
+- On the Chests page, clicking a chest now opens its own page. Everything the chest can contain is listed by category: Skins, Chromas, Champions, Icons, Wards and Emotes. Anything that appears in more than one prize pool is shown only once.
+- Added a search box and a "Chests" back button to the chest page, side by side in the same bar.
+- Added a small question mark next to the chest name. Click it to see the chest's prize pools, with the drop rates and how many items each one has. The drop rates follow the selected language. Click again to close it.
+- Clicking a skin or champion card opens that skin or champion's page.
+- Added images for items that are not skins, champions, icons, wards or emotes, such as the Hextech Chest and Mythic Essence.
+- The amount of each item is shown on its card, for example "10 Mythic Essence".
+
+Changed
+- Skins and champions inside chests now use the same wide cards as Weekly Sales. They show the rarity, chroma and legacy icons like on the Skins page, but no skin ID.
+- Item names in chests now follow the selected language, and the names of prize pool sections (such as "Champion shard") can be translated too.
+- Each category inside a chest is sorted alphabetically by English name, whatever language is selected, so the order stays the same when you switch languages.
+- Made the possible rewards panel wider.
+
+Fixed
+- Some skins (e.g. Cosmic Paladin Sion) were stuck in the "Other" category. They now appear as normal skin cards.
+- Some items, such as the Hextech Key and Orange Essence, were missing from chests. They are now shown.
+
+• December 18, 2026
+
+Added
+- Added the normal (borderless) loading screen image to the "Loading Screen" section on skin pages, for every skin whether or not it has a border, the card underneath it reads "Without Border". For skins that do have a border, the bordered and borderless images are listed side by side.
+- Added the rank borders of Victorious skins. Each rank gets its own border card with the rank name underneath. The cards appear on the skin page and on the "Borders" page, and can be enlarged and downloaded.
+
+Changed
+- Changed the order in the "Loading Screen" section on skin pages. The borderless image is now on the left and the bordered images are on the right.
+- Renamed the "Border" heading on skin pages to "Loading Screen", since the section now also includes the borderless loading screen. The separate page listing all borders keeps its name ("Borders").
+
+Fixed
+- Fixed all rank borders of Victorious skins being stacked on top of each other in a single image.
+
 • December 16, 2026
 
 Added
@@ -22,7 +68,7 @@ Changed
 - Aligned the bookmark, legacy and chroma icons on cards and made the legacy and chroma icons the same size.
 - Selected cards now have an even border on all four sides, and the selection check mark moved to the bottom right.
 - On phones the multi-select bar no longer ends up under the bottom menu, it stays above it and wraps buttons onto a second row when they do not fit.
-- Reorganised the left menu on desktop into groups with two columns: What's new alone at the top, then Home / Skins / Skinlines / Universes and Weekly Sales, then the cosmetics (Banners, Icons, Wards, Emotes, Nexus Finishers, Borders), then Saved, with Credits at the very bottom. Added dividers between groups and adjusted the menu width and button sizes to match.
+- Reorganised the left panel on desktop into groups with two columns: What's new alone at the top, then Home / Skins / Skinlines / Universes and Weekly Sales, then the cosmetics (Banners, Icons, Wards, Emotes, Nexus Finishers, Borders), then Saved, with Credits at the very bottom. Added dividers between groups and adjusted the panel width and button sizes to match.
 - The bottom menu on phones is now split into 3 rows (5 / 5 / 4) and uses the same button order as desktop. Saved and Credits are separated by a line in the last row.
 
 Fixed
@@ -37,7 +83,7 @@ Added
 - Added Weekly Sales.
 
 Changed
-- Reduced the size of the buttons in the left menu.
+- Reduced the size of the buttons in the left panel.
 
 Fixed
 - Fixed buttons disappearing on the phone interface.

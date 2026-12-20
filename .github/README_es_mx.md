@@ -28,6 +28,7 @@ Un proyecto de fans para buscar y filtrar en un solo lugar los aspectos y otros 
 - **Detalles del aspecto:** ilustraciones, ilustraciones animadas (cuando las hay), cromas y marcos
 - **Cosméticos:** banderas, iconos, centinelas, emotes, remates de nexo y una galería con todos los marcos
 - **Ofertas semanales:** aspectos actualmente en oferta, con su porcentaje de descuento
+- **Cofres:** el cofre Hextech y todo lo que puede contener (aspectos, cromas, campeones, iconos, centinelas, emotes y otro botín, como llaves Hextech y esencia mítica), con las probabilidades de cada grupo de premios
 - **Guardados:** guarda aspectos, iconos, centinelas, emotes, banderas y remates de nexo en tu colección, filtra por tipo, organízalos en carpetas, muévelos o quítalos en grupo y exporta o importa copias. Sin cuenta. Se guarda solo en tu dispositivo y navegador
 - **12 idiomas**
 - Funciona en computadora y celular
