@@ -28,7 +28,7 @@ A fan project where you can search and filter League of Legends skins and other 
 - **Skin details:** splash art, animated splash art (where available), chromas and borders
 - **Cosmetics:** banners, icons, wards, emotes, Nexus Finishers and a gallery of all skin borders
 - **Weekly sales:** skins currently on sale, with discount percentages
-- **Chests:** the Hextech Chest and everything it can contain (skins, chromas, champions, icons, wards, emotes and other loot such as Hextech Keys and Mythic Essence), with the drop rates of each prize pool
+- **Chests:** the Hextech Chest and everything it can contain (skins, champions, icons, wards, emotes and other loot such as Hextech Keys and Mythic Essence), with the drop rates of each prize pool
 - **Saved:** keep skins, icons, wards, emotes, banners and Nexus Finishers in a collection, filter by type, sort into folders, move or remove in bulk, and export or import backups. No account needed. Stored only on your device and browser
 - **12 languages**
 - Works on desktop and mobile

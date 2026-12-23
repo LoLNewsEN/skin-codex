@@ -28,7 +28,7 @@ Ein Fanprojekt, mit dem du Skins und andere kosmetische Inhalte aus League of Le
 - **Skin-Details:** Splash-Arts, animierte Splash-Arts (falls vorhanden), Chromas und Rahmen
 - **Kosmetik:** Banner, Symbole, Wächter, Emotes, Nexus-Finisher und eine Übersicht aller Skin-Rahmen
 - **Wöchentliche Angebote:** aktuell reduzierte Skins mit Rabattprozentsatz
-- **Truhen:** die Hextech-Truhe und alles, was sie enthalten kann (Skins, Chromas, Champions, Symbole, Wächter, Emotes sowie weitere Beute wie Hextech-Schlüssel und Mythische Essenz), mit den Drop-Chancen jedes Belohnungspools
+- **Truhen:** die Hextech-Truhe und alles, was sie enthalten kann (Skins, Champions, Symbole, Wächter, Emotes sowie weitere Beute wie Hextech-Schlüssel und Mythische Essenz), mit den Drop-Chancen jedes Belohnungspools
 - **Gespeichert:** Skins, Symbole, Wächter, Emotes, Banner und Nexus-Finisher in einer Sammlung speichern, nach Typ filtern, in Ordner sortieren, gesammelt verschieben oder entfernen sowie Sicherungen exportieren und importieren. Ohne Konto. Nur auf deinem Gerät und in deinem Browser gespeichert
 - **12 Sprachen**
 - Für Desktop und Mobilgeräte geeignet
